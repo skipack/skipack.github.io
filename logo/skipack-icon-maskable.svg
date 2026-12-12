@@ -13,13 +13,13 @@
       <feColorMatrix type="saturate" values="0"/></filter>
     <pattern id="hatch" width="34" height="34" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
       <path d="M0 0 V34" stroke="#7d97b0" stroke-width="5" opacity=".55"/></pattern>
-    <linearGradient id="pad" x1="0" y1="0" x2="0" y2="1">
+      <linearGradient id="pad" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#b6ccdc"/>
       <stop offset=".56" stop-color="#c2d5e2"/>
       <stop offset=".64" stop-color="#eef1ec"/>
       <stop offset="1" stop-color="#fbfaf4"/>
     </linearGradient>
-  </defs>
+</defs>
   <rect width="1024" height="1024" fill="url(#pad)"/>
   <g transform="translate(102.4 102.4) scale(0.8)">
 
@@ -83,6 +83,9 @@
   </g>
 
   <rect width="1024" height="1024" filter="url(#grain)" opacity=".16" style="mix-blend-mode:multiply"/>
+
+  <text x="402" y="508" text-anchor="middle" font-family="Helvetica, Arial, sans-serif"
+        font-weight="700" font-size="92" letter-spacing="17" fill="#1d3246" opacity=".9">ALPS</text>
 
   </g>
 </svg>

@@ -74,4 +74,7 @@
   </g>
 
   <rect width="1024" height="1024" filter="url(#grain)" opacity=".16" style="mix-blend-mode:multiply"/>
+
+  <text x="402" y="508" text-anchor="middle" font-family="Helvetica, Arial, sans-serif"
+        font-weight="700" font-size="92" letter-spacing="17" fill="#1d3246" opacity=".9">ALPS</text>
 </svg>
