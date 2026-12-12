@@ -77,22 +77,51 @@ auf. Nur einmal einfügen, sonst zwei Karten.
 > Zehn Sprachen, kostenlos, kein Konto, läuft offline.
 > https://skipack.github.io/
 
-## LinkedIn, etwas sachlicher
+## LinkedIn
 
-> Ein Wochenendprojekt, das sich als nützlich erwiesen hat: **SkiPack**, eine Packliste
-> für den Skitag in den Alpen.
+Am Rechner verfassen — die Telefon-App baut keine Vorschaukarte. Beiträge mit Link nach außen
+werden von LinkedIn weniger Leuten gezeigt; wer Reichweite will, setzt den Link stattdessen in
+den ersten Kommentar und schreibt im Text „Link im ersten Kommentar".
+
+**Fassung A — über Checklisten (empfohlen)**
+
+> Beruflich arbeite ich mit Checklisten. Vor jedem Start wird jeder Punkt gelesen, bestätigt,
+> abgehakt. Privat fahren wir zu viert Ski — und irgendwas fehlt trotzdem immer.
 >
-> Jede mitfahrende Person bekommt ihre eigene Liste. Dazu ein Verzeichnis von 425
-> Skigebieten der Alpen — nach Land und Region geordnet — mit aktuellem Wetter,
-> Schneehöhe und Nullgradgrenze aus den Open-Meteo-Daten, Entfernung und Fahrzeit über
-> OSRM sowie Temperatur und Schneefall an fünf Punkten entlang der tatsächlich gefahrenen
-> Route.
+> Daraus ist SkiPack geworden.
 >
-> Technisch bewusst schlicht: eine einzige HTML-Datei, keine Abhängigkeiten, kein
-> Backend, kein Konto, keine Statistik. Alles bleibt im Gerätespeicher. Dank Service
-> Worker auf iOS und Android installierbar und ohne Empfang bedienbar. Zehn Sprachen.
+> Eine Packliste für den Skitag, in der jede Person ihre eigene Spalte abhakt. Dazu Wetter,
+> Schneehöhe und Nullgradgrenze für 425 Skigebiete in den Alpen. Und für die Anfahrt: Fahrzeit
+> plus Temperatur und Schneefall an fünf Punkten entlang der tatsächlich gefahrenen Route — man
+> sieht vor dem Losfahren, ob Schneefahrbahn zu erwarten ist.
 >
-> https://skipack.github.io/
+> Zehn Sprachen, kostenlos, keine Anmeldung, keine Werbung, kein Tracking. Alles bleibt auf dem
+> Gerät. Technisch eine einzige HTML-Datei ohne Server dahinter — lässt sich auf iPhone und
+> Android wie eine App auf den Startbildschirm legen und funktioniert auch im Funkloch.
+>
+> Was mich beim Bauen am meisten gekostet hat, war nicht der Code, sondern die Daten: Die
+> Koordinaten der 425 Gebiete mussten einzeln geprüft werden. Vierzehn lagen zuerst im falschen
+> Tal — „Les Arcs" in der Provence, „Warth" in Niederösterreich.
+>
+> https://skipack.github.io
+>
+> #Checklisten #Skiurlaub #Alpen #Nebenprojekt
+
+**Fassung B — kurz und sachlich**
+
+> SkiPack: eine Packliste für den Skitag in den Alpen.
+>
+> Jede mitfahrende Person hakt ihre eigene Liste ab. Dazu Wetter, Schneehöhe und Nullgradgrenze
+> für 425 Skigebiete, Fahrzeit ab dem eigenen Standort und das Wetter entlang der Strecke.
+>
+> Zehn Sprachen, kostenlos, ohne Konto, ohne Werbung. Eine HTML-Datei, kein Server, nichts
+> verlässt das Gerät.
+>
+> https://skipack.github.io
+
+**Optionaler Absatz, falls du erwähnen willst, wie es entstanden ist**
+
+> Gebaut an zwei Abenden mit Claude Code — vom ersten Entwurf bis zur veröffentlichten Seite.
 
 ## English
 
