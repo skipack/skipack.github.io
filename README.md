@@ -1,6 +1,6 @@
-# SkiPack
+# SkiPack · Alps
 
-Packliste für den Skitag. Jede mitfahrende Person hakt ihre eigene Liste ab, dazu kommen
+Packliste für den Skitag **in den Alpen**. Jede mitfahrende Person hakt ihre eigene Liste ab, dazu kommen
 gemeinsame Ausrüstung, 425 Skigebiete der Alpen mit Wetter, Schneehöhe und Nullgradgrenze
 sowie Entfernung, Fahrzeit und Streckenwetter für die Anfahrt. Zehn Sprachen.
 

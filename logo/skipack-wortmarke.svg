@@ -27,8 +27,39 @@
   </g>
   <rect x="20" y="30" width="160" height="160" rx="38" fill="none" stroke="#4a3728" stroke-width="3"/>
 
-  <text x="212" y="140" font-family="Fraunces, Georgia, serif" font-weight="700" font-size="92" fill="#3f3226">SkiPack</text>
-  <path d="M214 62 q16 -11 32 -1 q-16 5 -32 1 Z" fill="#ffffff" stroke="#4a3728" stroke-width="1.5"/>
-  <path d="M212 168 C320 158 470 174 600 168 C700 163 760 170 820 166" stroke="#4a3728" stroke-width="3" fill="none" stroke-linecap="round"/>
-  <g fill="#a9cadd"><circle cx="700" cy="70" r="4"/><circle cx="736" cy="92" r="3"/><circle cx="672" cy="100" r="2.5"/></g>
+  <!-- Das Wort steht im Schnee. "SkiPack" hat keine Unterlaengen, die
+       Grundlinie ist also ein fester Anker - die Wehe kann nicht in die
+       Buchstaben schneiden, egal welche Schrift geladen ist. -->
+  <text x="212" y="128" font-family="Fraunces, Georgia, serif" font-weight="700" font-size="86" fill="#1d3246">SkiPack</text>
+
+  <g stroke="#4a3728" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="#ffffff">
+    <path d="M206 146
+             C226 134 244 150 266 144
+             C292 137 306 152 334 146
+             C362 140 378 156 408 150
+             C440 143 456 158 488 152
+             C520 146 538 159 570 153
+             C602 147 622 158 652 153
+             C680 148 702 157 726 152
+             L736 170
+             C706 180 676 170 646 177
+             C612 185 580 173 548 180
+             C512 188 480 176 446 182
+             C410 189 376 177 340 183
+             C306 189 270 178 238 184
+             L206 174 Z"/>
+  </g>
+  <g fill="#ffffff" stroke="#4a3728" stroke-width="1.6" stroke-linejoin="round">
+    <path d="M300 141 q12 -13 26 -4 q-13 9 -26 4 Z"/>
+    <path d="M520 147 q14 -14 30 -4 q-15 10 -30 4 Z"/>
+  </g>
+  <!-- Zweite Zeile: gesperrte Versalien, bewusst anders als die Serifenschrift -->
+  <g>
+    <path d="M214 196 h50" stroke="#9c6c18" stroke-width="2" stroke-linecap="round"/>
+    <text x="278" y="204" font-family="Helvetica, Arial, sans-serif" font-weight="700"
+          font-size="26" letter-spacing="13" fill="#9c6c18">ALPS</text>
+    <path d="M404 196 h330" stroke="#9c6c18" stroke-width="2" stroke-linecap="round" opacity=".5"/>
+  </g>
+
+  <g fill="#8cc3e6"><circle cx="812" cy="54" r="4.5"/><circle cx="846" cy="86" r="3"/><circle cx="790" cy="96" r="2.5"/></g>
 </svg>

@@ -1,4 +1,4 @@
-# SkiPack bewerben
+# SkiPack · Alps bewerben
 
 Alles hier ist belegbar: 425 Gebiete, zehn Sprachen, kostenlos, kein Konto, keine Statistik.
 Nichts behaupten, was die App nicht kann — Lifte und Pisten in Betrieb holt sie **nicht**
@@ -10,12 +10,12 @@ selbst, sie verlinkt den Bericht des Gebiets.
 
 ## Einzeiler
 
-> SkiPack — die Packliste für den Skitag. Jede Person hakt ihre eigene Liste ab,
+> SkiPack — die Packliste für den Skitag in den Alpen. Jede Person hakt ihre eigene Liste ab,
 > dazu Wetter, Schnee und Anfahrt für 425 Skigebiete der Alpen.
 
 ## Kurz, für WhatsApp und Weiterleiten
 
-> Ich hab eine kleine App gebaut: **SkiPack**. Packliste für den Skitag — jede Person
+> Ich hab eine kleine App gebaut: **SkiPack**. Packliste für den Skitag in den Alpen — jede Person
 > bekommt ihre eigene Liste zum Abhaken, dazu Wetter, Schneehöhe und Anfahrt für 425
 > Skigebiete der Alpen. Kostenlos, ohne Konto, läuft im Browser und lässt sich auf den
 > Startbildschirm legen.
@@ -25,7 +25,7 @@ selbst, sie verlinkt den Bericht des Gebiets.
 
 > **Nie wieder die Skischuhe vergessen. 🎿**
 >
-> SkiPack ist eine Packliste für den Skitag — und zwar eine, die mitdenkt:
+> SkiPack ist eine Packliste für den Skitag in den Alpen — und zwar eine, die mitdenkt:
 >
 > • Jede Person hat ihre eigene Liste. Vier Leute, vier Spalten, alles einzeln abhakbar.
 > • 425 Skigebiete der Alpen: Land auswählen, Region, Gebiet — und die App springt direkt
@@ -45,7 +45,7 @@ selbst, sie verlinkt den Bericht des Gebiets.
 
 ## X, Threads, Mastodon
 
-> Packliste für den Skitag, die mitdenkt: eigene Liste pro Person, 425 Alpen-Skigebiete
+> Packliste für den Skitag in den Alpen, die mitdenkt: eigene Liste pro Person, 425 Alpen-Skigebiete
 > mit Wetter und Schneehöhe, Anfahrt mit Fahrzeit und Schneefall entlang der Strecke.
 > Zehn Sprachen, kostenlos, kein Konto, läuft offline.
 > https://dieterminarik-star.github.io/SkiPack/
@@ -53,7 +53,7 @@ selbst, sie verlinkt den Bericht des Gebiets.
 ## LinkedIn, etwas sachlicher
 
 > Ein Wochenendprojekt, das sich als nützlich erwiesen hat: **SkiPack**, eine Packliste
-> für den Skitag.
+> für den Skitag in den Alpen.
 >
 > Jede mitfahrende Person bekommt ihre eigene Liste. Dazu ein Verzeichnis von 425
 > Skigebieten der Alpen — nach Land und Region geordnet — mit aktuellem Wetter,
@@ -71,7 +71,7 @@ selbst, sie verlinkt den Bericht des Gebiets.
 
 > **Never forget the ski boots again.**
 >
-> SkiPack is a packing list for a day on the slopes. Everyone travelling gets their own
+> SkiPack is a packing list for a day on the slopes in the Alps. Everyone travelling gets their own
 > list. Pick from 425 Alpine ski resorts by country and region and the app jumps straight
 > to the weather: snow depth, freezing level, fresh snow for the days ahead. It also works
 > out the distance and driving time from where you are, and checks temperature and
