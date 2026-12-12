@@ -7,7 +7,7 @@ sowie Entfernung, Fahrzeit und Streckenwetter für die Anfahrt. Zehn Sprachen.
 Eine einzelne HTML-Datei, keine Abhängigkeiten, kein Build, kein Server, kein Konto.
 Namen und Haken liegen im `localStorage` des jeweiligen Geräts und verlassen es nicht.
 
-**Live:** https://skipack.github.io
+**Live:** https://skipack.github.io · **Anleitung:** https://skipack.github.io/anleitung.html
 
 ## Dateien
 
@@ -84,6 +84,14 @@ damit keine fremden Cookies auf die Seite kommen.
 Hinweis zur Lizenz: Open-Meteo erlaubt die kostenlose Nutzung für Anwendungen *ohne Abos und
 ohne Werbung*. Eine Spendenbitte fällt nach meiner Lesart nicht darunter, ein Werbebanner oder
 eine Bezahlversion schon — dann wäre das kostenpflichtige Abo nötig.
+
+## Anleitung
+
+`anleitung.html` führt in sechs Schritten durch die App, mit echten Bildschirmfotos
+(`anleitung/schritt1–6.png`, 560 px breit). Die Bilder entstehen nicht von Hand: Die App wird
+mit vorbereiteten Zuständen lokal geladen und über das DevTools-Protokoll von Chrome in
+Telefongröße (390 × 844, doppelte Auflösung) fotografiert. Das Skript dafür liegt im
+Scratchpad, nicht im Repository — bei Bedarf neu erzeugen lassen.
 
 ## Werbematerial
 

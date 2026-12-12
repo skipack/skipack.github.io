@@ -4,7 +4,8 @@ Alles hier ist belegbar: 425 Gebiete, zehn Sprachen, kostenlos, kein Konto, kein
 Nichts behaupten, was die App nicht kann — Lifte und Pisten in Betrieb holt sie **nicht**
 selbst, sie verlinkt den Bericht des Gebiets.
 
-**Link:** https://skipack.github.io/
+**Link:** https://skipack.github.io
+**Anleitung mit Bildern:** https://skipack.github.io/anleitung.html/
 
 ---
 
