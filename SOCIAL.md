@@ -4,7 +4,7 @@ Alles hier ist belegbar: 425 Gebiete, zehn Sprachen, kostenlos, kein Konto, kein
 Nichts behaupten, was die App nicht kann — Lifte und Pisten in Betrieb holt sie **nicht**
 selbst, sie verlinkt den Bericht des Gebiets.
 
-**Link:** https://dieterminarik-star.github.io/SkiPack/
+**Link:** https://skipack.github.io/
 
 ---
 
@@ -19,7 +19,7 @@ selbst, sie verlinkt den Bericht des Gebiets.
 > bekommt ihre eigene Liste zum Abhaken, dazu Wetter, Schneehöhe und Anfahrt für 425
 > Skigebiete der Alpen. Kostenlos, ohne Konto, läuft im Browser und lässt sich auf den
 > Startbildschirm legen.
-> https://dieterminarik-star.github.io/SkiPack/
+> https://skipack.github.io/
 
 ## Instagram und Facebook
 
@@ -48,7 +48,7 @@ selbst, sie verlinkt den Bericht des Gebiets.
 > Packliste für den Skitag in den Alpen, die mitdenkt: eigene Liste pro Person, 425 Alpen-Skigebiete
 > mit Wetter und Schneehöhe, Anfahrt mit Fahrzeit und Schneefall entlang der Strecke.
 > Zehn Sprachen, kostenlos, kein Konto, läuft offline.
-> https://dieterminarik-star.github.io/SkiPack/
+> https://skipack.github.io/
 
 ## LinkedIn, etwas sachlicher
 
@@ -65,7 +65,7 @@ selbst, sie verlinkt den Bericht des Gebiets.
 > Backend, kein Konto, keine Statistik. Alles bleibt im Gerätespeicher. Dank Service
 > Worker auf iOS und Android installierbar und ohne Empfang bedienbar. Zehn Sprachen.
 >
-> https://dieterminarik-star.github.io/SkiPack/
+> https://skipack.github.io/
 
 ## English
 
@@ -80,7 +80,7 @@ selbst, sie verlinkt den Bericht des Gebiets.
 >
 > Ten languages, free, no account, no tracking, works without reception.
 >
-> https://dieterminarik-star.github.io/SkiPack/
+> https://skipack.github.io/
 
 ---
 

@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://dieterminarik-star.github.io/SkiPack/sitemap.xml
+Sitemap: https://skipack.github.io/sitemap.xml

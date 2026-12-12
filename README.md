@@ -7,7 +7,7 @@ sowie Entfernung, Fahrzeit und Streckenwetter für die Anfahrt. Zehn Sprachen.
 Eine einzelne HTML-Datei, keine Abhängigkeiten, kein Build, kein Server, kein Konto.
 Namen und Haken liegen im `localStorage` des jeweiligen Geräts und verlassen es nicht.
 
-**Live:** https://dieterminarik-star.github.io/SkiPack/
+**Live:** https://skipack.github.io
 
 ## Dateien
 
@@ -66,7 +66,7 @@ Noch nicht eingerichtet. Sobald die Domain registriert ist:
 
 1. Beim Registrar diese vier A-Records auf den Scheitelpunkt (`skipack.app`) setzen:
    `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
-   — und optional `www` als CNAME auf `dieterminarik-star.github.io`.
+   — und optional `www` als CNAME auf `skipack.github.io`.
 2. Erst **danach** eine Datei `CNAME` mit dem Inhalt `skipack.app` ins Repository legen
    (oder in Settings → Pages → Custom domain eintragen). Vorher angelegt, wäre die Seite
    unerreichbar, weil GitHub dann schon auf die Domain umleitet.
