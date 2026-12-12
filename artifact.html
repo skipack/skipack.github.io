@@ -2,14 +2,16 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Figtree:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
 :root{
-  --ground:#f7f0e1; --ground2:#efe5d2;
-  --card:#fffdf6; --card-soft:#faf4e7;
-  --ink:#3f3226; --ink-body:#4e4032; --ink-dim:#8a7760;
-  --gold:#a9772a; --gold-bright:#e8b84b; --gold-soft:#f8eccd;
-  --fir:#4e7a4f; --fir-soft:#e8efe0; --fir-line:#a8c0a2;
-  --berry:#c05a44; --sky:#a9cadd;
-  --line:#e2d6bf; --line-soft:#eee5d4;
-  --shadow:0 2px 10px -6px rgba(63,50,38,.45);
+  /* Kühler Wintertag: Schneeblau als Grund, reinweiße Felder, Gold als
+     einziger warmer Akzent. Die Zeichnung behält ihr warmes Papier. */
+  --ground:#e7eff8; --ground2:#d9e7f3;
+  --card:#ffffff; --card-soft:#f4f9fe; --card-cool:#eef5fc;
+  --ink:#1d3246; --ink-body:#32485e; --ink-dim:#6b8098;
+  --gold:#9c6c18; --gold-bright:#efb43d; --gold-soft:#fdf2d8;
+  --fir:#2f6b4f; --fir-soft:#e2f1e9; --fir-line:#99c9b1;
+  --berry:#bf4639; --sky:#8cc3e6;
+  --line:#cbdded; --line-soft:#e2ecf6;
+  --shadow:0 2px 12px -7px rgba(29,50,70,.5);
   --sp:16px; --r:16px;
   --fdisp:"Fraunces",Georgia,"Times New Roman",serif;
   --fbody:"Figtree","Helvetica Neue",Helvetica,Arial,sans-serif;
@@ -41,13 +43,13 @@ button{font:inherit; color:inherit; background:none; border:0; cursor:pointer}
 /* ---------- Kopf ---------- */
 header{
   position:sticky; top:0; z-index:5;
-  background:linear-gradient(to bottom,rgba(247,240,225,.97) 74%,rgba(247,240,225,0));
+  background:linear-gradient(to bottom,rgba(231,239,248,.97) 74%,rgba(231,239,248,0));
   padding-top:calc(12px + env(safe-area-inset-top)); padding-bottom:12px;
   backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px);
 }
 .head-row{display:flex; align-items:center; gap:12px}
 .mark{flex:0 0 auto; width:46px; height:46px; border-radius:13px; overflow:hidden;
-      box-shadow:0 2px 8px -3px rgba(63,50,38,.5); line-height:0}
+      box-shadow:0 2px 8px -3px rgba(29,50,70,.45); line-height:0}
 .mark svg{display:block; width:100%; height:100%}
 .head-txt{flex:1; min-width:0}
 .head-txt p{margin:1px 0 0; font-size:13px; color:var(--ink-dim)}
@@ -63,30 +65,44 @@ header{
   padding:4px 9px; font-size:11px; font-weight:700; letter-spacing:.08em;
   color:var(--ink-dim); text-transform:uppercase; box-shadow:var(--shadow);
 }
-.langbtn[aria-expanded=true]{border-color:#c2922f; background:var(--gold-soft); color:var(--gold)}
+.langbtn[aria-expanded=true]{border-color:#c89426; background:var(--gold-soft); color:var(--gold)}
 .langbar{display:flex; flex-wrap:wrap; gap:6px; margin-top:10px}
+/* ohne diese Zeile schlaegt display:flex das hidden-Attribut */
+.langbar[hidden]{display:none}
 .langbar button{
   border:1px solid var(--line); background:var(--card); border-radius:999px;
   padding:5px 11px; font-size:13px; color:var(--ink-body);
 }
-.langbar button[aria-pressed=true]{background:var(--gold-bright); border-color:#c2922f; color:#3f2d09; font-weight:700}
+.langbar button[aria-pressed=true]{background:var(--gold-bright); border-color:#c89426; color:#3a2a06; font-weight:700}
 .firrow{display:block; margin:10px auto 0; width:100%; max-width:300px; line-height:0; opacity:.95}
 .firrow svg{display:block; width:100%; height:auto}
 
 /* ---------- Bilderbuch-Landschaft ---------- */
 .scene{
-  margin-top:12px; border:1.5px solid #ddd0b6; border-radius:20px; overflow:hidden; line-height:0;
-  box-shadow:0 14px 30px -22px rgba(63,50,38,.7);
+  margin-top:12px; border-radius:20px; line-height:0;
+  background:var(--card); padding:7px; border:1px solid var(--line);
+  box-shadow:0 10px 26px -18px rgba(29,50,70,.55);
 }
-.scene svg{display:block; width:100%; height:auto}
+.scene svg{display:block; width:100%; height:auto; border-radius:13px}
 .snowman-foot{display:block; margin:0 auto 4px; width:56px; height:auto}
 .h2fir{vertical-align:-3px; margin-right:7px}
 
 /* ---------- Panels ---------- */
-section{margin-top:20px}
+section{margin-top:30px}
+/* Der klebende Kopf ist rund 115 px hoch - ohne diesen Abstand springt
+   die Seite so, dass der Anfang des Abschnitts darunter verschwindet. */
+section, #wx, #tripout, .sechead{scroll-margin-top:150px}
+.sechead{display:flex; align-items:center; gap:10px; margin:0 0 11px}
+.sechead .eyebrow{flex:0 0 auto}
+.sechead .rule{flex:1 1 auto; height:1px; background:var(--line)}
+.sechead .tail{flex:0 0 auto; font-size:11.5px; color:var(--ink-dim); font-family:var(--fmono)}
 .panel{
   background:var(--card); border:1px solid var(--line); border-radius:var(--r);
   padding:var(--sp); box-shadow:var(--shadow);
+}
+.panel.result{
+  background:var(--card-cool); border-color:#bcd6ea; border-top:3px solid var(--sky);
+  box-shadow:none;
 }
 
 /* ---------- Skigebiet ---------- */
@@ -99,16 +115,16 @@ input[type=text]{
 }
 input[type=text]::placeholder{color:var(--ink-dim)}
 .btn{
-  background:var(--gold-bright); color:#3f2d09; font-weight:700; border-radius:11px;
-  padding:11px 16px; white-space:nowrap; box-shadow:0 2px 0 #c2922f;
+  background:var(--gold-bright); color:#3a2a06; font-weight:700; border-radius:11px;
+  padding:11px 16px; white-space:nowrap; box-shadow:0 2px 0 #c89426;
 }
-.btn:active{transform:translateY(1px); box-shadow:0 1px 0 #c2922f}
+.btn:active{transform:translateY(1px); box-shadow:0 1px 0 #c89426}
 .chips{display:flex; flex-wrap:wrap; gap:7px}
 .chip{
   border:1px solid var(--line); border-radius:999px; padding:6px 12px;
   font-size:13px; color:var(--ink-body); background:var(--card-soft);
 }
-.chip[aria-pressed=true]{background:var(--gold-bright); border-color:#c2922f; color:#3f2d09; font-weight:700}
+.chip[aria-pressed=true]{background:var(--gold-bright); border-color:#c89426; color:#3a2a06; font-weight:700}
 .hint{font-size:12.5px; color:var(--ink-dim); margin:0}
 
 .wx-head{display:flex; align-items:flex-start; gap:12px; justify-content:space-between}
@@ -116,11 +132,13 @@ input[type=text]::placeholder{color:var(--ink-dim)}
 .wx-temp{font-family:var(--fmono); font-size:34px; color:var(--ink); line-height:1}
 .wx-txt{font-size:14px; color:var(--ink-dim)}
 .wx-stats{
-  display:grid; grid-template-columns:repeat(auto-fit,minmax(104px,1fr)); gap:1px;
+  /* Drei feste Spalten: bei auto-fit blieb auf schmalen Schirmen eine
+     vierte Zelle leer und sah aus wie ein fehlender Wert. */
+  display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1px;
   margin-top:14px; background:var(--line); border:1px solid var(--line); border-radius:12px; overflow:hidden;
 }
-.stat{background:var(--card-soft); padding:10px 11px}
-.stat dt{font-size:10.5px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-dim); margin:0}
+.stat{background:var(--card); padding:10px 9px}
+.stat dt{font-size:10px; letter-spacing:.06em; overflow-wrap:break-word; hyphens:manual; text-transform:uppercase; color:var(--ink-dim); margin:0}
 .stat dd{margin:3px 0 0; font-family:var(--fmono); font-size:17px; color:var(--ink)}
 .stat dd small{font-family:var(--fbody); font-size:11.5px; color:var(--ink-dim); display:block; letter-spacing:0}
 .days{display:flex; gap:1px; margin-top:12px; overflow-x:auto; background:var(--line);
@@ -132,7 +150,7 @@ input[type=text]::placeholder{color:var(--ink-dim)}
 .day .nsnow{display:block; font-family:var(--fmono); font-size:12px; color:var(--gold); margin-top:4px}
 .links{display:flex; flex-wrap:wrap; gap:7px; margin-top:12px}
 .links a{
-  font-size:13px; text-decoration:none; border:1px solid #ddc89a; background:var(--gold-soft);
+  font-size:13px; text-decoration:none; border:1px solid #e3cd9d; background:var(--gold-soft);
   border-radius:999px; padding:7px 13px; color:var(--gold); font-weight:600;
 }
 .note{margin-top:12px; font-size:13px; color:var(--ink-dim); border-left:3px solid var(--gold-bright); padding-left:10px}
@@ -146,7 +164,7 @@ input[type=text]::placeholder{color:var(--ink-dim)}
   border:1px solid var(--line); background:var(--card); border-radius:999px;
   padding:7px 13px 7px 9px; font-size:14px; color:var(--ink-body); box-shadow:var(--shadow);
 }
-.tab[aria-selected=true]{border-color:#c2922f; background:var(--gold-soft); color:var(--ink); font-weight:700}
+.tab[aria-selected=true]{border-color:#c89426; background:var(--gold-soft); color:var(--ink); font-weight:700}
 .tab .mini{flex:0 0 auto; width:20px; height:20px; display:block}
 .tab .cnt{font-family:var(--fmono); font-size:11.5px; color:var(--ink-dim)}
 .tab[aria-selected=true] .cnt{color:var(--gold)}
@@ -194,7 +212,7 @@ input[type=text]::placeholder{color:var(--ink-dim)}
 .row:active{transform:scale(.985)}
 .row .box{
   flex:0 0 auto; width:24px; height:24px; border-radius:8px;
-  border:1.5px solid #c3b396; background:var(--card-soft); display:grid; place-items:center;
+  border:1.5px solid #adc3d6; background:var(--card-soft); display:grid; place-items:center;
   transition:transform .14s ease;
 }
 .row .box svg{opacity:0; width:14px; height:14px}
@@ -203,11 +221,11 @@ input[type=text]::placeholder{color:var(--ink-dim)}
 .row[aria-checked=true]{background:var(--fir-soft); border-color:var(--fir-line)}
 .row[aria-checked=true] .box{background:var(--fir); border-color:var(--fir); transform:scale(1.08)}
 .row[aria-checked=true] .box svg{opacity:1}
-.row[aria-checked=true] .lbl{color:var(--ink-dim); text-decoration:line-through; text-decoration-color:#b5a58e}
+.row[aria-checked=true] .lbl{color:var(--ink-dim); text-decoration:line-through; text-decoration-color:#9eb3c6}
 .row .del{flex:0 0 auto; color:var(--ink-dim); font-size:20px; line-height:1; padding:0 2px}
 .group-head{display:flex; align-items:center; justify-content:space-between; gap:12px; margin:20px 0 2px}
 .switch{display:flex; align-items:center; gap:8px; font-size:13px; color:var(--ink-dim)}
-.track{width:40px; height:23px; border-radius:999px; background:#e9ddc6; border:1px solid var(--line);
+.track{width:40px; height:23px; border-radius:999px; background:#dbe8f4; border:1px solid var(--line);
        position:relative; flex:0 0 auto}
 .track i{position:absolute; top:2px; left:2px; width:17px; height:17px; border-radius:50%;
          background:#a8c2d8; transition:left .16s ease, background .16s ease}
@@ -215,7 +233,7 @@ input[type=text]::placeholder{color:var(--ink-dim)}
 .switch[aria-pressed=true] .track i{left:20px; background:var(--fir)}
 .add{
   display:flex; align-items:center; gap:10px; width:100%;
-  border:1.5px dashed #d2c3a6; border-radius:13px; padding:12px 14px;
+  border:1.5px dashed #b9d0e3; border-radius:13px; padding:12px 14px;
   color:var(--ink-dim); font-size:14px; margin-top:7px; background:rgba(255,255,255,.5);
 }
 .addrow{display:flex; gap:8px; margin-top:7px}
@@ -253,7 +271,11 @@ footer .confirm{color:var(--berry); font-weight:700; text-decoration:none}
 <section id="trip"></section>
 
 <section>
-  <div class="eyebrow" id="gearlabel"></div>
+  <div class="sechead">
+    <span class="eyebrow" id="gearlabel"></span>
+    <span class="rule"></span>
+    <span class="tail" id="geartail"></span>
+  </div>
   <div class="tabsrow">
     <div class="tabs" id="tabs" role="tablist"></div>
     <button class="addperson" id="addperson" title="Person hinzufügen" aria-label="Person hinzufügen">+</button>
@@ -337,7 +359,7 @@ var LANGS = ["de","en","fr","it","nl","sl","cs","pl","hu","ro"];
 var LANGNAMES = {"de":"Deutsch","en":"English","fr":"Français","it":"Italiano","nl":"Nederlands","sl":"Slovenščina","cs":"Čeština","pl":"Polski","hu":"Magyar","ro":"Română"};
 var LOCALE = {"de":"de-AT","en":"en-GB","fr":"fr-FR","it":"it-IT","nl":"nl-NL","sl":"sl-SI","cs":"cs-CZ","pl":"pl-PL","hu":"hu-HU","ro":"ro-RO"};
 var I18N = {
- de:{"tagline":"Packliste für den nächsten Skitag","nobody":"Noch niemand eingetragen","allPacked":"Alles gepackt. Gute Fahrt!","missOne":"{n} Teil fehlt noch","missMany":"{n} Teile fehlen noch","ofTotal":"{done} von {total}","target":"Ziel: {n}","noTarget":"Noch kein Skigebiet gewählt.","personOne":"{n} Person","personMany":"{n} Personen","reset":"Alle Haken für die nächste Reise löschen","resetAgain":"Wirklich alle Haken löschen? Nochmal tippen.","gear":"Gepäck","common":"Gemeinsam","commonGear":"Gemeinsame Ausrüstung","forPerson":"Für {n}","whoComes":"Wer fährt mit?","whoHint":"Trage oben jede Person ein, die mitkommt — jede bekommt ihre eigene Liste mit allen Teilen. Die Namen bleiben auf diesem Gerät gespeichert, beim nächsten Öffnen sind sie wieder da.","suggestions":"Vorschläge","suggestion":"Vorschlag","addItem":"Eigenes Teil hinzufügen","itemPh":"Was soll noch mit?","addBtn":"Dazu","newPerson":"Neue Person","editPerson":"Person bearbeiten","namePh":"Name","create":"Anlegen","saveBtn":"Speichern","removePerson":"Person entfernen","reallyAgain":"Wirklich? Nochmal tippen","cancel":"Abbrechen","personHint":"Jede Person bekommt ihre eigene Liste mit allen Teilen.","delItem":"Teil löschen","addPersonLabel":"Person hinzufügen","targetEyebrow":"Ziel","whichResort":"In welches Skigebiet fahren wir?","searchPh":"Gebiet suchen oder unten wählen","searchBtn":"Suchen","chooseCountry":"Land wählen","chooseRegion":"Region wählen.","countryCrumb":"Land","hits":"{n} Treffer für „{q}“","backCountries":"Auswahl nach Land","catalogue":"Verzeichnis: {n} Skigebiete in den Alpen.","inRegion":"{n} Gebiete in {r}.","noHit":"Kein Gebiet dieses Namens im Verzeichnis. Tippe auf „Suchen“, dann frage ich die Ortssuche.","searching":"Suche „{q}“ …","notFound":"Kein Ort mit diesem Namen gefunden.","lookAnyway":"Trotzdem nachsehen:","geoUnreachable":"Die Ortssuche ist von hier aus nicht erreichbar.","whichPlace":"Welcher Ort?","loadingWx":"Hole Wetter und Schnee für {n} …","modelH":"Modellhöhe {m} m","wind":"Wind","snowDepth":"Schneehöhe","atModel":"am Modellpunkt","freezing":"Nullgradgrenze","newSnow":"Neuschnee","next3":"nächste 3 Tage","liftsNote":"Lifte und Pisten in Betrieb gibt kein Wetterdienst her — die meldet nur das Gebiet selbst. Ein Tipp auf „Lifte & Pisten“ führt zum aktuellen Bericht.","blockedNote":"Live-Daten sind an dieser Stelle gesperrt — diese Vorschau darf keine Wetterdienste aufrufen. Dieselbe App holt Wetter, Vorhersage und Schneehöhe automatisch, sobald sie als eigene Seite läuft. Bis dahin führen die Links direkt zu den offiziellen Berichten.","lLifts":"Lifte & Pisten","lSnow":"Schneebericht","lCams":"Webcams","lAval":"Lawinenlage","lApple":"Route in Karten","lGoogle":"Route in Google Maps","lTraffic1":"ASFINAG Verkehrslage","lTraffic2":"ÖAMTC Verkehr","lRoad":"Zufahrt & Kettenpflicht","tripEyebrow":"Anfahrt","howFar":"Wie weit ist es nach {n}?","useLoc":"Meinen Standort verwenden","otherStart":"Anderer Startort","startPh":"oder Startort eingeben","calcBtn":"Rechnen","privacyNote":"Der Standort bleibt im Browser und geht nur an den Routendienst und an Open-Meteo.","locating":"Standort wird bestimmt …","locBlocked":"Der Standort ist für diese Seite gesperrt. In den Einstellungen freigeben — oder den Startort eintippen.","locFailed":"Der Standort ließ sich nicht bestimmen. Tippe den Startort ein.","noGeo":"Dieses Gerät gibt keinen Standort her. Tippe den Startort ein.","placeNotFound":"Diesen Ort finde ich nicht.","fromX":"Von {n}","toX":"nach {n}","airline":"Luftlinie","byRoad":"Fahrstrecke","driveTime":"Fahrzeit","routeCalc":"Route wird berechnet …","routeNote":"Fahrzeit ohne Verkehr, über die schnellste Straßenverbindung.","routeFail":"Der Routendienst ist von hier aus nicht erreichbar — die Luftlinie stimmt trotzdem. Für Strecke und Fahrbahn die Links unten.","routeWx":"Wetter entlang der Strecke","startPt":"Start","destPt":"Ziel","dry":"trocken","vSnow":"<b>Mit Schneefahrbahn rechnen.</b> An {k} von {n} Punkten fällt Schnee bei Temperaturen um den Gefrierpunkt. Winterreifen, Ketten griffbereit.","vFrost":"<b>Trocken, aber Frost.</b> Kälteste Stelle {t} °C — in der Früh und im Schatten mit Glätte rechnen.","vClear":"<b>Keine Schneefälle auf der Strecke</b>, überall über null Grad. Kälteste Stelle {t} °C.","vDisclaimer":"Das ist aus Wetterdaten an fünf Punkten der Route abgeleitet, kein amtlicher Straßenbericht. Vor der Abfahrt die Links prüfen.","hShort":"h","minShort":"min","langLabel":"Sprache","AT":"Österreich","CH":"Schweiz","FR":"Frankreich","IT":"Italien","DE":"Deutschland","SI":"Slowenien","LI":"Liechtenstein"},
+ de:{"tagline":"Packliste für den nächsten Skitag","nobody":"Noch niemand eingetragen","allPacked":"Alles gepackt. Gute Fahrt!","missOne":"{n} Teil fehlt noch","missMany":"{n} Teile fehlen noch","ofTotal":"{done} von {total}","target":"Ziel: {n}","noTarget":"Noch kein Skigebiet gewählt.","personOne":"{n} Person","personMany":"{n} Personen","reset":"Alle Haken für die nächste Reise löschen","resetAgain":"Wirklich alle Haken löschen? Nochmal tippen.","gear":"Gepäck","common":"Gemeinsam","commonGear":"Gemeinsame Ausrüstung","forPerson":"Für {n}","whoComes":"Wer fährt mit?","whoHint":"Trage oben jede Person ein, die mitkommt — jede bekommt ihre eigene Liste mit allen Teilen. Die Namen bleiben auf diesem Gerät gespeichert, beim nächsten Öffnen sind sie wieder da.","suggestions":"Vorschläge","suggestion":"Vorschlag","addItem":"Eigenes Teil hinzufügen","itemPh":"Was soll noch mit?","addBtn":"Dazu","newPerson":"Neue Person","editPerson":"Person bearbeiten","namePh":"Name","create":"Anlegen","saveBtn":"Speichern","removePerson":"Person entfernen","reallyAgain":"Wirklich? Nochmal tippen","cancel":"Abbrechen","personHint":"Jede Person bekommt ihre eigene Liste mit allen Teilen.","delItem":"Teil löschen","addPersonLabel":"Person hinzufügen","targetEyebrow":"Ziel","whichResort":"In welches Skigebiet fahren wir?","searchPh":"Gebiet suchen oder unten wählen","searchBtn":"Suchen","chooseCountry":"Land wählen","chooseRegion":"Region wählen.","countryCrumb":"Land","hits":"{n} Treffer für „{q}“","backCountries":"Auswahl nach Land","catalogue":"Verzeichnis: {n} Skigebiete in den Alpen.","inRegion":"{n} Gebiete in {r}.","noHit":"Kein Gebiet dieses Namens im Verzeichnis. Tippe auf „Suchen“, dann frage ich die Ortssuche.","searching":"Suche „{q}“ …","notFound":"Kein Ort mit diesem Namen gefunden.","lookAnyway":"Trotzdem nachsehen:","geoUnreachable":"Die Ortssuche ist von hier aus nicht erreichbar.","whichPlace":"Welcher Ort?","loadingWx":"Hole Wetter und Schnee für {n} …","modelH":"Modellhöhe {m} m","wind":"Wind","snowDepth":"Schneehöhe","atModel":"am Modellpunkt","freezing":"Nullgrad\u00adgrenze","newSnow":"Neuschnee","next3":"nächste 3 Tage","liftsNote":"Lifte und Pisten in Betrieb gibt kein Wetterdienst her — die meldet nur das Gebiet selbst. Ein Tipp auf „Lifte & Pisten“ führt zum aktuellen Bericht.","blockedNote":"Live-Daten sind an dieser Stelle gesperrt — diese Vorschau darf keine Wetterdienste aufrufen. Dieselbe App holt Wetter, Vorhersage und Schneehöhe automatisch, sobald sie als eigene Seite läuft. Bis dahin führen die Links direkt zu den offiziellen Berichten.","lLifts":"Lifte & Pisten","lSnow":"Schneebericht","lCams":"Webcams","lAval":"Lawinenlage","lApple":"Route in Karten","lGoogle":"Route in Google Maps","lTraffic1":"ASFINAG Verkehrslage","lTraffic2":"ÖAMTC Verkehr","lRoad":"Zufahrt & Kettenpflicht","tripEyebrow":"Anfahrt","howFar":"Wie weit ist es nach {n}?","useLoc":"Meinen Standort verwenden","otherStart":"Anderer Startort","startPh":"oder Startort eingeben","calcBtn":"Rechnen","privacyNote":"Der Standort bleibt im Browser und geht nur an den Routendienst und an Open-Meteo.","locating":"Standort wird bestimmt …","locBlocked":"Der Standort ist für diese Seite gesperrt. In den Einstellungen freigeben — oder den Startort eintippen.","locFailed":"Der Standort ließ sich nicht bestimmen. Tippe den Startort ein.","noGeo":"Dieses Gerät gibt keinen Standort her. Tippe den Startort ein.","placeNotFound":"Diesen Ort finde ich nicht.","fromX":"Von {n}","toX":"nach {n}","airline":"Luftlinie","byRoad":"Fahrstrecke","driveTime":"Fahrzeit","routeCalc":"Route wird berechnet …","routeNote":"Fahrzeit ohne Verkehr, über die schnellste Straßenverbindung.","routeFail":"Der Routendienst ist von hier aus nicht erreichbar — die Luftlinie stimmt trotzdem. Für Strecke und Fahrbahn die Links unten.","routeWx":"Wetter entlang der Strecke","startPt":"Start","destPt":"Ziel","dry":"trocken","vSnow":"<b>Mit Schneefahrbahn rechnen.</b> An {k} von {n} Punkten fällt Schnee bei Temperaturen um den Gefrierpunkt. Winterreifen, Ketten griffbereit.","vFrost":"<b>Trocken, aber Frost.</b> Kälteste Stelle {t} °C — in der Früh und im Schatten mit Glätte rechnen.","vClear":"<b>Keine Schneefälle auf der Strecke</b>, überall über null Grad. Kälteste Stelle {t} °C.","vDisclaimer":"Das ist aus Wetterdaten an fünf Punkten der Route abgeleitet, kein amtlicher Straßenbericht. Vor der Abfahrt die Links prüfen.","hShort":"h","minShort":"min","langLabel":"Sprache","AT":"Österreich","CH":"Schweiz","FR":"Frankreich","IT":"Italien","DE":"Deutschland","SI":"Slowenien","LI":"Liechtenstein"},
  en:{"tagline":"Packing list for the next ski day","nobody":"Nobody added yet","allPacked":"All packed. Have a good trip!","missOne":"{n} item still missing","missMany":"{n} items still missing","ofTotal":"{done} of {total}","target":"Destination: {n}","noTarget":"No resort chosen yet.","personOne":"{n} person","personMany":"{n} people","reset":"Clear all ticks for the next trip","resetAgain":"Really clear every tick? Tap again.","gear":"Luggage","common":"Shared","commonGear":"Shared equipment","forPerson":"For {n}","whoComes":"Who is coming?","whoHint":"Add everyone coming along above — each gets their own list of items. The names stay on this device and are there again next time you open the app.","suggestions":"Suggestions","suggestion":"Suggestion","addItem":"Add your own item","itemPh":"What else should come along?","addBtn":"Add","newPerson":"New person","editPerson":"Edit person","namePh":"Name","create":"Create","saveBtn":"Save","removePerson":"Remove person","reallyAgain":"Really? Tap again","cancel":"Cancel","personHint":"Everyone gets their own list with all the items.","delItem":"Delete item","addPersonLabel":"Add person","targetEyebrow":"Destination","whichResort":"Which ski resort are we going to?","searchPh":"Search a resort or pick below","searchBtn":"Search","chooseCountry":"Choose a country","chooseRegion":"Choose a region.","countryCrumb":"Country","hits":"{n} matches for “{q}”","backCountries":"Back to countries","catalogue":"Directory: {n} ski resorts in the Alps.","inRegion":"{n} resorts in {r}.","noHit":"No resort of that name in the directory. Tap “Search” and I will ask the place lookup.","searching":"Searching “{q}” …","notFound":"No place found with that name.","lookAnyway":"Look it up anyway:","geoUnreachable":"The place lookup cannot be reached from here.","whichPlace":"Which place?","loadingWx":"Fetching weather and snow for {n} …","modelH":"Model altitude {m} m","wind":"Wind","snowDepth":"Snow depth","atModel":"at the model point","freezing":"Freezing level","newSnow":"Fresh snow","next3":"next 3 days","liftsNote":"No weather service reports which lifts and pistes are open — only the resort itself does. Tap “Lifts & pistes” for the current report.","blockedNote":"Live data is blocked here — this preview may not call weather services. The same app fetches weather, forecast and snow depth by itself once it runs as its own page. Until then the links lead straight to the official reports.","lLifts":"Lifts & pistes","lSnow":"Snow report","lCams":"Webcams","lAval":"Avalanche report","lApple":"Route in Maps","lGoogle":"Route in Google Maps","lTraffic1":"ASFINAG traffic","lTraffic2":"ÖAMTC traffic","lRoad":"Access & chain rules","tripEyebrow":"Getting there","howFar":"How far is it to {n}?","useLoc":"Use my location","otherStart":"Different starting point","startPh":"or type a starting point","calcBtn":"Calculate","privacyNote":"Your location stays in the browser and only goes to the routing service and Open-Meteo.","locating":"Finding your location …","locBlocked":"Location is blocked for this page. Allow it in your settings — or type a starting point.","locFailed":"Your location could not be determined. Type a starting point.","noGeo":"This device offers no location. Type a starting point.","placeNotFound":"I cannot find that place.","fromX":"From {n}","toX":"to {n}","airline":"Straight line","byRoad":"By road","driveTime":"Driving time","routeCalc":"Calculating the route …","routeNote":"Driving time without traffic, on the fastest road connection.","routeFail":"The routing service cannot be reached from here — the straight-line distance still holds. Use the links below for the road.","routeWx":"Weather along the route","startPt":"Start","destPt":"End","dry":"dry","vSnow":"<b>Expect snow on the road.</b> At {k} of {n} points snow is falling around freezing. Winter tyres, chains within reach.","vFrost":"<b>Dry, but frost.</b> Coldest point {t} °C — expect ice in the morning and in the shade.","vClear":"<b>No snowfall along the route</b>, above zero everywhere. Coldest point {t} °C.","vDisclaimer":"This is derived from weather data at five points along the route, not an official road report. Check the links before setting off.","hShort":"h","minShort":"min","langLabel":"Language","AT":"Austria","CH":"Switzerland","FR":"France","IT":"Italy","DE":"Germany","SI":"Slovenia","LI":"Liechtenstein"},
  fr:{"tagline":"Liste pour la prochaine journée de ski","nobody":"Personne pour l'instant","allPacked":"Tout est prêt. Bonne route !","missOne":"Il manque encore {n} article","missMany":"Il manque encore {n} articles","ofTotal":"{done} sur {total}","target":"Destination : {n}","noTarget":"Aucune station choisie.","personOne":"{n} personne","personMany":"{n} personnes","reset":"Effacer toutes les coches pour le prochain voyage","resetAgain":"Vraiment tout effacer ? Touchez encore.","gear":"Bagages","common":"Commun","commonGear":"Équipement commun","forPerson":"Pour {n}","whoComes":"Qui part avec nous ?","whoHint":"Ajoutez ci-dessus chaque personne du voyage — chacune reçoit sa propre liste. Les noms restent sur cet appareil et seront là à la prochaine ouverture.","suggestions":"Suggestions","suggestion":"Suggestion","addItem":"Ajouter un article","itemPh":"Quoi d'autre ?","addBtn":"Ajouter","newPerson":"Nouvelle personne","editPerson":"Modifier la personne","namePh":"Nom","create":"Créer","saveBtn":"Enregistrer","removePerson":"Supprimer la personne","reallyAgain":"Vraiment ? Touchez encore","cancel":"Annuler","personHint":"Chaque personne reçoit sa propre liste avec tous les articles.","delItem":"Supprimer l'article","addPersonLabel":"Ajouter une personne","targetEyebrow":"Destination","whichResort":"Dans quelle station allons-nous ?","searchPh":"Chercher une station ou choisir ci-dessous","searchBtn":"Chercher","chooseCountry":"Choisir un pays","chooseRegion":"Choisir une région.","countryCrumb":"Pays","hits":"{n} résultats pour « {q} »","backCountries":"Retour aux pays","catalogue":"Répertoire : {n} stations de ski dans les Alpes.","inRegion":"{n} stations en {r}.","noHit":"Aucune station de ce nom dans le répertoire. Touchez « Chercher » et j'interroge la recherche de lieux.","searching":"Recherche de « {q} » …","notFound":"Aucun lieu trouvé sous ce nom.","lookAnyway":"Chercher quand même :","geoUnreachable":"La recherche de lieux est injoignable d'ici.","whichPlace":"Quel lieu ?","loadingWx":"Récupération de la météo et de la neige pour {n} …","modelH":"Altitude du modèle {m} m","wind":"Vent","snowDepth":"Hauteur de neige","atModel":"au point du modèle","freezing":"Isotherme 0 °C","newSnow":"Neige fraîche","next3":"3 prochains jours","liftsNote":"Aucun service météo ne dit quelles remontées et pistes sont ouvertes — seule la station le publie. Touchez « Remontées & pistes » pour le bulletin actuel.","blockedNote":"Les données en direct sont bloquées ici — cet aperçu ne peut pas appeler de service météo. La même application récupère météo, prévisions et hauteur de neige dès qu'elle tourne sur sa propre page. D'ici là, les liens mènent aux bulletins officiels.","lLifts":"Remontées & pistes","lSnow":"Bulletin neige","lCams":"Webcams","lAval":"Risque d'avalanche","lApple":"Itinéraire dans Plans","lGoogle":"Itinéraire dans Google Maps","lTraffic1":"Trafic ASFINAG","lTraffic2":"Trafic ÖAMTC","lRoad":"Accès & chaînes obligatoires","tripEyebrow":"Trajet","howFar":"À quelle distance est {n} ?","useLoc":"Utiliser ma position","otherStart":"Autre point de départ","startPh":"ou saisir un point de départ","calcBtn":"Calculer","privacyNote":"Votre position reste dans le navigateur et ne va qu'au service d'itinéraire et à Open-Meteo.","locating":"Localisation en cours …","locBlocked":"La position est bloquée pour cette page. Autorisez-la dans les réglages — ou saisissez un point de départ.","locFailed":"Impossible de déterminer votre position. Saisissez un point de départ.","noGeo":"Cet appareil ne fournit pas de position. Saisissez un point de départ.","placeNotFound":"Je ne trouve pas ce lieu.","fromX":"De {n}","toX":"à {n}","airline":"À vol d'oiseau","byRoad":"Par la route","driveTime":"Temps de trajet","routeCalc":"Calcul de l'itinéraire …","routeNote":"Temps de trajet sans circulation, par la route la plus rapide.","routeFail":"Le service d'itinéraire est injoignable d'ici — la distance à vol d'oiseau reste valable. Pour la route, voir les liens ci-dessous.","routeWx":"Météo le long du trajet","startPt":"Départ","destPt":"Arrivée","dry":"sec","vSnow":"<b>Attendez-vous à une chaussée enneigée.</b> Sur {k} des {n} points, il neige autour de zéro. Pneus hiver, chaînes à portée de main.","vFrost":"<b>Sec, mais gel.</b> Point le plus froid {t} °C — verglas probable le matin et à l'ombre.","vClear":"<b>Pas de chutes de neige sur le trajet</b>, au-dessus de zéro partout. Point le plus froid {t} °C.","vDisclaimer":"Déduit de données météo en cinq points du trajet, ce n'est pas un bulletin routier officiel. Vérifiez les liens avant de partir.","hShort":"h","minShort":"min","langLabel":"Langue","AT":"Autriche","CH":"Suisse","FR":"France","IT":"Italie","DE":"Allemagne","SI":"Slovénie","LI":"Liechtenstein"},
  it:{"tagline":"Lista per la prossima giornata sugli sci","nobody":"Ancora nessuno","allPacked":"Tutto pronto. Buon viaggio!","missOne":"Manca ancora {n} articolo","missMany":"Mancano ancora {n} articoli","ofTotal":"{done} di {total}","target":"Destinazione: {n}","noTarget":"Nessun comprensorio scelto.","personOne":"{n} persona","personMany":"{n} persone","reset":"Cancella tutte le spunte per il prossimo viaggio","resetAgain":"Cancellare davvero tutto? Tocca di nuovo.","gear":"Bagaglio","common":"In comune","commonGear":"Attrezzatura comune","forPerson":"Per {n}","whoComes":"Chi viene?","whoHint":"Aggiungi sopra ogni persona che viene — ognuna riceve la sua lista con tutti gli articoli. I nomi restano su questo dispositivo e ci saranno anche alla prossima apertura.","suggestions":"Suggerimenti","suggestion":"Suggerimento","addItem":"Aggiungi un articolo","itemPh":"Cos'altro serve?","addBtn":"Aggiungi","newPerson":"Nuova persona","editPerson":"Modifica persona","namePh":"Nome","create":"Crea","saveBtn":"Salva","removePerson":"Rimuovi persona","reallyAgain":"Davvero? Tocca di nuovo","cancel":"Annulla","personHint":"Ogni persona riceve la propria lista con tutti gli articoli.","delItem":"Elimina articolo","addPersonLabel":"Aggiungi persona","targetEyebrow":"Destinazione","whichResort":"In quale comprensorio andiamo?","searchPh":"Cerca un comprensorio o scegli sotto","searchBtn":"Cerca","chooseCountry":"Scegli il paese","chooseRegion":"Scegli la regione.","countryCrumb":"Paese","hits":"{n} risultati per «{q}»","backCountries":"Torna ai paesi","catalogue":"Elenco: {n} comprensori sciistici nelle Alpi.","inRegion":"{n} comprensori in {r}.","noHit":"Nessun comprensorio con questo nome nell'elenco. Tocca «Cerca» e interrogo la ricerca dei luoghi.","searching":"Cerco «{q}» …","notFound":"Nessun luogo trovato con questo nome.","lookAnyway":"Cerca comunque:","geoUnreachable":"La ricerca dei luoghi non è raggiungibile da qui.","whichPlace":"Quale luogo?","loadingWx":"Recupero meteo e neve per {n} …","modelH":"Quota del modello {m} m","wind":"Vento","snowDepth":"Altezza neve","atModel":"al punto del modello","freezing":"Quota zero termico","newSnow":"Neve fresca","next3":"prossimi 3 giorni","liftsNote":"Nessun servizio meteo dice quali impianti e piste sono aperti — lo comunica solo il comprensorio. Tocca «Impianti & piste» per il bollettino attuale.","blockedNote":"I dati in tempo reale sono bloccati qui — questa anteprima non può chiamare servizi meteo. La stessa app recupera meteo, previsioni e altezza neve da sola non appena gira come pagina propria. Fino ad allora i link portano ai bollettini ufficiali.","lLifts":"Impianti & piste","lSnow":"Bollettino neve","lCams":"Webcam","lAval":"Pericolo valanghe","lApple":"Percorso in Mappe","lGoogle":"Percorso in Google Maps","lTraffic1":"Traffico ASFINAG","lTraffic2":"Traffico ÖAMTC","lRoad":"Accesso & obbligo catene","tripEyebrow":"Viaggio","howFar":"Quanto dista {n}?","useLoc":"Usa la mia posizione","otherStart":"Altro punto di partenza","startPh":"oppure inserisci un punto di partenza","calcBtn":"Calcola","privacyNote":"La posizione resta nel browser e va solo al servizio di percorso e a Open-Meteo.","locating":"Determino la posizione …","locBlocked":"La posizione è bloccata per questa pagina. Autorizzala nelle impostazioni — oppure inserisci un punto di partenza.","locFailed":"Non è stato possibile determinare la posizione. Inserisci un punto di partenza.","noGeo":"Questo dispositivo non fornisce la posizione. Inserisci un punto di partenza.","placeNotFound":"Questo luogo non lo trovo.","fromX":"Da {n}","toX":"a {n}","airline":"In linea d'aria","byRoad":"Su strada","driveTime":"Tempo di guida","routeCalc":"Calcolo il percorso …","routeNote":"Tempo di guida senza traffico, sul collegamento stradale più veloce.","routeFail":"Il servizio di percorso non è raggiungibile da qui — la distanza in linea d'aria vale comunque. Per la strada, i link qui sotto.","routeWx":"Meteo lungo il percorso","startPt":"Partenza","destPt":"Arrivo","dry":"asciutto","vSnow":"<b>Aspettati fondo innevato.</b> In {k} punti su {n} nevica attorno allo zero. Gomme invernali, catene a portata di mano.","vFrost":"<b>Asciutto, ma gelo.</b> Punto più freddo {t} °C — al mattino e all'ombra aspettati ghiaccio.","vClear":"<b>Nessuna nevicata sul percorso</b>, ovunque sopra lo zero. Punto più freddo {t} °C.","vDisclaimer":"Dedotto da dati meteo in cinque punti del percorso, non è un bollettino stradale ufficiale. Controlla i link prima di partire.","hShort":"h","minShort":"min","langLabel":"Lingua","AT":"Austria","CH":"Svizzera","FR":"Francia","IT":"Italia","DE":"Germania","SI":"Slovenia","LI":"Liechtenstein"},
@@ -513,8 +535,8 @@ function ringSvg(done, total, size, stroke){
   var r = (size - stroke) / 2, c = 2 * Math.PI * r;
   var frac = total ? done / total : 0;
   return '<svg width="'+size+'" height="'+size+'" viewBox="0 0 '+size+' '+size+'">'+
-    '<circle cx="'+size/2+'" cy="'+size/2+'" r="'+r+'" fill="none" stroke="#e2d6bf" stroke-width="'+stroke+'"/>'+
-    '<circle cx="'+size/2+'" cy="'+size/2+'" r="'+r+'" fill="none" stroke="'+(frac>=1?"#4e7a4f":"#e8b84b")+'" stroke-width="'+stroke+
+    '<circle cx="'+size/2+'" cy="'+size/2+'" r="'+r+'" fill="none" stroke="#cbdded" stroke-width="'+stroke+'"/>'+
+    '<circle cx="'+size/2+'" cy="'+size/2+'" r="'+r+'" fill="none" stroke="'+(frac>=1?"#2f6b4f":"#efb43d")+'" stroke-width="'+stroke+
       '" stroke-linecap="round" stroke-dasharray="'+c.toFixed(1)+'" stroke-dashoffset="'+((1-frac)*c).toFixed(1)+'"/></svg>';
 }
 
@@ -549,7 +571,7 @@ function renderPersonForm(){
   if (!personForm){ box.innerHTML = ""; return; }
   var isNew = personForm.mode === "new";
   var cur = isNew ? "" : (personById(personForm.id) ? personById(personForm.id).name : "");
-  box.innerHTML = '<div class="panel" style="margin-top:12px">'+
+  box.innerHTML = '<div class="panel result" style="margin-top:12px">'+
     '<div class="eyebrow">'+esc(isNew ? t("newPerson") : t("editPerson"))+'</div>'+
     '<div class="field" style="margin-top:9px"><input type="text" id="pname" maxlength="24" '+
       'placeholder="'+esc(t("namePh"))+'" value="'+esc(cur)+'" autocomplete="off">'+
@@ -647,6 +669,8 @@ function renderHead(){
     ? t("nobody")
     : (open === 0 ? t("allPacked")
         : t(open === 1 ? "missOne" : "missMany", {n: open}) + " · " + t("ofTotal", {done: p.done, total: p.total}));
+  var gt = document.getElementById("geartail");
+  if (gt) gt.textContent = p.total ? p.done + "/" + p.total : "";
   document.getElementById("footnote").textContent =
     (st.resort ? t("target", {n: st.resort.name}) : t("noTarget")) +
     (st.people.length ? " · " + t(st.people.length === 1 ? "personOne" : "personMany", {n: st.people.length}) : "");
@@ -765,8 +789,9 @@ function navState(){
 }
 
 function askMarkup(){
-  return '<div class="panel"><div class="ask">'+
-    '<div class="eyebrow">'+esc(t("targetEyebrow"))+'</div>'+
+  return '<div class="sechead"><span class="eyebrow">'+esc(t("targetEyebrow"))+'</span>'+
+    '<span class="rule"></span><span class="tail">'+ALL_RESORTS.length+'</span></div>'+
+    '<div class="panel"><div class="ask">'+
     '<div class="ask-q">'+esc(t("whichResort"))+'</div>'+
     '<div class="field"><input type="text" id="q" placeholder="'+esc(t("searchPh"))+'" '+
       'value="" autocomplete="off" autocorrect="off" spellcheck="false">'+
@@ -884,7 +909,7 @@ function pickResort(r){
   pick({name: r.n, lat: r.la, lon: r.lo, q: resortQuery(r), region: r.reg, cc: r.c, hoehe: r.e});
 }
 
-function wxBox(inner){ document.getElementById("wx").innerHTML = '<div class="panel" style="margin-top:12px">'+inner+'</div>'; }
+function wxBox(inner){ document.getElementById("wx").innerHTML = '<div class="panel result" style="margin-top:12px">'+inner+'</div>'; }
 
 function pick(r){
   st.resort = r; save();
@@ -901,7 +926,14 @@ function jumpToWeather(){
   if (!el) return;
   var sanft = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   setTimeout(function(){
-    el.scrollIntoView({behavior: sanft ? "smooth" : "auto", block: "start"});
+    /* Der klebende Kopf waechst am iPhone mit der Statusleiste - also messen,
+       nicht raten, sonst verschwindet die Ueberschrift darunter. */
+    var kopf = document.querySelector("header");
+    var abstand = (kopf ? kopf.getBoundingClientRect().height : 120) + 10;
+    var ziel = el.getBoundingClientRect().top + window.pageYOffset - abstand;
+    if (ziel < 0) ziel = 0;
+    try { window.scrollTo({top: ziel, behavior: sanft ? "smooth" : "auto"}); }
+    catch(e){ window.scrollTo(0, ziel); }
   }, 60);
 }
 
@@ -1046,8 +1078,10 @@ function hhmm(min){
 
 function renderTrip(){
   if (!st.resort){ tripEl.innerHTML = ""; return; }
-  var h = '<div class="panel"><div class="eyebrow">'+esc(t("tripEyebrow"))+'</div>'+
-    '<div class="ask-q" style="margin-top:4px">'+esc(t("howFar", {n: st.resort.name}))+'</div>'+
+  var h = '<div class="sechead"><span class="eyebrow">'+esc(t("tripEyebrow"))+'</span>'+
+    '<span class="rule"></span></div>'+
+    '<div class="panel">'+
+    '<div class="ask-q">'+esc(t("howFar", {n: st.resort.name}))+'</div>'+
     '<div class="chips" style="margin-top:11px">'+
       '<button class="chip" id="geo">'+esc(t("useLoc"))+'</button>'+
       (st.start ? '<button class="chip" id="restart">'+esc(t("otherStart"))+'</button>' : '')+
@@ -1074,7 +1108,7 @@ function renderTrip(){
 
 function tripBox(inner){
   var el = document.getElementById("tripout");
-  if (el) el.innerHTML = '<div class="panel" style="margin-top:12px">'+inner+'</div>';
+  if (el) el.innerHTML = '<div class="panel result" style="margin-top:12px">'+inner+'</div>';
 }
 
 function useGeolocation(){
