@@ -1,4 +1,4 @@
-/* Service Worker für Skipack.
+/* Service Worker für SkiPack.
    Zweck: Android installiert die Seite erst dann als echte App, wenn sie einen
    Service Worker mitbringt - und im Funkloch am Berg bleibt die Liste bedienbar.
 

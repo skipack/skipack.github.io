@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 220" width="860" height="220" role="img" aria-label="Skipack">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 220" width="860" height="220" role="img" aria-label="SkiPack">
   <defs>
     <style>@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&amp;display=swap");</style>
     <linearGradient id="wsky" x1="0" y1="0" x2="0" y2="1">
@@ -27,7 +27,7 @@
   </g>
   <rect x="20" y="30" width="160" height="160" rx="38" fill="none" stroke="#4a3728" stroke-width="3"/>
 
-  <text x="212" y="140" font-family="Fraunces, Georgia, serif" font-weight="700" font-size="92" fill="#3f3226">Skipack</text>
+  <text x="212" y="140" font-family="Fraunces, Georgia, serif" font-weight="700" font-size="92" fill="#3f3226">SkiPack</text>
   <path d="M214 62 q16 -11 32 -1 q-16 5 -32 1 Z" fill="#ffffff" stroke="#4a3728" stroke-width="1.5"/>
   <path d="M212 168 C320 158 470 174 600 168 C700 163 760 170 820 166" stroke="#4a3728" stroke-width="3" fill="none" stroke-linecap="round"/>
   <g fill="#a9cadd"><circle cx="700" cy="70" r="4"/><circle cx="736" cy="92" r="3"/><circle cx="672" cy="100" r="2.5"/></g>

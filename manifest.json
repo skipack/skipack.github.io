@@ -1,6 +1,6 @@
 {
-  "name": "Skipack",
-  "short_name": "Skipack",
+  "name": "SkiPack",
+  "short_name": "SkiPack",
   "description": "Packliste für den Skitag: 425 Alpen-Skigebiete mit Wetter, Schnee und Anfahrt.",
   "start_url": "./index.html",
   "scope": "./",

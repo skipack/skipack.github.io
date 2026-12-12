@@ -1,10 +1,13 @@
-# Skipack
+# SkiPack
 
-Packliste für unsere Skiausflüge — vier Personen, gemeinsame Ausrüstung, dazu Wetter,
-Schneehöhe und Nullgradgrenze im gewählten Skigebiet.
+Packliste für den Skitag. Jede mitfahrende Person hakt ihre eigene Liste ab, dazu kommen
+gemeinsame Ausrüstung, 425 Skigebiete der Alpen mit Wetter, Schneehöhe und Nullgradgrenze
+sowie Entfernung, Fahrzeit und Streckenwetter für die Anfahrt. Zehn Sprachen.
 
-Eine einzelne HTML-Datei, keine Abhängigkeiten, kein Build. Die Haken werden im
-`localStorage` des jeweiligen Geräts gespeichert.
+Eine einzelne HTML-Datei, keine Abhängigkeiten, kein Build, kein Server, kein Konto.
+Namen und Haken liegen im `localStorage` des jeweiligen Geräts und verlassen es nicht.
+
+**Live:** https://dieterminarik-star.github.io/SkiPack/
 
 ## Dateien
 
