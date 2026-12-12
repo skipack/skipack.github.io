@@ -1328,4 +1328,14 @@ document.getElementById("footsnowman").innerHTML =
 /* ======================= Start ======================= */
 renderResort();
 render();
+
+/* Service Worker: macht die App auf Android installierbar und hält sie im
+   Funkloch bedienbar. Scheitert die Anmeldung (etwa in einer Vorschau ohne
+   sw.js), läuft die App unverändert weiter. */
+if ("serviceWorker" in navigator &&
+    (location.protocol === "https:" || location.hostname === "localhost")){
+  window.addEventListener("load", function(){
+    navigator.serviceWorker.register("sw.js").catch(function(){});
+  });
+}
 </script>

@@ -13,6 +13,7 @@ Eine einzelne HTML-Datei, keine Abhängigkeiten, kein Build. Die Haken werden im
 | `index.html` | Die ganze App |
 | `manifest.json` | Name und Icons für „Zum Home-Bildschirm" |
 | `logo/` | Logo als SVG, App-Icons in 180/192/512/1024 px |
+| `sw.js` | Service Worker: Installierbarkeit auf Android, Bedienbarkeit ohne Empfang |
 | `build_artifact.py` | Erzeugt `artifact.html` für die Claude-Artifact-Fassung |
 | `artifact.html` | Abgeleitet — nie von Hand bearbeiten |
 
@@ -32,6 +33,16 @@ mit?" und legt an, was eingetippt wird. Über „+ Person" kommen weitere dazu, 
 
 Die Namen liegen im `localStorage` des jeweiligen Geräts und sind beim nächsten Öffnen wieder da.
 Sie verlassen das Gerät nicht: zwei Leute, die dieselbe Adresse öffnen, sehen einander nicht.
+
+## Auf dem Telefon
+
+**iPhone:** in Safari öffnen, Teilen, „Zum Home-Bildschirm". **Android:** in Chrome öffnen,
+Menü, „App installieren". Beide starten danach im Vollbild mit eigenem Symbol.
+
+Der Service Worker legt Seite, Manifest und Symbole ab. Ohne Empfang bleibt die Packliste
+vollständig bedienbar; Wetter, Schnee und Route werden bewusst nie zwischengespeichert, damit
+keine veralteten Schneehöhen angezeigt werden. Nach einer neuen Fassung genügt einmal Öffnen
+mit Empfang — Seitenaufrufe gehen zuerst ans Netz.
 
 ## Datenquellen
 
