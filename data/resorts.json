@@ -1,0 +1,3402 @@
+[
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "Ischgl",
+  "la": 47.0126,
+  "lo": 10.2918,
+  "e": 1378
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "Sölden",
+  "la": 46.9667,
+  "lo": 11.0,
+  "e": 1368
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "St. Anton am Arlberg",
+  "la": 47.1275,
+  "lo": 10.2637,
+  "e": 1307
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "Kitzbühel",
+  "la": 47.4464,
+  "lo": 12.3922,
+  "e": 751
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "Mayrhofen",
+  "la": 47.1667,
+  "lo": 11.8667,
+  "e": 633
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "Serfaus",
+  "la": 47.0402,
+  "lo": 10.6034,
+  "e": 1449
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "Fiss",
+  "la": 47.0571,
+  "lo": 10.6175,
+  "e": 1464
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "Ladis",
+  "la": 47.0746,
+  "lo": 10.6495,
+  "e": 1193
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "Obergurgl",
+  "la": 46.8667,
+  "lo": 11.0167,
+  "e": 2019
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "Hochgurgl",
+  "la": 46.9,
+  "lo": 11.05,
+  "e": 2111
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "Seefeld in Tirol",
+  "la": 47.3302,
+  "lo": 11.1879,
+  "e": 1180
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "Kühtai",
+  "la": 47.2135,
+  "lo": 11.0231,
+  "e": 2017
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "Axamer Lizum",
+  "la": 47.2311,
+  "lo": 11.2789,
+  "e": 876
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "Stubaital",
+  "la": 47.1167,
+  "lo": 11.3167,
+  "e": 970
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "Zell am Ziller",
+  "la": 47.2333,
+  "lo": 11.8833,
+  "e": 578
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "Gerlos",
+  "la": 47.2246,
+  "lo": 12.0301,
+  "e": 1274
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "Fügen",
+  "la": 47.347,
+  "lo": 11.8494,
+  "e": 544
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "Alpbach",
+  "la": 47.3988,
+  "lo": 11.9437,
+  "e": 971
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "Westendorf",
+  "la": 47.4321,
+  "lo": 12.2141,
+  "e": 782
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "Brixen im Thale",
+  "la": 47.45,
+  "lo": 12.25,
+  "e": 798
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "Ellmau",
+  "la": 47.5138,
+  "lo": 12.2994,
+  "e": 791
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "Going am Wilden Kaiser",
+  "la": 47.5133,
+  "lo": 12.3316,
+  "e": 765
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "St. Johann in Tirol",
+  "la": 47.5233,
+  "lo": 12.4232,
+  "e": 659
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "Fieberbrunn",
+  "la": 47.4763,
+  "lo": 12.5435,
+  "e": 777
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "Waidring",
+  "la": 47.5833,
+  "lo": 12.5667,
+  "e": 796
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "Lermoos",
+  "la": 47.4036,
+  "lo": 10.8807,
+  "e": 985
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "Ehrwald",
+  "la": 47.4,
+  "lo": 10.9167,
+  "e": 973
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "Biberwier",
+  "la": 47.3833,
+  "lo": 10.9,
+  "e": 974
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "Reutte",
+  "la": 47.4833,
+  "lo": 10.7167,
+  "e": 856
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "Nauders",
+  "la": 46.8886,
+  "lo": 10.5013,
+  "e": 1343
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "Galtür",
+  "la": 46.9667,
+  "lo": 10.1833,
+  "e": 1592
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "Kappl",
+  "la": 47.0667,
+  "lo": 10.3833,
+  "e": 1321
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "Landeck",
+  "la": 47.1399,
+  "lo": 10.5659,
+  "e": 789
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "Imst",
+  "la": 47.245,
+  "lo": 10.7397,
+  "e": 823
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "Hochoetz",
+  "la": 47.2,
+  "lo": 10.9,
+  "e": 812
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "Niederau",
+  "la": 47.4062,
+  "lo": 12.0378,
+  "e": 898
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "Kirchberg in Tirol",
+  "la": 47.4454,
+  "lo": 12.316,
+  "e": 823
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "Jochberg",
+  "la": 47.3792,
+  "lo": 12.4181,
+  "e": 931
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "Pertisau",
+  "la": 47.4406,
+  "lo": 11.6923,
+  "e": 929
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "Achenkirch",
+  "la": 47.5266,
+  "lo": 11.7056,
+  "e": 911
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "Steinach am Brenner",
+  "la": 47.0833,
+  "lo": 11.4667,
+  "e": 1139
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "Matrei in Osttirol",
+  "la": 47.0,
+  "lo": 12.5333,
+  "e": 946
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "Lienz",
+  "la": 46.8289,
+  "lo": 12.769,
+  "e": 681
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "St. Jakob in Defereggen",
+  "la": 46.9197,
+  "lo": 12.3314,
+  "e": 1482
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "Kals am Großglockner",
+  "la": 47.0023,
+  "lo": 12.6455,
+  "e": 1325
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "Sillian",
+  "la": 46.7528,
+  "lo": 12.4211,
+  "e": 1218
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "Obertilliach",
+  "la": 46.7106,
+  "lo": 12.6144,
+  "e": 1472
+ },
+ {
+  "c": "AT",
+  "r": "Salzburg",
+  "n": "Saalbach-Hinterglemm",
+  "la": 47.3914,
+  "lo": 12.6364,
+  "e": 1003
+ },
+ {
+  "c": "AT",
+  "r": "Salzburg",
+  "n": "Zell am See",
+  "la": 47.3231,
+  "lo": 12.7984,
+  "e": 764
+ },
+ {
+  "c": "AT",
+  "r": "Salzburg",
+  "n": "Kaprun",
+  "la": 47.2724,
+  "lo": 12.7599,
+  "e": 786
+ },
+ {
+  "c": "AT",
+  "r": "Salzburg",
+  "n": "Bad Gastein",
+  "la": 47.1155,
+  "lo": 13.1347,
+  "e": 998
+ },
+ {
+  "c": "AT",
+  "r": "Salzburg",
+  "n": "Bad Hofgastein",
+  "la": 47.1727,
+  "lo": 13.0987,
+  "e": 836
+ },
+ {
+  "c": "AT",
+  "r": "Salzburg",
+  "n": "Dorfgastein",
+  "la": 47.2417,
+  "lo": 13.1022,
+  "e": 819
+ },
+ {
+  "c": "AT",
+  "r": "Salzburg",
+  "n": "Obertauern",
+  "la": 47.2496,
+  "lo": 13.5577,
+  "e": 1770
+ },
+ {
+  "c": "AT",
+  "r": "Salzburg",
+  "n": "Flachau",
+  "la": 47.3441,
+  "lo": 13.3915,
+  "e": 907
+ },
+ {
+  "c": "AT",
+  "r": "Salzburg",
+  "n": "Wagrain",
+  "la": 47.3353,
+  "lo": 13.2989,
+  "e": 849
+ },
+ {
+  "c": "AT",
+  "r": "Salzburg",
+  "n": "St. Johann im Pongau",
+  "la": 47.35,
+  "lo": 13.2,
+  "e": 597
+ },
+ {
+  "c": "AT",
+  "r": "Salzburg",
+  "n": "Zauchensee",
+  "la": 47.3833,
+  "lo": 13.4167,
+  "e": 841
+ },
+ {
+  "c": "AT",
+  "r": "Salzburg",
+  "n": "Radstadt",
+  "la": 47.3833,
+  "lo": 13.45,
+  "e": 839
+ },
+ {
+  "c": "AT",
+  "r": "Salzburg",
+  "n": "Filzmoos",
+  "la": 47.4333,
+  "lo": 13.5167,
+  "e": 1051
+ },
+ {
+  "c": "AT",
+  "r": "Salzburg",
+  "n": "Mühlbach am Hochkönig",
+  "la": 47.3775,
+  "lo": 13.1293,
+  "e": 886
+ },
+ {
+  "c": "AT",
+  "r": "Salzburg",
+  "n": "Maria Alm",
+  "la": 47.4058,
+  "lo": 12.9012,
+  "e": 796
+ },
+ {
+  "c": "AT",
+  "r": "Salzburg",
+  "n": "Leogang",
+  "la": 47.4391,
+  "lo": 12.7611,
+  "e": 785
+ },
+ {
+  "c": "AT",
+  "r": "Salzburg",
+  "n": "Saalfelden",
+  "la": 47.4268,
+  "lo": 12.848,
+  "e": 748
+ },
+ {
+  "c": "AT",
+  "r": "Salzburg",
+  "n": "Rauris",
+  "la": 47.2266,
+  "lo": 12.9946,
+  "e": 945
+ },
+ {
+  "c": "AT",
+  "r": "Salzburg",
+  "n": "Großarl",
+  "la": 47.2333,
+  "lo": 13.2,
+  "e": 916
+ },
+ {
+  "c": "AT",
+  "r": "Salzburg",
+  "n": "Lofer",
+  "la": 47.5847,
+  "lo": 12.6933,
+  "e": 626
+ },
+ {
+  "c": "AT",
+  "r": "Salzburg",
+  "n": "Abtenau",
+  "la": 47.5637,
+  "lo": 13.346,
+  "e": 717
+ },
+ {
+  "c": "AT",
+  "r": "Salzburg",
+  "n": "Krimml",
+  "la": 47.218,
+  "lo": 12.1749,
+  "e": 1066
+ },
+ {
+  "c": "AT",
+  "r": "Salzburg",
+  "n": "Neukirchen am Großvenediger",
+  "la": 47.2505,
+  "lo": 12.2759,
+  "e": 851
+ },
+ {
+  "c": "AT",
+  "r": "Salzburg",
+  "n": "Mittersill",
+  "la": 47.2833,
+  "lo": 12.4833,
+  "e": 786
+ },
+ {
+  "c": "AT",
+  "r": "Salzburg",
+  "n": "Werfenweng",
+  "la": 47.462,
+  "lo": 13.2558,
+  "e": 890
+ },
+ {
+  "c": "AT",
+  "r": "Salzburg",
+  "n": "Eben im Pongau",
+  "la": 47.4,
+  "lo": 13.4,
+  "e": 849
+ },
+ {
+  "c": "AT",
+  "r": "Vorarlberg",
+  "n": "Lech",
+  "la": 47.208,
+  "lo": 10.1418,
+  "e": 1442
+ },
+ {
+  "c": "AT",
+  "r": "Vorarlberg",
+  "n": "Zürs",
+  "la": 47.1667,
+  "lo": 10.1667,
+  "e": 1717
+ },
+ {
+  "c": "AT",
+  "r": "Vorarlberg",
+  "n": "Warth",
+  "la": 47.257,
+  "lo": 10.183,
+  "e": 1495
+ },
+ {
+  "c": "AT",
+  "r": "Vorarlberg",
+  "n": "Schröcken",
+  "la": 47.2576,
+  "lo": 10.092,
+  "e": 1269
+ },
+ {
+  "c": "AT",
+  "r": "Vorarlberg",
+  "n": "Damüls",
+  "la": 47.2803,
+  "lo": 9.8916,
+  "e": 1402
+ },
+ {
+  "c": "AT",
+  "r": "Vorarlberg",
+  "n": "Mellau",
+  "la": 47.3503,
+  "lo": 9.8815,
+  "e": 689
+ },
+ {
+  "c": "AT",
+  "r": "Vorarlberg",
+  "n": "Brand",
+  "la": 47.1008,
+  "lo": 9.7372,
+  "e": 1035
+ },
+ {
+  "c": "AT",
+  "r": "Vorarlberg",
+  "n": "Bürserberg",
+  "la": 47.1464,
+  "lo": 9.7774,
+  "e": 872
+ },
+ {
+  "c": "AT",
+  "r": "Vorarlberg",
+  "n": "Gargellen",
+  "la": 46.9674,
+  "lo": 9.9183,
+  "e": 1423
+ },
+ {
+  "c": "AT",
+  "r": "Vorarlberg",
+  "n": "St. Gallenkirch",
+  "la": 47.021,
+  "lo": 9.9733,
+  "e": 879
+ },
+ {
+  "c": "AT",
+  "r": "Vorarlberg",
+  "n": "Schruns",
+  "la": 47.0803,
+  "lo": 9.9192,
+  "e": 700
+ },
+ {
+  "c": "AT",
+  "r": "Vorarlberg",
+  "n": "Tschagguns",
+  "la": 47.0739,
+  "lo": 9.9027,
+  "e": 699
+ },
+ {
+  "c": "AT",
+  "r": "Vorarlberg",
+  "n": "Gaschurn",
+  "la": 46.9858,
+  "lo": 10.027,
+  "e": 969
+ },
+ {
+  "c": "AT",
+  "r": "Vorarlberg",
+  "n": "Partenen",
+  "la": 46.9667,
+  "lo": 10.05,
+  "e": 1051
+ },
+ {
+  "c": "AT",
+  "r": "Vorarlberg",
+  "n": "Bezau",
+  "la": 47.3848,
+  "lo": 9.9014,
+  "e": 651
+ },
+ {
+  "c": "AT",
+  "r": "Vorarlberg",
+  "n": "Au",
+  "la": 47.3218,
+  "lo": 9.9807,
+  "e": 819
+ },
+ {
+  "c": "AT",
+  "r": "Vorarlberg",
+  "n": "Schoppernau",
+  "la": 47.312,
+  "lo": 10.0165,
+  "e": 839
+ },
+ {
+  "c": "AT",
+  "r": "Vorarlberg",
+  "n": "Schwarzenberg",
+  "la": 47.41,
+  "lo": 9.85,
+  "e": 696
+ },
+ {
+  "c": "AT",
+  "r": "Vorarlberg",
+  "n": "Sonntag",
+  "la": 47.2386,
+  "lo": 9.8977,
+  "e": 891
+ },
+ {
+  "c": "AT",
+  "r": "Vorarlberg",
+  "n": "Riezlern",
+  "la": 47.3578,
+  "lo": 10.1876,
+  "e": 1092
+ },
+ {
+  "c": "AT",
+  "r": "Steiermark",
+  "n": "Schladming",
+  "la": 47.3929,
+  "lo": 13.687,
+  "e": 738
+ },
+ {
+  "c": "AT",
+  "r": "Steiermark",
+  "n": "Ramsau am Dachstein",
+  "la": 47.4215,
+  "lo": 13.6555,
+  "e": 1123
+ },
+ {
+  "c": "AT",
+  "r": "Steiermark",
+  "n": "Hauser Kaibling",
+  "la": 47.4106,
+  "lo": 13.7676,
+  "e": 757
+ },
+ {
+  "c": "AT",
+  "r": "Steiermark",
+  "n": "Kreischberg",
+  "la": 47.1051,
+  "lo": 14.0938,
+  "e": 867
+ },
+ {
+  "c": "AT",
+  "r": "Steiermark",
+  "n": "Lachtal",
+  "la": 47.1895,
+  "lo": 14.342,
+  "e": 935
+ },
+ {
+  "c": "AT",
+  "r": "Steiermark",
+  "n": "Präbichl",
+  "la": 47.4881,
+  "lo": 14.9944,
+  "e": 827
+ },
+ {
+  "c": "AT",
+  "r": "Steiermark",
+  "n": "Stuhleck",
+  "la": 47.6135,
+  "lo": 15.751,
+  "e": 790
+ },
+ {
+  "c": "AT",
+  "r": "Steiermark",
+  "n": "Riesneralm",
+  "la": 47.3839,
+  "lo": 14.1204,
+  "e": 1008
+ },
+ {
+  "c": "AT",
+  "r": "Steiermark",
+  "n": "Tauplitz",
+  "la": 47.56,
+  "lo": 14.0129,
+  "e": 890
+ },
+ {
+  "c": "AT",
+  "r": "Steiermark",
+  "n": "Loser",
+  "la": 47.6384,
+  "lo": 13.7628,
+  "e": 723
+ },
+ {
+  "c": "AT",
+  "r": "Steiermark",
+  "n": "Mariazell",
+  "la": 47.7731,
+  "lo": 15.3164,
+  "e": 868
+ },
+ {
+  "c": "AT",
+  "r": "Steiermark",
+  "n": "Murau",
+  "la": 47.1106,
+  "lo": 14.1694,
+  "e": 841
+ },
+ {
+  "c": "AT",
+  "r": "Kärnten",
+  "n": "Nassfeld",
+  "la": 46.6272,
+  "lo": 13.3672,
+  "e": 605
+ },
+ {
+  "c": "AT",
+  "r": "Kärnten",
+  "n": "Bad Kleinkirchheim",
+  "la": 46.8156,
+  "lo": 13.7806,
+  "e": 1065
+ },
+ {
+  "c": "AT",
+  "r": "Kärnten",
+  "n": "Gerlitzen",
+  "la": 46.6703,
+  "lo": 13.8586,
+  "e": 557
+ },
+ {
+  "c": "AT",
+  "r": "Kärnten",
+  "n": "Mölltaler Gletscher",
+  "la": 46.9386,
+  "lo": 13.1344,
+  "e": 814
+ },
+ {
+  "c": "AT",
+  "r": "Kärnten",
+  "n": "Ankogel",
+  "la": 46.9917,
+  "lo": 13.1678,
+  "e": 1194
+ },
+ {
+  "c": "AT",
+  "r": "Kärnten",
+  "n": "Katschberg",
+  "la": 47.05,
+  "lo": 13.6167,
+  "e": 1535
+ },
+ {
+  "c": "AT",
+  "r": "Kärnten",
+  "n": "Heiligenblut",
+  "la": 47.0398,
+  "lo": 12.8435,
+  "e": 1316
+ },
+ {
+  "c": "AT",
+  "r": "Kärnten",
+  "n": "Goldeck",
+  "la": 46.8,
+  "lo": 13.5,
+  "e": 553
+ },
+ {
+  "c": "AT",
+  "r": "Kärnten",
+  "n": "Weissensee",
+  "la": 46.7136,
+  "lo": 13.2943,
+  "e": 940
+ },
+ {
+  "c": "AT",
+  "r": "Kärnten",
+  "n": "Dreiländereck",
+  "la": 46.5461,
+  "lo": 13.71,
+  "e": 679
+ },
+ {
+  "c": "AT",
+  "r": "Kärnten",
+  "n": "Hochrindl",
+  "la": 46.8606,
+  "lo": 13.9983,
+  "e": 1526
+ },
+ {
+  "c": "AT",
+  "r": "Niederösterreich",
+  "n": "Lackenhof am Ötscher",
+  "la": 47.8696,
+  "lo": 15.151,
+  "e": 801
+ },
+ {
+  "c": "AT",
+  "r": "Niederösterreich",
+  "n": "Hochkar",
+  "la": 47.8066,
+  "lo": 14.938,
+  "e": 527
+ },
+ {
+  "c": "AT",
+  "r": "Niederösterreich",
+  "n": "Mönichkirchen",
+  "la": 47.5106,
+  "lo": 16.0343,
+  "e": 983
+ },
+ {
+  "c": "AT",
+  "r": "Niederösterreich",
+  "n": "Gemeindealpe",
+  "la": 47.814,
+  "lo": 15.2954,
+  "e": 789
+ },
+ {
+  "c": "AT",
+  "r": "Niederösterreich",
+  "n": "Unterberg",
+  "la": 47.8976,
+  "lo": 15.9602,
+  "e": 429
+ },
+ {
+  "c": "AT",
+  "r": "Niederösterreich",
+  "n": "Zauberberg Semmering",
+  "la": 47.6335,
+  "lo": 15.8299,
+  "e": 980
+ },
+ {
+  "c": "AT",
+  "r": "Niederösterreich",
+  "n": "Schneeberg",
+  "la": 47.7871,
+  "lo": 15.9135,
+  "e": 572
+ },
+ {
+  "c": "AT",
+  "r": "Niederösterreich",
+  "n": "Jauerling",
+  "la": 48.3041,
+  "lo": 15.3447,
+  "e": 587
+ },
+ {
+  "c": "AT",
+  "r": "Oberösterreich",
+  "n": "Hinterstoder",
+  "la": 47.6996,
+  "lo": 14.1547,
+  "e": 597
+ },
+ {
+  "c": "AT",
+  "r": "Oberösterreich",
+  "n": "Wurzeralm",
+  "la": 47.6649,
+  "lo": 14.3401,
+  "e": 644
+ },
+ {
+  "c": "AT",
+  "r": "Oberösterreich",
+  "n": "Dachstein West",
+  "la": 47.5842,
+  "lo": 13.5345,
+  "e": 738
+ },
+ {
+  "c": "AT",
+  "r": "Oberösterreich",
+  "n": "Krippenstein",
+  "la": 47.5574,
+  "lo": 13.6865,
+  "e": 514
+ },
+ {
+  "c": "AT",
+  "r": "Oberösterreich",
+  "n": "Feuerkogel",
+  "la": 47.8072,
+  "lo": 13.779,
+  "e": 423
+ },
+ {
+  "c": "AT",
+  "r": "Oberösterreich",
+  "n": "Kasberg",
+  "la": 47.8549,
+  "lo": 13.9557,
+  "e": 528
+ },
+ {
+  "c": "AT",
+  "r": "Oberösterreich",
+  "n": "Windischgarsten",
+  "la": 47.7222,
+  "lo": 14.3276,
+  "e": 602
+ },
+ {
+  "c": "CH",
+  "r": "Wallis",
+  "n": "Zermatt",
+  "la": 46.02,
+  "lo": 7.7486,
+  "e": 1608
+ },
+ {
+  "c": "CH",
+  "r": "Wallis",
+  "n": "Saas-Fee",
+  "la": 46.108,
+  "lo": 7.9274,
+  "e": 1800
+ },
+ {
+  "c": "CH",
+  "r": "Wallis",
+  "n": "Verbier",
+  "la": 46.1002,
+  "lo": 7.2265,
+  "e": 1515
+ },
+ {
+  "c": "CH",
+  "r": "Wallis",
+  "n": "Crans-Montana",
+  "la": 46.3132,
+  "lo": 7.4791,
+  "e": 1547
+ },
+ {
+  "c": "CH",
+  "r": "Wallis",
+  "n": "Nendaz",
+  "la": 46.1899,
+  "lo": 7.3121,
+  "e": 1004
+ },
+ {
+  "c": "CH",
+  "r": "Wallis",
+  "n": "Veysonnaz",
+  "la": 46.1952,
+  "lo": 7.3356,
+  "e": 1253
+ },
+ {
+  "c": "CH",
+  "r": "Wallis",
+  "n": "Grimentz",
+  "la": 46.1809,
+  "lo": 7.5758,
+  "e": 1580
+ },
+ {
+  "c": "CH",
+  "r": "Wallis",
+  "n": "Zinal",
+  "la": 46.1343,
+  "lo": 7.6287,
+  "e": 1640
+ },
+ {
+  "c": "CH",
+  "r": "Wallis",
+  "n": "Grächen",
+  "la": 46.1953,
+  "lo": 7.8374,
+  "e": 1617
+ },
+ {
+  "c": "CH",
+  "r": "Wallis",
+  "n": "Bettmeralp",
+  "la": 46.3902,
+  "lo": 8.0625,
+  "e": 1957
+ },
+ {
+  "c": "CH",
+  "r": "Wallis",
+  "n": "Riederalp",
+  "la": 46.3764,
+  "lo": 8.0261,
+  "e": 1924
+ },
+ {
+  "c": "CH",
+  "r": "Wallis",
+  "n": "Fiesch",
+  "la": 46.3998,
+  "lo": 8.1353,
+  "e": 1052
+ },
+ {
+  "c": "CH",
+  "r": "Wallis",
+  "n": "Leukerbad",
+  "la": 46.3794,
+  "lo": 7.6269,
+  "e": 1383
+ },
+ {
+  "c": "CH",
+  "r": "Wallis",
+  "n": "Anzère",
+  "la": 46.2956,
+  "lo": 7.3962,
+  "e": 1525
+ },
+ {
+  "c": "CH",
+  "r": "Wallis",
+  "n": "Ovronnaz",
+  "la": 46.199,
+  "lo": 7.1736,
+  "e": 1292
+ },
+ {
+  "c": "CH",
+  "r": "Wallis",
+  "n": "Champéry",
+  "la": 46.1754,
+  "lo": 6.869,
+  "e": 1048
+ },
+ {
+  "c": "CH",
+  "r": "Wallis",
+  "n": "Les Crosets",
+  "la": 46.1851,
+  "lo": 6.8347,
+  "e": 1693
+ },
+ {
+  "c": "CH",
+  "r": "Wallis",
+  "n": "Morgins",
+  "la": 46.239,
+  "lo": 6.852,
+  "e": 1350
+ },
+ {
+  "c": "CH",
+  "r": "Wallis",
+  "n": "Saas-Grund",
+  "la": 46.1228,
+  "lo": 7.9365,
+  "e": 1564
+ },
+ {
+  "c": "CH",
+  "r": "Wallis",
+  "n": "Blatten",
+  "la": 46.4207,
+  "lo": 7.8175,
+  "e": 1542
+ },
+ {
+  "c": "CH",
+  "r": "Graubünden",
+  "n": "Davos",
+  "la": 46.8043,
+  "lo": 9.8372,
+  "e": 1560
+ },
+ {
+  "c": "CH",
+  "r": "Graubünden",
+  "n": "Klosters",
+  "la": 46.8688,
+  "lo": 9.8815,
+  "e": 1200
+ },
+ {
+  "c": "CH",
+  "r": "Graubünden",
+  "n": "St. Moritz",
+  "la": 46.4994,
+  "lo": 9.8433,
+  "e": 1845
+ },
+ {
+  "c": "CH",
+  "r": "Graubünden",
+  "n": "Pontresina",
+  "la": 46.4955,
+  "lo": 9.9013,
+  "e": 1822
+ },
+ {
+  "c": "CH",
+  "r": "Graubünden",
+  "n": "Arosa",
+  "la": 46.7779,
+  "lo": 9.6762,
+  "e": 1775
+ },
+ {
+  "c": "CH",
+  "r": "Graubünden",
+  "n": "Lenzerheide",
+  "la": 46.7221,
+  "lo": 9.559,
+  "e": 1473
+ },
+ {
+  "c": "CH",
+  "r": "Graubünden",
+  "n": "Laax",
+  "la": 46.8045,
+  "lo": 9.2579,
+  "e": 1011
+ },
+ {
+  "c": "CH",
+  "r": "Graubünden",
+  "n": "Flims",
+  "la": 46.837,
+  "lo": 9.2846,
+  "e": 1085
+ },
+ {
+  "c": "CH",
+  "r": "Graubünden",
+  "n": "Scuol",
+  "la": 46.7967,
+  "lo": 10.298,
+  "e": 1250
+ },
+ {
+  "c": "CH",
+  "r": "Graubünden",
+  "n": "Samnaun",
+  "la": 46.9437,
+  "lo": 10.3606,
+  "e": 1841
+ },
+ {
+  "c": "CH",
+  "r": "Graubünden",
+  "n": "Savognin",
+  "la": 46.5973,
+  "lo": 9.5982,
+  "e": 1219
+ },
+ {
+  "c": "CH",
+  "r": "Graubünden",
+  "n": "Disentis",
+  "la": 46.7034,
+  "lo": 8.8509,
+  "e": 1155
+ },
+ {
+  "c": "CH",
+  "r": "Graubünden",
+  "n": "Sedrun",
+  "la": 46.6793,
+  "lo": 8.773,
+  "e": 1402
+ },
+ {
+  "c": "CH",
+  "r": "Graubünden",
+  "n": "Splügen",
+  "la": 46.5518,
+  "lo": 9.3222,
+  "e": 1462
+ },
+ {
+  "c": "CH",
+  "r": "Graubünden",
+  "n": "Zuoz",
+  "la": 46.6021,
+  "lo": 9.9596,
+  "e": 1718
+ },
+ {
+  "c": "CH",
+  "r": "Graubünden",
+  "n": "Bivio",
+  "la": 46.4685,
+  "lo": 9.6509,
+  "e": 1771
+ },
+ {
+  "c": "CH",
+  "r": "Graubünden",
+  "n": "Andeer",
+  "la": 46.6034,
+  "lo": 9.4261,
+  "e": 983
+ },
+ {
+  "c": "CH",
+  "r": "Graubünden",
+  "n": "Valbella",
+  "la": 46.7473,
+  "lo": 9.5542,
+  "e": 1518
+ },
+ {
+  "c": "CH",
+  "r": "Berner Oberland",
+  "n": "Grindelwald",
+  "la": 46.624,
+  "lo": 8.036,
+  "e": 1047
+ },
+ {
+  "c": "CH",
+  "r": "Berner Oberland",
+  "n": "Wengen",
+  "la": 46.606,
+  "lo": 7.9201,
+  "e": 1272
+ },
+ {
+  "c": "CH",
+  "r": "Berner Oberland",
+  "n": "Mürren",
+  "la": 46.5588,
+  "lo": 7.8929,
+  "e": 1650
+ },
+ {
+  "c": "CH",
+  "r": "Berner Oberland",
+  "n": "Lauterbrunnen",
+  "la": 46.5931,
+  "lo": 7.9094,
+  "e": 787
+ },
+ {
+  "c": "CH",
+  "r": "Berner Oberland",
+  "n": "Adelboden",
+  "la": 46.4914,
+  "lo": 7.5603,
+  "e": 1328
+ },
+ {
+  "c": "CH",
+  "r": "Berner Oberland",
+  "n": "Lenk",
+  "la": 46.4583,
+  "lo": 7.443,
+  "e": 1067
+ },
+ {
+  "c": "CH",
+  "r": "Berner Oberland",
+  "n": "Gstaad",
+  "la": 46.4721,
+  "lo": 7.2869,
+  "e": 1055
+ },
+ {
+  "c": "CH",
+  "r": "Berner Oberland",
+  "n": "Saanenmöser",
+  "la": 46.5164,
+  "lo": 7.3094,
+  "e": 1272
+ },
+ {
+  "c": "CH",
+  "r": "Berner Oberland",
+  "n": "Zweisimmen",
+  "la": 46.5554,
+  "lo": 7.373,
+  "e": 945
+ },
+ {
+  "c": "CH",
+  "r": "Berner Oberland",
+  "n": "Kandersteg",
+  "la": 46.4947,
+  "lo": 7.6733,
+  "e": 1172
+ },
+ {
+  "c": "CH",
+  "r": "Berner Oberland",
+  "n": "Meiringen",
+  "la": 46.7271,
+  "lo": 8.1872,
+  "e": 599
+ },
+ {
+  "c": "CH",
+  "r": "Berner Oberland",
+  "n": "Hasliberg",
+  "la": 46.733,
+  "lo": 8.19,
+  "e": 1050
+ },
+ {
+  "c": "CH",
+  "r": "Berner Oberland",
+  "n": "Beatenberg",
+  "la": 46.699,
+  "lo": 7.7943,
+  "e": 1172
+ },
+ {
+  "c": "CH",
+  "r": "Berner Oberland",
+  "n": "Grimmialp",
+  "la": 46.5736,
+  "lo": 7.487,
+  "e": 1222
+ },
+ {
+  "c": "CH",
+  "r": "Zentralschweiz",
+  "n": "Engelberg",
+  "la": 46.8211,
+  "lo": 8.4013,
+  "e": 1015
+ },
+ {
+  "c": "CH",
+  "r": "Zentralschweiz",
+  "n": "Andermatt",
+  "la": 46.6356,
+  "lo": 8.5939,
+  "e": 1441
+ },
+ {
+  "c": "CH",
+  "r": "Zentralschweiz",
+  "n": "Melchsee-Frutt",
+  "la": 46.7746,
+  "lo": 8.2685,
+  "e": 1920
+ },
+ {
+  "c": "CH",
+  "r": "Zentralschweiz",
+  "n": "Sörenberg",
+  "la": 46.8222,
+  "lo": 8.0374,
+  "e": 1173
+ },
+ {
+  "c": "CH",
+  "r": "Zentralschweiz",
+  "n": "Stoos",
+  "la": 46.9767,
+  "lo": 8.6632,
+  "e": 1317
+ },
+ {
+  "c": "CH",
+  "r": "Zentralschweiz",
+  "n": "Hoch-Ybrig",
+  "la": 47.0114,
+  "lo": 8.7902,
+  "e": 1460
+ },
+ {
+  "c": "CH",
+  "r": "Zentralschweiz",
+  "n": "Klewenalp",
+  "la": 46.9397,
+  "lo": 8.4768,
+  "e": 1599
+ },
+ {
+  "c": "CH",
+  "r": "Zentralschweiz",
+  "n": "Rigi",
+  "la": 47.051,
+  "lo": 8.4913,
+  "e": 1798
+ },
+ {
+  "c": "CH",
+  "r": "Zentralschweiz",
+  "n": "Titlis",
+  "la": 46.772,
+  "lo": 8.4378,
+  "e": 3238
+ },
+ {
+  "c": "CH",
+  "r": "Zentralschweiz",
+  "n": "Brunni",
+  "la": 47.0449,
+  "lo": 8.7052,
+  "e": 1089
+ },
+ {
+  "c": "CH",
+  "r": "Waadt und Freiburg",
+  "n": "Villars-sur-Ollon",
+  "la": 46.2983,
+  "lo": 7.0563,
+  "e": 1250
+ },
+ {
+  "c": "CH",
+  "r": "Waadt und Freiburg",
+  "n": "Les Diablerets",
+  "la": 46.35,
+  "lo": 7.159,
+  "e": 1181
+ },
+ {
+  "c": "CH",
+  "r": "Waadt und Freiburg",
+  "n": "Leysin",
+  "la": 46.3418,
+  "lo": 7.0115,
+  "e": 1262
+ },
+ {
+  "c": "CH",
+  "r": "Waadt und Freiburg",
+  "n": "Château-d'Oex",
+  "la": 46.4746,
+  "lo": 7.1315,
+  "e": 962
+ },
+ {
+  "c": "CH",
+  "r": "Waadt und Freiburg",
+  "n": "Charmey",
+  "la": 46.6196,
+  "lo": 7.1649,
+  "e": 895
+ },
+ {
+  "c": "CH",
+  "r": "Waadt und Freiburg",
+  "n": "Moléson",
+  "la": 46.5488,
+  "lo": 7.0171,
+  "e": 2002
+ },
+ {
+  "c": "CH",
+  "r": "Waadt und Freiburg",
+  "n": "Les Paccots",
+  "la": 46.5241,
+  "lo": 6.9463,
+  "e": 1052
+ },
+ {
+  "c": "CH",
+  "r": "Waadt und Freiburg",
+  "n": "Sainte-Croix",
+  "la": 46.822,
+  "lo": 6.5028,
+  "e": 1094
+ },
+ {
+  "c": "CH",
+  "r": "Ostschweiz",
+  "n": "Flumserberg",
+  "la": 47.0891,
+  "lo": 9.3034,
+  "e": 1400
+ },
+ {
+  "c": "CH",
+  "r": "Ostschweiz",
+  "n": "Pizol",
+  "la": 47.0326,
+  "lo": 9.4329,
+  "e": 504
+ },
+ {
+  "c": "CH",
+  "r": "Ostschweiz",
+  "n": "Braunwald",
+  "la": 46.9416,
+  "lo": 8.9964,
+  "e": 1371
+ },
+ {
+  "c": "CH",
+  "r": "Ostschweiz",
+  "n": "Elm",
+  "la": 46.919,
+  "lo": 9.1724,
+  "e": 977
+ },
+ {
+  "c": "CH",
+  "r": "Ostschweiz",
+  "n": "Wildhaus",
+  "la": 47.2058,
+  "lo": 9.354,
+  "e": 1090
+ },
+ {
+  "c": "CH",
+  "r": "Ostschweiz",
+  "n": "Unterwasser",
+  "la": 47.197,
+  "lo": 9.3086,
+  "e": 907
+ },
+ {
+  "c": "CH",
+  "r": "Ostschweiz",
+  "n": "Amden",
+  "la": 47.1489,
+  "lo": 9.1423,
+  "e": 903
+ },
+ {
+  "c": "CH",
+  "r": "Tessin",
+  "n": "Airolo",
+  "la": 46.5286,
+  "lo": 8.6119,
+  "e": 1162
+ },
+ {
+  "c": "CH",
+  "r": "Tessin",
+  "n": "Bosco Gurin",
+  "la": 46.317,
+  "lo": 8.4912,
+  "e": 1490
+ },
+ {
+  "c": "FR",
+  "r": "Savoie",
+  "n": "Tignes",
+  "la": 45.496,
+  "lo": 6.9246,
+  "e": 1802
+ },
+ {
+  "c": "FR",
+  "r": "Savoie",
+  "n": "Val-d'Isère",
+  "la": 45.4514,
+  "lo": 6.9745,
+  "e": 1849
+ },
+ {
+  "c": "FR",
+  "r": "Savoie",
+  "n": "Courchevel",
+  "la": 45.4154,
+  "lo": 6.6364,
+  "e": 1756
+ },
+ {
+  "c": "FR",
+  "r": "Savoie",
+  "n": "Méribel",
+  "la": 45.415,
+  "lo": 6.565,
+  "e": 1424
+ },
+ {
+  "c": "FR",
+  "r": "Savoie",
+  "n": "Val Thorens",
+  "la": 45.2978,
+  "lo": 6.5838,
+  "e": 2333
+ },
+ {
+  "c": "FR",
+  "r": "Savoie",
+  "n": "Les Menuires",
+  "la": 45.3229,
+  "lo": 6.5376,
+  "e": 1817
+ },
+ {
+  "c": "FR",
+  "r": "Savoie",
+  "n": "Saint-Martin-de-Belleville",
+  "la": 45.3817,
+  "lo": 6.5052,
+  "e": 1390
+ },
+ {
+  "c": "FR",
+  "r": "Savoie",
+  "n": "La Plagne",
+  "la": 45.5057,
+  "lo": 6.6803,
+  "e": 2005
+ },
+ {
+  "c": "FR",
+  "r": "Savoie",
+  "n": "Les Arcs",
+  "la": 45.572,
+  "lo": 6.83,
+  "e": 1800
+ },
+ {
+  "c": "FR",
+  "r": "Savoie",
+  "n": "Bourg-Saint-Maurice",
+  "la": 45.6146,
+  "lo": 6.7684,
+  "e": 834
+ },
+ {
+  "c": "FR",
+  "r": "Savoie",
+  "n": "La Rosière",
+  "la": 45.628,
+  "lo": 6.852,
+  "e": 1850
+ },
+ {
+  "c": "FR",
+  "r": "Savoie",
+  "n": "Sainte-Foy-Tarentaise",
+  "la": 45.589,
+  "lo": 6.8851,
+  "e": 1079
+ },
+ {
+  "c": "FR",
+  "r": "Savoie",
+  "n": "Valmorel",
+  "la": 45.4611,
+  "lo": 6.4433,
+  "e": 1347
+ },
+ {
+  "c": "FR",
+  "r": "Savoie",
+  "n": "Les Saisies",
+  "la": 45.7572,
+  "lo": 6.5381,
+  "e": 1641
+ },
+ {
+  "c": "FR",
+  "r": "Savoie",
+  "n": "Valloire",
+  "la": 45.1654,
+  "lo": 6.43,
+  "e": 1404
+ },
+ {
+  "c": "FR",
+  "r": "Savoie",
+  "n": "Valmeinier",
+  "la": 45.1857,
+  "lo": 6.481,
+  "e": 1546
+ },
+ {
+  "c": "FR",
+  "r": "Savoie",
+  "n": "Aussois",
+  "la": 45.2285,
+  "lo": 6.7421,
+  "e": 1477
+ },
+ {
+  "c": "FR",
+  "r": "Savoie",
+  "n": "La Norma",
+  "la": 45.2023,
+  "lo": 6.6988,
+  "e": 1350
+ },
+ {
+  "c": "FR",
+  "r": "Savoie",
+  "n": "Valfréjus",
+  "la": 45.1738,
+  "lo": 6.6528,
+  "e": 1533
+ },
+ {
+  "c": "FR",
+  "r": "Savoie",
+  "n": "Bonneval-sur-Arc",
+  "la": 45.3716,
+  "lo": 7.0462,
+  "e": 1792
+ },
+ {
+  "c": "FR",
+  "r": "Savoie",
+  "n": "La Toussuire",
+  "la": 45.2561,
+  "lo": 6.2568,
+  "e": 1710
+ },
+ {
+  "c": "FR",
+  "r": "Savoie",
+  "n": "Le Corbier",
+  "la": 45.265,
+  "lo": 6.32,
+  "e": 1550
+ },
+ {
+  "c": "FR",
+  "r": "Savoie",
+  "n": "Saint-Sorlin-d'Arves",
+  "la": 45.2205,
+  "lo": 6.2233,
+  "e": 1576
+ },
+ {
+  "c": "FR",
+  "r": "Savoie",
+  "n": "Albiez-Montrond",
+  "la": 45.2167,
+  "lo": 6.35,
+  "e": 1529
+ },
+ {
+  "c": "FR",
+  "r": "Savoie",
+  "n": "Peisey-Nancroix",
+  "la": 45.5465,
+  "lo": 6.7556,
+  "e": 1328
+ },
+ {
+  "c": "FR",
+  "r": "Haute-Savoie",
+  "n": "Chamonix-Mont-Blanc",
+  "la": 45.9237,
+  "lo": 6.8693,
+  "e": 1060
+ },
+ {
+  "c": "FR",
+  "r": "Haute-Savoie",
+  "n": "Les Houches",
+  "la": 45.8927,
+  "lo": 6.8064,
+  "e": 1038
+ },
+ {
+  "c": "FR",
+  "r": "Haute-Savoie",
+  "n": "Argentière",
+  "la": 45.9826,
+  "lo": 6.9268,
+  "e": 1245
+ },
+ {
+  "c": "FR",
+  "r": "Haute-Savoie",
+  "n": "Megève",
+  "la": 45.8569,
+  "lo": 6.6178,
+  "e": 1105
+ },
+ {
+  "c": "FR",
+  "r": "Haute-Savoie",
+  "n": "Combloux",
+  "la": 45.8979,
+  "lo": 6.6442,
+  "e": 957
+ },
+ {
+  "c": "FR",
+  "r": "Haute-Savoie",
+  "n": "Saint-Gervais-les-Bains",
+  "la": 45.8913,
+  "lo": 6.7168,
+  "e": 840
+ },
+ {
+  "c": "FR",
+  "r": "Haute-Savoie",
+  "n": "Les Contamines-Montjoie",
+  "la": 45.8216,
+  "lo": 6.7287,
+  "e": 1176
+ },
+ {
+  "c": "FR",
+  "r": "Haute-Savoie",
+  "n": "La Clusaz",
+  "la": 45.9068,
+  "lo": 6.4345,
+  "e": 1095
+ },
+ {
+  "c": "FR",
+  "r": "Haute-Savoie",
+  "n": "Le Grand-Bornand",
+  "la": 45.9421,
+  "lo": 6.4308,
+  "e": 919
+ },
+ {
+  "c": "FR",
+  "r": "Haute-Savoie",
+  "n": "Flaine",
+  "la": 46.0066,
+  "lo": 6.6896,
+  "e": 1613
+ },
+ {
+  "c": "FR",
+  "r": "Haute-Savoie",
+  "n": "Les Carroz",
+  "la": 45.6898,
+  "lo": 6.5588,
+  "e": 1108
+ },
+ {
+  "c": "FR",
+  "r": "Haute-Savoie",
+  "n": "Morillon",
+  "la": 46.0834,
+  "lo": 6.6762,
+  "e": 688
+ },
+ {
+  "c": "FR",
+  "r": "Haute-Savoie",
+  "n": "Samoëns",
+  "la": 46.0828,
+  "lo": 6.7265,
+  "e": 706
+ },
+ {
+  "c": "FR",
+  "r": "Haute-Savoie",
+  "n": "Avoriaz",
+  "la": 46.1924,
+  "lo": 6.7734,
+  "e": 1826
+ },
+ {
+  "c": "FR",
+  "r": "Haute-Savoie",
+  "n": "Morzine",
+  "la": 46.1815,
+  "lo": 6.7066,
+  "e": 953
+ },
+ {
+  "c": "FR",
+  "r": "Haute-Savoie",
+  "n": "Les Gets",
+  "la": 46.1552,
+  "lo": 6.6649,
+  "e": 1166
+ },
+ {
+  "c": "FR",
+  "r": "Haute-Savoie",
+  "n": "Châtel",
+  "la": 46.2649,
+  "lo": 6.8403,
+  "e": 1176
+ },
+ {
+  "c": "FR",
+  "r": "Haute-Savoie",
+  "n": "Abondance",
+  "la": 46.2787,
+  "lo": 6.721,
+  "e": 930
+ },
+ {
+  "c": "FR",
+  "r": "Haute-Savoie",
+  "n": "La Chapelle-d'Abondance",
+  "la": 46.2957,
+  "lo": 6.7833,
+  "e": 1010
+ },
+ {
+  "c": "FR",
+  "r": "Haute-Savoie",
+  "n": "Saint-Jean-d'Aulps",
+  "la": 46.2344,
+  "lo": 6.6533,
+  "e": 792
+ },
+ {
+  "c": "FR",
+  "r": "Haute-Savoie",
+  "n": "Praz-sur-Arly",
+  "la": 45.8373,
+  "lo": 6.5726,
+  "e": 1027
+ },
+ {
+  "c": "FR",
+  "r": "Haute-Savoie",
+  "n": "Notre-Dame-de-Bellecombe",
+  "la": 45.8084,
+  "lo": 6.5179,
+  "e": 1130
+ },
+ {
+  "c": "FR",
+  "r": "Haute-Savoie",
+  "n": "Manigod",
+  "la": 45.8613,
+  "lo": 6.3687,
+  "e": 1023
+ },
+ {
+  "c": "FR",
+  "r": "Haute-Savoie",
+  "n": "Le Reposoir",
+  "la": 46.0133,
+  "lo": 6.5339,
+  "e": 1029
+ },
+ {
+  "c": "FR",
+  "r": "Isère",
+  "n": "L'Alpe d'Huez",
+  "la": 45.0928,
+  "lo": 6.0699,
+  "e": 1827
+ },
+ {
+  "c": "FR",
+  "r": "Isère",
+  "n": "Les Deux Alpes",
+  "la": 45.0116,
+  "lo": 6.1255,
+  "e": 1650
+ },
+ {
+  "c": "FR",
+  "r": "Isère",
+  "n": "Vaujany",
+  "la": 45.1577,
+  "lo": 6.0769,
+  "e": 1237
+ },
+ {
+  "c": "FR",
+  "r": "Isère",
+  "n": "Oz-en-Oisans",
+  "la": 45.1407,
+  "lo": 6.0522,
+  "e": 866
+ },
+ {
+  "c": "FR",
+  "r": "Isère",
+  "n": "Villard-Reculas",
+  "la": 45.0932,
+  "lo": 6.0337,
+  "e": 1517
+ },
+ {
+  "c": "FR",
+  "r": "Isère",
+  "n": "Chamrousse",
+  "la": 45.1282,
+  "lo": 5.875,
+  "e": 1695
+ },
+ {
+  "c": "FR",
+  "r": "Isère",
+  "n": "Villard-de-Lans",
+  "la": 45.0716,
+  "lo": 5.5564,
+  "e": 1032
+ },
+ {
+  "c": "FR",
+  "r": "Isère",
+  "n": "Autrans",
+  "la": 45.176,
+  "lo": 5.5427,
+  "e": 1046
+ },
+ {
+  "c": "FR",
+  "r": "Isère",
+  "n": "Lans-en-Vercors",
+  "la": 45.1285,
+  "lo": 5.586,
+  "e": 1012
+ },
+ {
+  "c": "FR",
+  "r": "Isère",
+  "n": "Gresse-en-Vercors",
+  "la": 44.8993,
+  "lo": 5.5547,
+  "e": 1224
+ },
+ {
+  "c": "FR",
+  "r": "Isère",
+  "n": "Les Sept Laux",
+  "la": 45.2733,
+  "lo": 6.0572,
+  "e": 1450
+ },
+ {
+  "c": "FR",
+  "r": "Isère",
+  "n": "Corrençon-en-Vercors",
+  "la": 45.0307,
+  "lo": 5.5261,
+  "e": 1109
+ },
+ {
+  "c": "FR",
+  "r": "Hautes-Alpes und Süden",
+  "n": "Serre Chevalier",
+  "la": 44.9256,
+  "lo": 6.6077,
+  "e": 1354
+ },
+ {
+  "c": "FR",
+  "r": "Hautes-Alpes und Süden",
+  "n": "Montgenèvre",
+  "la": 44.9318,
+  "lo": 6.7218,
+  "e": 1865
+ },
+ {
+  "c": "FR",
+  "r": "Hautes-Alpes und Süden",
+  "n": "Puy-Saint-Vincent",
+  "la": 44.8301,
+  "lo": 6.487,
+  "e": 1399
+ },
+ {
+  "c": "FR",
+  "r": "Hautes-Alpes und Süden",
+  "n": "Vars",
+  "la": 44.5977,
+  "lo": 6.6917,
+  "e": 1700
+ },
+ {
+  "c": "FR",
+  "r": "Hautes-Alpes und Süden",
+  "n": "Risoul",
+  "la": 44.6481,
+  "lo": 6.639,
+  "e": 1100
+ },
+ {
+  "c": "FR",
+  "r": "Hautes-Alpes und Süden",
+  "n": "Orcières",
+  "la": 44.6851,
+  "lo": 6.3246,
+  "e": 1451
+ },
+ {
+  "c": "FR",
+  "r": "Hautes-Alpes und Süden",
+  "n": "Superdévoluy",
+  "la": 44.6759,
+  "lo": 5.9283,
+  "e": 1494
+ },
+ {
+  "c": "FR",
+  "r": "Hautes-Alpes und Süden",
+  "n": "Les Orres",
+  "la": 44.514,
+  "lo": 6.5499,
+  "e": 1457
+ },
+ {
+  "c": "FR",
+  "r": "Hautes-Alpes und Süden",
+  "n": "Pra-Loup",
+  "la": 44.3704,
+  "lo": 6.6048,
+  "e": 1600
+ },
+ {
+  "c": "FR",
+  "r": "Hautes-Alpes und Süden",
+  "n": "Le Sauze",
+  "la": 44.374,
+  "lo": 6.6812,
+  "e": 1354
+ },
+ {
+  "c": "FR",
+  "r": "Hautes-Alpes und Süden",
+  "n": "Isola 2000",
+  "la": 44.1862,
+  "lo": 7.1578,
+  "e": 1993
+ },
+ {
+  "c": "FR",
+  "r": "Hautes-Alpes und Süden",
+  "n": "Auron",
+  "la": 44.227,
+  "lo": 6.93,
+  "e": 1600
+ },
+ {
+  "c": "FR",
+  "r": "Hautes-Alpes und Süden",
+  "n": "Valberg",
+  "la": 44.0971,
+  "lo": 6.9294,
+  "e": 1680
+ },
+ {
+  "c": "FR",
+  "r": "Hautes-Alpes und Süden",
+  "n": "Saint-Véran",
+  "la": 44.7004,
+  "lo": 6.8683,
+  "e": 2035
+ },
+ {
+  "c": "FR",
+  "r": "Hautes-Alpes und Süden",
+  "n": "Ceillac",
+  "la": 44.668,
+  "lo": 6.7789,
+  "e": 1658
+ },
+ {
+  "c": "FR",
+  "r": "Hautes-Alpes und Süden",
+  "n": "Briançon",
+  "la": 44.8998,
+  "lo": 6.642,
+  "e": 1301
+ },
+ {
+  "c": "IT",
+  "r": "Südtirol",
+  "n": "Corvara",
+  "la": 46.8719,
+  "lo": 11.1491,
+  "e": 1419
+ },
+ {
+  "c": "IT",
+  "r": "Südtirol",
+  "n": "Colfosco",
+  "la": 46.554,
+  "lo": 11.8561,
+  "e": 1642
+ },
+ {
+  "c": "IT",
+  "r": "Südtirol",
+  "n": "La Villa",
+  "la": 46.58,
+  "lo": 11.9,
+  "e": 1433
+ },
+ {
+  "c": "IT",
+  "r": "Südtirol",
+  "n": "San Cassiano",
+  "la": 46.576,
+  "lo": 11.94,
+  "e": 1537
+ },
+ {
+  "c": "IT",
+  "r": "Südtirol",
+  "n": "Badia",
+  "la": 46.6082,
+  "lo": 11.8963,
+  "e": 1315
+ },
+ {
+  "c": "IT",
+  "r": "Südtirol",
+  "n": "Ortisei",
+  "la": 46.576,
+  "lo": 11.6718,
+  "e": 1230
+ },
+ {
+  "c": "IT",
+  "r": "Südtirol",
+  "n": "Santa Cristina",
+  "la": 46.56,
+  "lo": 11.72,
+  "e": 1428
+ },
+ {
+  "c": "IT",
+  "r": "Südtirol",
+  "n": "Castelrotto",
+  "la": 46.5666,
+  "lo": 11.561,
+  "e": 1060
+ },
+ {
+  "c": "IT",
+  "r": "Südtirol",
+  "n": "Kronplatz",
+  "la": 46.7994,
+  "lo": 11.9343,
+  "e": 838
+ },
+ {
+  "c": "IT",
+  "r": "Südtirol",
+  "n": "Sesto",
+  "la": 46.7022,
+  "lo": 12.3496,
+  "e": 1310
+ },
+ {
+  "c": "IT",
+  "r": "Südtirol",
+  "n": "San Candido",
+  "la": 46.7324,
+  "lo": 12.2785,
+  "e": 1175
+ },
+ {
+  "c": "IT",
+  "r": "Südtirol",
+  "n": "Dobbiaco",
+  "la": 46.7288,
+  "lo": 12.2223,
+  "e": 1256
+ },
+ {
+  "c": "IT",
+  "r": "Südtirol",
+  "n": "Solda",
+  "la": 46.5271,
+  "lo": 10.5891,
+  "e": 1840
+ },
+ {
+  "c": "IT",
+  "r": "Südtirol",
+  "n": "Senales",
+  "la": 46.706,
+  "lo": 10.9085,
+  "e": 1343
+ },
+ {
+  "c": "IT",
+  "r": "Südtirol",
+  "n": "Racines",
+  "la": 46.8667,
+  "lo": 11.3,
+  "e": 1377
+ },
+ {
+  "c": "IT",
+  "r": "Südtirol",
+  "n": "Vipiteno",
+  "la": 46.8931,
+  "lo": 11.4296,
+  "e": 948
+ },
+ {
+  "c": "IT",
+  "r": "Südtirol",
+  "n": "Campo Tures",
+  "la": 46.9084,
+  "lo": 11.9604,
+  "e": 864
+ },
+ {
+  "c": "IT",
+  "r": "Südtirol",
+  "n": "Valle Aurina",
+  "la": 46.9962,
+  "lo": 11.9799,
+  "e": 1062
+ },
+ {
+  "c": "IT",
+  "r": "Südtirol",
+  "n": "Bressanone",
+  "la": 46.715,
+  "lo": 11.656,
+  "e": 559
+ },
+ {
+  "c": "IT",
+  "r": "Südtirol",
+  "n": "Obereggen",
+  "la": 46.3857,
+  "lo": 11.5247,
+  "e": 1550
+ },
+ {
+  "c": "IT",
+  "r": "Südtirol",
+  "n": "Nova Levante",
+  "la": 46.429,
+  "lo": 11.5394,
+  "e": 1182
+ },
+ {
+  "c": "IT",
+  "r": "Südtirol",
+  "n": "Nova Ponente",
+  "la": 46.414,
+  "lo": 11.4252,
+  "e": 1357
+ },
+ {
+  "c": "IT",
+  "r": "Südtirol",
+  "n": "San Martino in Badia",
+  "la": 46.6815,
+  "lo": 11.8981,
+  "e": 1135
+ },
+ {
+  "c": "IT",
+  "r": "Trentino",
+  "n": "Madonna di Campiglio",
+  "la": 46.2267,
+  "lo": 10.8258,
+  "e": 1522
+ },
+ {
+  "c": "IT",
+  "r": "Trentino",
+  "n": "Pinzolo",
+  "la": 46.1598,
+  "lo": 10.7638,
+  "e": 770
+ },
+ {
+  "c": "IT",
+  "r": "Trentino",
+  "n": "Folgarida",
+  "la": 46.3045,
+  "lo": 10.8624,
+  "e": 1270
+ },
+ {
+  "c": "IT",
+  "r": "Trentino",
+  "n": "Marilleva",
+  "la": 46.3145,
+  "lo": 10.8131,
+  "e": 916
+ },
+ {
+  "c": "IT",
+  "r": "Trentino",
+  "n": "Andalo",
+  "la": 46.1665,
+  "lo": 11.0043,
+  "e": 1042
+ },
+ {
+  "c": "IT",
+  "r": "Trentino",
+  "n": "Fai della Paganella",
+  "la": 46.178,
+  "lo": 11.0695,
+  "e": 957
+ },
+ {
+  "c": "IT",
+  "r": "Trentino",
+  "n": "Cavalese",
+  "la": 46.2905,
+  "lo": 11.4586,
+  "e": 1000
+ },
+ {
+  "c": "IT",
+  "r": "Trentino",
+  "n": "Predazzo",
+  "la": 46.3114,
+  "lo": 11.5996,
+  "e": 1018
+ },
+ {
+  "c": "IT",
+  "r": "Trentino",
+  "n": "Canazei",
+  "la": 46.4763,
+  "lo": 11.7693,
+  "e": 1465
+ },
+ {
+  "c": "IT",
+  "r": "Trentino",
+  "n": "Campitello di Fassa",
+  "la": 46.4758,
+  "lo": 11.7411,
+  "e": 1448
+ },
+ {
+  "c": "IT",
+  "r": "Trentino",
+  "n": "Moena",
+  "la": 46.3766,
+  "lo": 11.6594,
+  "e": 1184
+ },
+ {
+  "c": "IT",
+  "r": "Trentino",
+  "n": "Vigo di Fassa",
+  "la": 46.419,
+  "lo": 11.6742,
+  "e": 1382
+ },
+ {
+  "c": "IT",
+  "r": "Trentino",
+  "n": "Pozza di Fassa",
+  "la": 46.4281,
+  "lo": 11.6871,
+  "e": 1325
+ },
+ {
+  "c": "IT",
+  "r": "Trentino",
+  "n": "San Martino di Castrozza",
+  "la": 46.2667,
+  "lo": 11.8,
+  "e": 1450
+ },
+ {
+  "c": "IT",
+  "r": "Trentino",
+  "n": "Passo Rolle",
+  "la": 46.2963,
+  "lo": 11.7864,
+  "e": 1979
+ },
+ {
+  "c": "IT",
+  "r": "Trentino",
+  "n": "Folgaria",
+  "la": 45.9154,
+  "lo": 11.1682,
+  "e": 1166
+ },
+ {
+  "c": "IT",
+  "r": "Trentino",
+  "n": "Passo del Tonale",
+  "la": 46.2607,
+  "lo": 10.5873,
+  "e": 1886
+ },
+ {
+  "c": "IT",
+  "r": "Trentino",
+  "n": "Monte Bondone",
+  "la": 45.9881,
+  "lo": 11.0308,
+  "e": 2180
+ },
+ {
+  "c": "IT",
+  "r": "Aostatal",
+  "n": "Courmayeur",
+  "la": 45.7966,
+  "lo": 6.9689,
+  "e": 1224
+ },
+ {
+  "c": "IT",
+  "r": "Aostatal",
+  "n": "Breuil-Cervinia",
+  "la": 45.9339,
+  "lo": 7.6318,
+  "e": 2006
+ },
+ {
+  "c": "IT",
+  "r": "Aostatal",
+  "n": "Valtournenche",
+  "la": 45.8761,
+  "lo": 7.6243,
+  "e": 1518
+ },
+ {
+  "c": "IT",
+  "r": "Aostatal",
+  "n": "La Thuile",
+  "la": 45.7137,
+  "lo": 6.951,
+  "e": 1441
+ },
+ {
+  "c": "IT",
+  "r": "Aostatal",
+  "n": "Pila",
+  "la": 45.77,
+  "lo": 8.0812,
+  "e": 686
+ },
+ {
+  "c": "IT",
+  "r": "Aostatal",
+  "n": "Champoluc",
+  "la": 45.8333,
+  "lo": 7.7333,
+  "e": 1691
+ },
+ {
+  "c": "IT",
+  "r": "Aostatal",
+  "n": "Gressoney-La-Trinité",
+  "la": 45.8297,
+  "lo": 7.8232,
+  "e": 1633
+ },
+ {
+  "c": "IT",
+  "r": "Aostatal",
+  "n": "Gressoney-Saint-Jean",
+  "la": 45.7727,
+  "lo": 7.828,
+  "e": 1385
+ },
+ {
+  "c": "IT",
+  "r": "Aostatal",
+  "n": "Cogne",
+  "la": 45.6074,
+  "lo": 7.358,
+  "e": 1544
+ },
+ {
+  "c": "IT",
+  "r": "Aostatal",
+  "n": "Champorcher",
+  "la": 45.6238,
+  "lo": 7.6215,
+  "e": 1419
+ },
+ {
+  "c": "IT",
+  "r": "Aostatal",
+  "n": "Aosta",
+  "la": 45.7376,
+  "lo": 7.3172,
+  "e": 583
+ },
+ {
+  "c": "IT",
+  "r": "Piemont",
+  "n": "Sestriere",
+  "la": 44.9586,
+  "lo": 6.8775,
+  "e": 2041
+ },
+ {
+  "c": "IT",
+  "r": "Piemont",
+  "n": "Sauze d'Oulx",
+  "la": 45.0266,
+  "lo": 6.8607,
+  "e": 1509
+ },
+ {
+  "c": "IT",
+  "r": "Piemont",
+  "n": "Bardonecchia",
+  "la": 45.0746,
+  "lo": 6.6989,
+  "e": 1312
+ },
+ {
+  "c": "IT",
+  "r": "Piemont",
+  "n": "Claviere",
+  "la": 44.9392,
+  "lo": 6.7521,
+  "e": 1760
+ },
+ {
+  "c": "IT",
+  "r": "Piemont",
+  "n": "Pragelato",
+  "la": 45.0136,
+  "lo": 6.9416,
+  "e": 1523
+ },
+ {
+  "c": "IT",
+  "r": "Piemont",
+  "n": "Limone Piemonte",
+  "la": 44.2009,
+  "lo": 7.5786,
+  "e": 1009
+ },
+ {
+  "c": "IT",
+  "r": "Piemont",
+  "n": "Prato Nevoso",
+  "la": 44.2554,
+  "lo": 7.7866,
+  "e": 1552
+ },
+ {
+  "c": "IT",
+  "r": "Piemont",
+  "n": "Artesina",
+  "la": 44.2473,
+  "lo": 7.7566,
+  "e": 1309
+ },
+ {
+  "c": "IT",
+  "r": "Piemont",
+  "n": "Macugnaga",
+  "la": 45.9693,
+  "lo": 7.9678,
+  "e": 1315
+ },
+ {
+  "c": "IT",
+  "r": "Piemont",
+  "n": "Alagna Valsesia",
+  "la": 45.8518,
+  "lo": 7.9375,
+  "e": 1191
+ },
+ {
+  "c": "IT",
+  "r": "Piemont",
+  "n": "Oulx",
+  "la": 45.0364,
+  "lo": 6.8337,
+  "e": 1100
+ },
+ {
+  "c": "IT",
+  "r": "Piemont",
+  "n": "Cesana Torinese",
+  "la": 44.9534,
+  "lo": 6.792,
+  "e": 1354
+ },
+ {
+  "c": "IT",
+  "r": "Lombardei",
+  "n": "Livigno",
+  "la": 46.5363,
+  "lo": 10.1335,
+  "e": 1816
+ },
+ {
+  "c": "IT",
+  "r": "Lombardei",
+  "n": "Bormio",
+  "la": 46.4672,
+  "lo": 10.3701,
+  "e": 1225
+ },
+ {
+  "c": "IT",
+  "r": "Lombardei",
+  "n": "Aprica",
+  "la": 46.1522,
+  "lo": 10.1488,
+  "e": 1172
+ },
+ {
+  "c": "IT",
+  "r": "Lombardei",
+  "n": "Chiesa in Valmalenco",
+  "la": 46.2672,
+  "lo": 9.8491,
+  "e": 960
+ },
+ {
+  "c": "IT",
+  "r": "Lombardei",
+  "n": "Ponte di Legno",
+  "la": 46.259,
+  "lo": 10.5105,
+  "e": 1257
+ },
+ {
+  "c": "IT",
+  "r": "Lombardei",
+  "n": "Madesimo",
+  "la": 46.4381,
+  "lo": 9.3589,
+  "e": 1560
+ },
+ {
+  "c": "IT",
+  "r": "Lombardei",
+  "n": "Foppolo",
+  "la": 46.043,
+  "lo": 9.7577,
+  "e": 1508
+ },
+ {
+  "c": "IT",
+  "r": "Lombardei",
+  "n": "Montecampione",
+  "la": 45.8284,
+  "lo": 10.1866,
+  "e": 1101
+ },
+ {
+  "c": "IT",
+  "r": "Lombardei",
+  "n": "Temù",
+  "la": 46.2502,
+  "lo": 10.4659,
+  "e": 1144
+ },
+ {
+  "c": "IT",
+  "r": "Venetien und Friaul",
+  "n": "Cortina d'Ampezzo",
+  "la": 46.5369,
+  "lo": 12.139,
+  "e": 1211
+ },
+ {
+  "c": "IT",
+  "r": "Venetien und Friaul",
+  "n": "Arabba",
+  "la": 46.4976,
+  "lo": 11.8749,
+  "e": 1601
+ },
+ {
+  "c": "IT",
+  "r": "Venetien und Friaul",
+  "n": "Alleghe",
+  "la": 46.4072,
+  "lo": 12.0234,
+  "e": 979
+ },
+ {
+  "c": "IT",
+  "r": "Venetien und Friaul",
+  "n": "Falcade",
+  "la": 46.3555,
+  "lo": 11.8571,
+  "e": 1145
+ },
+ {
+  "c": "IT",
+  "r": "Venetien und Friaul",
+  "n": "Misurina",
+  "la": 46.5811,
+  "lo": 12.2528,
+  "e": 1752
+ },
+ {
+  "c": "IT",
+  "r": "Venetien und Friaul",
+  "n": "Sappada",
+  "la": 46.5666,
+  "lo": 12.6842,
+  "e": 1251
+ },
+ {
+  "c": "IT",
+  "r": "Venetien und Friaul",
+  "n": "Tarvisio",
+  "la": 46.5057,
+  "lo": 13.5869,
+  "e": 732
+ },
+ {
+  "c": "IT",
+  "r": "Venetien und Friaul",
+  "n": "Sella Nevea",
+  "la": 46.3898,
+  "lo": 13.4745,
+  "e": 1158
+ },
+ {
+  "c": "IT",
+  "r": "Venetien und Friaul",
+  "n": "Forni di Sopra",
+  "la": 46.4203,
+  "lo": 12.5831,
+  "e": 907
+ },
+ {
+  "c": "IT",
+  "r": "Venetien und Friaul",
+  "n": "Zoncolan",
+  "la": 46.525,
+  "lo": 12.9214,
+  "e": 950
+ },
+ {
+  "c": "IT",
+  "r": "Venetien und Friaul",
+  "n": "Piancavallo",
+  "la": 46.105,
+  "lo": 12.52,
+  "e": 1270
+ },
+ {
+  "c": "IT",
+  "r": "Venetien und Friaul",
+  "n": "Asiago",
+  "la": 45.8759,
+  "lo": 11.5122,
+  "e": 1001
+ },
+ {
+  "c": "IT",
+  "r": "Venetien und Friaul",
+  "n": "Recoaro Terme",
+  "la": 45.7037,
+  "lo": 11.2222,
+  "e": 450
+ },
+ {
+  "c": "DE",
+  "r": "Bayern",
+  "n": "Garmisch-Partenkirchen",
+  "la": 47.4921,
+  "lo": 11.0958,
+  "e": 705
+ },
+ {
+  "c": "DE",
+  "r": "Bayern",
+  "n": "Grainau",
+  "la": 47.4761,
+  "lo": 11.0241,
+  "e": 749
+ },
+ {
+  "c": "DE",
+  "r": "Bayern",
+  "n": "Oberstdorf",
+  "la": 47.4072,
+  "lo": 10.2794,
+  "e": 819
+ },
+ {
+  "c": "DE",
+  "r": "Bayern",
+  "n": "Bad Hindelang",
+  "la": 47.5062,
+  "lo": 10.3723,
+  "e": 817
+ },
+ {
+  "c": "DE",
+  "r": "Bayern",
+  "n": "Balderschwang",
+  "la": 47.4667,
+  "lo": 10.1,
+  "e": 1084
+ },
+ {
+  "c": "DE",
+  "r": "Bayern",
+  "n": "Bolsterlang",
+  "la": 47.4667,
+  "lo": 10.2333,
+  "e": 881
+ },
+ {
+  "c": "DE",
+  "r": "Bayern",
+  "n": "Ofterschwang",
+  "la": 47.5,
+  "lo": 10.2333,
+  "e": 910
+ },
+ {
+  "c": "DE",
+  "r": "Bayern",
+  "n": "Oberstaufen",
+  "la": 47.5557,
+  "lo": 10.0224,
+  "e": 790
+ },
+ {
+  "c": "DE",
+  "r": "Bayern",
+  "n": "Pfronten",
+  "la": 47.5822,
+  "lo": 10.5496,
+  "e": 867
+ },
+ {
+  "c": "DE",
+  "r": "Bayern",
+  "n": "Nesselwang",
+  "la": 47.6234,
+  "lo": 10.5024,
+  "e": 861
+ },
+ {
+  "c": "DE",
+  "r": "Bayern",
+  "n": "Reit im Winkl",
+  "la": 47.6773,
+  "lo": 12.4709,
+  "e": 692
+ },
+ {
+  "c": "DE",
+  "r": "Bayern",
+  "n": "Ruhpolding",
+  "la": 47.7667,
+  "lo": 12.65,
+  "e": 648
+ },
+ {
+  "c": "DE",
+  "r": "Bayern",
+  "n": "Inzell",
+  "la": 47.763,
+  "lo": 12.7515,
+  "e": 696
+ },
+ {
+  "c": "DE",
+  "r": "Bayern",
+  "n": "Jenner",
+  "la": 47.6005,
+  "lo": 12.987,
+  "e": 576
+ },
+ {
+  "c": "DE",
+  "r": "Bayern",
+  "n": "Lenggries",
+  "la": 47.6827,
+  "lo": 11.5747,
+  "e": 683
+ },
+ {
+  "c": "DE",
+  "r": "Bayern",
+  "n": "Spitzingsee",
+  "la": 47.6613,
+  "lo": 11.8875,
+  "e": 1089
+ },
+ {
+  "c": "DE",
+  "r": "Bayern",
+  "n": "Bayrischzell",
+  "la": 47.6744,
+  "lo": 12.0145,
+  "e": 803
+ },
+ {
+  "c": "DE",
+  "r": "Bayern",
+  "n": "Mittenwald",
+  "la": 47.4422,
+  "lo": 11.2619,
+  "e": 915
+ },
+ {
+  "c": "DE",
+  "r": "Bayern",
+  "n": "Oberammergau",
+  "la": 47.5981,
+  "lo": 11.0669,
+  "e": 840
+ },
+ {
+  "c": "DE",
+  "r": "Bayern",
+  "n": "Berchtesgaden",
+  "la": 47.6324,
+  "lo": 13.0019,
+  "e": 574
+ },
+ {
+  "c": "DE",
+  "r": "Bayern",
+  "n": "Kreuth",
+  "la": 47.6409,
+  "lo": 11.7448,
+  "e": 787
+ },
+ {
+  "c": "DE",
+  "r": "Bayern",
+  "n": "Rottach-Egern",
+  "la": 47.6897,
+  "lo": 11.7706,
+  "e": 738
+ },
+ {
+  "c": "SI",
+  "r": "Slowenien",
+  "n": "Kranjska Gora",
+  "la": 46.4569,
+  "lo": 13.7782,
+  "e": 1042
+ },
+ {
+  "c": "SI",
+  "r": "Slowenien",
+  "n": "Vogel",
+  "la": 46.2722,
+  "lo": 13.9535,
+  "e": 514
+ },
+ {
+  "c": "SI",
+  "r": "Slowenien",
+  "n": "Krvavec",
+  "la": 46.2501,
+  "lo": 14.4862,
+  "e": 386
+ },
+ {
+  "c": "SI",
+  "r": "Slowenien",
+  "n": "Rogla",
+  "la": 46.4527,
+  "lo": 15.3322,
+  "e": 1517
+ },
+ {
+  "c": "SI",
+  "r": "Slowenien",
+  "n": "Mariborsko Pohorje",
+  "la": 46.52,
+  "lo": 15.59,
+  "e": 1050
+ },
+ {
+  "c": "SI",
+  "r": "Slowenien",
+  "n": "Cerkno",
+  "la": 46.165,
+  "lo": 14.03,
+  "e": 1290
+ },
+ {
+  "c": "SI",
+  "r": "Slowenien",
+  "n": "Kope",
+  "la": 46.5109,
+  "lo": 15.0838,
+  "e": 447
+ },
+ {
+  "c": "SI",
+  "r": "Slowenien",
+  "n": "Golte",
+  "la": 46.36,
+  "lo": 14.817,
+  "e": 1600
+ },
+ {
+  "c": "SI",
+  "r": "Slowenien",
+  "n": "Kanin",
+  "la": 46.3381,
+  "lo": 13.5525,
+  "e": 465
+ },
+ {
+  "c": "SI",
+  "r": "Slowenien",
+  "n": "Stari Vrh",
+  "la": 46.1655,
+  "lo": 14.3063,
+  "e": 360
+ },
+ {
+  "c": "LI",
+  "r": "Liechtenstein",
+  "n": "Malbun",
+  "la": 47.1181,
+  "lo": 9.542,
+  "e": 854
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "Hintertux",
+  "la": 47.0667,
+  "lo": 11.6633,
+  "e": 1500
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "Söll",
+  "la": 47.5025,
+  "lo": 12.1925,
+  "e": 703
+ },
+ {
+  "c": "AT",
+  "r": "Tirol",
+  "n": "See im Paznaun",
+  "la": 47.05,
+  "lo": 10.4333,
+  "e": 1050
+ },
+ {
+  "c": "AT",
+  "r": "Steiermark",
+  "n": "Reiteralm",
+  "la": 47.3869,
+  "lo": 13.6069,
+  "e": 1100
+ },
+ {
+  "c": "AT",
+  "r": "Steiermark",
+  "n": "Turracher Höhe",
+  "la": 46.9133,
+  "lo": 13.87,
+  "e": 1763
+ },
+ {
+  "c": "AT",
+  "r": "Kärnten",
+  "n": "Koralpe",
+  "la": 46.7833,
+  "lo": 14.9667,
+  "e": 1550
+ },
+ {
+  "c": "AT",
+  "r": "Niederösterreich",
+  "n": "Annaberg",
+  "la": 47.8717,
+  "lo": 15.37,
+  "e": 976
+ },
+ {
+  "c": "AT",
+  "r": "Niederösterreich",
+  "n": "St. Corona am Wechsel",
+  "la": 47.6117,
+  "lo": 16.025,
+  "e": 800
+ },
+ {
+  "c": "CH",
+  "r": "Tessin",
+  "n": "Carì",
+  "la": 46.47,
+  "lo": 8.82,
+  "e": 1650
+ },
+ {
+  "c": "FR",
+  "r": "Savoie",
+  "n": "Val Cenis",
+  "la": 45.285,
+  "lo": 6.88,
+  "e": 1400
+ },
+ {
+  "c": "IT",
+  "r": "Südtirol",
+  "n": "Selva di Val Gardena",
+  "la": 46.555,
+  "lo": 11.76,
+  "e": 1563
+ },
+ {
+  "c": "IT",
+  "r": "Südtirol",
+  "n": "San Vigilio di Marebbe",
+  "la": 46.7,
+  "lo": 11.93,
+  "e": 1201
+ },
+ {
+  "c": "IT",
+  "r": "Südtirol",
+  "n": "Merano 2000",
+  "la": 46.6333,
+  "lo": 11.2333,
+  "e": 1600
+ },
+ {
+  "c": "IT",
+  "r": "Südtirol",
+  "n": "Rio Pusteria",
+  "la": 46.795,
+  "lo": 11.67,
+  "e": 777
+ },
+ {
+  "c": "IT",
+  "r": "Trentino",
+  "n": "Lavarone",
+  "la": 45.94,
+  "lo": 11.28,
+  "e": 1170
+ },
+ {
+  "c": "IT",
+  "r": "Trentino",
+  "n": "Pejo",
+  "la": 46.36,
+  "lo": 10.68,
+  "e": 1180
+ },
+ {
+  "c": "IT",
+  "r": "Lombardei",
+  "n": "Santa Caterina Valfurva",
+  "la": 46.41,
+  "lo": 10.49,
+  "e": 1738
+ },
+ {
+  "c": "IT",
+  "r": "Venetien und Friaul",
+  "n": "Auronzo di Cadore",
+  "la": 46.555,
+  "lo": 12.43,
+  "e": 864
+ },
+ {
+  "c": "SI",
+  "r": "Slowenien",
+  "n": "Soriška Planina",
+  "la": 46.22,
+  "lo": 14.03,
+  "e": 1300
+ }
+]
