@@ -119,6 +119,30 @@ den ersten Kommentar und schreibt im Text „Link im ersten Kommentar".
 >
 > https://skipack.github.io
 
+**Fassung C — English**
+
+> I work with checklists for a living. Before every departure, every item is read, confirmed,
+> ticked off. Privately we ski as a family of four — and something is always missing anyway.
+>
+> That is how SkiPack came about.
+>
+> A packing list for a ski day where everyone ticks off their own column. Plus weather, snow
+> depth and the freezing level for 425 ski resorts in the Alps. And for the drive: travel time,
+> plus temperature and snowfall at five points along the route you will actually take — so you
+> know before leaving whether to expect snow on the road.
+>
+> Ten languages, free, no sign-up, no ads, no tracking. Everything stays on the device.
+> Technically a single HTML file with no server behind it — it installs to the home screen on
+> iPhone and Android, and it keeps working out of signal.
+>
+> The expensive part was not the code, it was the data: the coordinates of all 425 resorts had
+> to be verified one by one. Fourteen sat in the wrong valley at first — "Les Arcs" in Provence,
+> "Warth" in Lower Austria.
+>
+> https://skipack.github.io
+>
+> #Checklists #Skiing #Alps #SideProject
+
 **Optionaler Absatz, falls du erwähnen willst, wie es entstanden ist**
 
 > Gebaut an zwei Abenden mit Claude Code — vom ersten Entwurf bis zur veröffentlichten Seite.
