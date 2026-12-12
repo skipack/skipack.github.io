@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#e7eff8">
+<title>SkiPack — How it works</title>
+<meta name="description" content="Six steps through SkiPack: add the people coming along, tick things off, pick a resort, read the weather and snow, plan the drive, put it on your home screen.">
+<meta name="author" content="Dieter Minarik">
+<meta property="og:type" content="article">
+<meta property="og:title" content="SkiPack — How it works">
+<meta property="og:description" content="Six steps through the app: people, packing list, resort, weather, the drive, home screen.">
+<meta property="og:url" content="https://skipack.github.io/guide.html">
+<meta property="og:image" content="https://skipack.github.io/logo/share-card.png">
+<link rel="apple-touch-icon" href="logo/apple-touch-icon-180.png">
+<link rel="icon" href="logo/skipack-icon.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Figtree:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --ground:#e7eff8; --card:#ffffff; --card-cool:#eef5fc;
+  --ink:#1d3246; --ink-body:#32485e; --ink-dim:#6b8098;
+  --gold:#9c6c18; --gold-bright:#efb43d; --gold-soft:#fdf2d8;
+  --fir:#2f6b4f; --berry:#bf4639; --sky:#8cc3e6;
+  --line:#cbdded;
+  --fdisp:"Fraunces",Georgia,serif;
+  --fbody:"Figtree","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --fmono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--ground); color:var(--ink-body);
+  font-family:var(--fbody); font-size:16.5px; line-height:1.62;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:760px; margin:0 auto; padding:0 20px 60px}
+h1,h2,h3{font-family:var(--fdisp); color:var(--ink); margin:0; text-wrap:balance; font-weight:700}
+h1{font-size:40px; line-height:1.05; letter-spacing:-.015em}
+h2{font-size:25px; line-height:1.2}
+p{margin:12px 0 0; max-width:62ch}
+a{color:var(--gold)}
+.eyebrow{font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--gold); font-weight:700}
+
+.sprachen{display:flex; justify-content:center; gap:8px; margin-top:18px; font-size:13px}
+.sprachen a, .sprachen span{
+  border:1px solid var(--line); border-radius:999px; padding:5px 13px; text-decoration:none;
+  background:var(--card); color:var(--ink-dim);
+}
+.sprachen span[aria-current]{background:var(--gold-bright); border-color:#c89426; color:#3a2a06; font-weight:700}
+header{padding:40px 0 10px; text-align:center}
+.marke{display:inline-flex; align-items:center; gap:14px}
+.marke img{width:62px; height:62px; border-radius:17px; box-shadow:0 2px 10px -4px rgba(29,50,70,.5)}
+.alps{font-family:var(--fbody); font-size:12px; font-weight:700; letter-spacing:.36em;
+      text-transform:uppercase; color:var(--gold); margin-left:10px; padding-left:10px;
+      border-left:1px solid var(--line); vertical-align:6px}
+.lead{margin:16px auto 0; max-width:54ch; font-size:18px; color:var(--ink-body)}
+.cta{
+  display:inline-block; margin-top:22px; background:var(--gold-bright); color:#3a2a06;
+  font-weight:700; text-decoration:none; border-radius:12px; padding:13px 22px;
+  box-shadow:0 2px 0 #c89426;
+}
+
+.schritt{
+  display:grid; grid-template-columns:270px 1fr; gap:34px; align-items:start;
+  margin-top:46px; padding-top:34px; border-top:1px solid var(--line);
+}
+.schritt:first-of-type{border-top:0}
+.telefon{
+  border:1px solid var(--line); border-radius:22px; background:var(--card);
+  padding:8px; box-shadow:0 14px 34px -24px rgba(29,50,70,.8);
+}
+.telefon img{display:block; width:100%; height:auto; border-radius:15px}
+.nr{
+  display:inline-grid; place-items:center; width:30px; height:30px; border-radius:50%;
+  background:var(--gold-soft); border:1px solid #e3cd9d; color:var(--gold);
+  font-family:var(--fmono); font-size:14px; font-weight:500; margin-bottom:10px;
+}
+.merke{
+  margin-top:16px; padding:12px 14px; background:var(--card-cool);
+  border:1px solid #bcd6ea; border-top:3px solid var(--sky); border-radius:12px;
+  font-size:14.5px; color:var(--ink-body);
+}
+.merke b{color:var(--ink)}
+.schluss{
+  margin-top:52px; padding:26px; background:var(--card); border:1px solid var(--line);
+  border-radius:18px;
+}
+.schluss ul{margin:14px 0 0; padding-left:20px}
+.schluss li{margin:7px 0}
+footer{margin-top:40px; text-align:center; font-size:13px; color:var(--ink-dim)}
+footer a{color:var(--ink-dim)}
+@media (max-width:680px){
+  h1{font-size:31px}
+  .schritt{grid-template-columns:1fr; gap:20px; margin-top:38px}
+  .telefon{max-width:300px; margin:0 auto}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="marke">
+    <img src="logo/skipack-icon.svg" alt="">
+    <h1>SkiPack<span class="alps">Alps</span></h1>
+  </div>
+  <p class="lead">A packing list for a ski day in the Alps — with weather, snow and the drive there.
+     Six steps through the app.</p>
+  <a class="cta" href="https://skipack.github.io">Open the app</a>
+  <nav class="sprachen"><a href="anleitung.html">Deutsch</a><span aria-current="page">English</span></nav>
+</header>
+
+<section class="schritt">
+  <div class="telefon"><img src="guide/step1.png" alt="Opening screen asking who is coming along"></div>
+  <div>
+    <span class="nr">1</span>
+    <h2>Who is coming?</h2>
+    <p>On first opening, the app asks for names. Add everyone coming along — two people or eight,
+       it makes no difference. Each one then gets their own list.</p>
+    <p>More can be added any time with the round <b>+</b> to the right of the names. The pencil next
+       to the heading renames or removes a person.</p>
+    <div class="merke"><b>The names stay on your device.</b> They are never uploaded, and they are
+       there again next time you open the app.</div>
+  </div>
+</section>
+
+<section class="schritt">
+  <div class="telefon"><img src="guide/step2.png" alt="Person tabs with progress rings and a partly ticked list"></div>
+  <div>
+    <span class="nr">2</span>
+    <h2>Ticking off</h2>
+    <p>The tabs sit at the top: one per person, plus <b>Shared</b> for everything that only needs
+       to come once — ski wax, thermos flasks, snow chains.</p>
+    <p>Each tab carries a small ring with its own progress; the overall figure sits top right. The
+       <b>Suggestions</b> switch adds the things people remember too late: goggles, back protector,
+       sunscreen. <b>Add your own item</b> covers whatever else your family needs.</p>
+    <div class="merke">Before the next trip, <b>Clear all ticks</b> at the bottom resets the list —
+       names, your own items and the chosen resort stay.</div>
+  </div>
+</section>
+
+<section class="schritt">
+  <div class="telefon"><img src="guide/step3.png" alt="Choosing a resort by country and region"></div>
+  <div>
+    <span class="nr">3</span>
+    <h2>Choosing a resort</h2>
+    <p>425 ski resorts in seven countries, ordered from coarse to fine: first the <b>country</b>,
+       then the <b>region</b>, then the resort. Each name carries its altitude.</p>
+    <p>If you know your resort, just type it into the search field — the list filters as you go. For
+       a place that is not in the directory, the app asks the place lookup.</p>
+    <div class="merke">After choosing, the app jumps to the weather by itself. The breadcrumbs
+       (<b>Country › Austria › Tirol</b>) take you back.</div>
+  </div>
+</section>
+
+<section class="schritt">
+  <div class="telefon"><img src="guide/step4.png" alt="Weather panel with snow depth, freezing level and forecast"></div>
+  <div>
+    <span class="nr">4</span>
+    <h2>Weather and snow</h2>
+    <p>Current temperature, conditions and wind, plus <b>snow depth</b>, the <b>freezing level</b>
+       in metres and feet, and the <b>fresh snow</b> expected over the next three days. Below that a
+       seven-day forecast with the snowfall per day.</p>
+    <p>The figures come from Open-Meteo and apply to the <b>model altitude</b> shown above them —
+       not to the top station. At Sölden that is around 1,360 m; up on the glacier there is
+       correspondingly more.</p>
+    <div class="merke"><b>No weather service knows which lifts and pistes are open.</b> Only the
+       resort reports that. The four buttons lead there: Lifts &amp; pistes, Snow report, Webcams,
+       Avalanche report.</div>
+  </div>
+</section>
+
+<section class="schritt">
+  <div class="telefon"><img src="guide/step5.png" alt="The drive with driving time and weather along the route"></div>
+  <div>
+    <span class="nr">5</span>
+    <h2>Getting there</h2>
+    <p>Tap <b>Use my location</b> or type a starting point. The app works out the straight line,
+       the road distance and the driving time — and checks altitude, temperature and snowfall at
+       <b>five points along the route actually driven</b>.</p>
+    <p>That becomes a verdict: green means clear, amber means frost, red means snow on the road.
+       Below it, links lead straight into Maps and to the Austrian traffic services.</p>
+    <div class="merke"><b>This is not an official road report</b>, it is derived from weather data.
+       Check the linked reports before setting off. Your location stays in the browser and only
+       goes to the routing service.</div>
+  </div>
+</section>
+
+<section class="schritt">
+  <div class="telefon"><img src="guide/step6.png" alt="Language picker with ten languages"></div>
+  <div>
+    <span class="nr">6</span>
+    <h2>Language and home screen</h2>
+    <p>The small button at the top right opens the language picker: <b>ten languages</b>, from
+       German to Romanian. On first start the app follows the device language. Item names change
+       with it — ticks already set survive the switch.</p>
+    <p><b>Onto your phone:</b> on iPhone, tap the share icon in Safari and choose
+       <i>Add to Home Screen</i>. On Android, use <i>Install app</i> in Chrome's menu. SkiPack then
+       starts full screen like a real app.</p>
+    <div class="merke"><b>Works without reception too.</b> Out of signal the packing list stays
+       usable. Only weather and routing need the network — those are deliberately never cached, so
+       you never see a stale snow depth.</div>
+  </div>
+</section>
+
+<section class="schluss">
+  <div class="eyebrow">Good to know</div>
+  <h2 style="margin-top:6px">Free, no account, no advertising</h2>
+  <ul>
+    <li>No sign-up, no analytics, no advertising.</li>
+    <li>Names and ticks live in your device's storage and never leave it. Two people opening the
+        same address do not see each other.</li>
+    <li>The list is not synced between devices — every phone keeps its own.</li>
+    <li>Weather and snow from <a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a>
+        (CC BY 4.0), distance and routing from <a href="https://project-osrm.org" target="_blank" rel="noopener">OSRM</a>.</li>
+  </ul>
+  <p style="margin-top:18px"><a class="cta" href="https://skipack.github.io">Open SkiPack</a></p>
+</section>
+
+<footer>
+  <p><a href="https://skipack.github.io">skipack.github.io</a> ·
+     <a href="https://github.com/skipack/skipack.github.io" target="_blank" rel="noopener">Source</a></p>
+</footer>
+
+</div>
+</body>
+</html>

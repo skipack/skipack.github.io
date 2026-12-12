@@ -5,7 +5,8 @@ Nichts behaupten, was die App nicht kann — Lifte und Pisten in Betrieb holt si
 selbst, sie verlinkt den Bericht des Gebiets.
 
 **Link:** https://skipack.github.io
-**Anleitung mit Bildern:** https://skipack.github.io/anleitung.html/
+**Anleitung mit Bildern:** https://skipack.github.io/anleitung.html
+**Guide with screenshots (EN):** https://skipack.github.io/guide.html/
 
 ---
 
