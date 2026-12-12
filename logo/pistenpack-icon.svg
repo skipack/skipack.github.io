@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="Pistenpack">
+  <defs>
+    <filter id="rough" x="-6%" y="-6%" width="112%" height="112%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.0045" numOctaves="2" seed="5" result="t"/>
+      <feDisplacementMap in="SourceGraphic" in2="t" scale="22" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="wash" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.0018" numOctaves="3" seed="11" result="t"/>
+      <feDisplacementMap in="SourceGraphic" in2="t" scale="52" xChannelSelector="R" yChannelSelector="G"/>
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.09" numOctaves="4" seed="3"/>
+      <feColorMatrix type="saturate" values="0"/></filter>
+    <pattern id="hatch" width="34" height="34" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+      <path d="M0 0 V34" stroke="#7d97b0" stroke-width="5" opacity=".55"/></pattern>
+  </defs>
+
+  <rect width="1024" height="1024" fill="#fbf6ea"/>
+
+  <!-- Lasuren -->
+  <g filter="url(#wash)">
+    <path d="M-60 -60 H1084 V678 Q820 730 540 690 Q280 650 -60 700 Z" fill="#a9cadd" opacity=".8"/>
+    <circle cx="790" cy="236" r="130" fill="#e8b84b" opacity=".5"/>
+    <circle cx="790" cy="236" r="104" fill="#e8b84b" opacity=".9"/>
+    <path d="M-60 700 Q260 652 560 712 Q800 758 1084 700 L1084 1084 L-60 1084 Z" fill="#ffffff"/>
+    <path d="M-60 792 Q280 752 580 804 Q820 846 1084 790 L1084 870 Q800 910 560 866 Q280 814 -60 858 Z" fill="#b9cbdd" opacity=".45"/>
+  </g>
+
+  <!-- Feder und Tusche -->
+  <g filter="url(#rough)" fill="none" stroke="#4a3728" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="790" cy="236" r="100" fill="#e8b84b" stroke-width="13"/>
+    <g stroke-width="13">
+      <path d="M790 104 q6 -26 2 -52M790 368 q-6 24 -2 50M658 236 q-26 -6 -52 -2M922 236 q26 6 52 2
+               M697 143 q-20 -18 -36 -36M883 329 q20 16 38 34M883 143 q18 -20 36 -36M697 329 q-18 20 -36 36"/>
+    </g>
+
+    <!-- Wolke -->
+    <path d="M150 232 C110 220 128 152 188 164 C196 108 290 100 306 160 C366 142 392 214 334 234 Z"
+          fill="#fffdf6" stroke-width="12"/>
+    <path d="M196 214 q66 20 118 2" stroke="#b9cbdd" stroke-width="9"/>
+
+    <!-- Berg -->
+    <path d="M60 724 C170 540 290 322 420 282 C552 324 672 556 782 724 Z" fill="#fffdf6" stroke-width="16"/>
+    <path d="M420 288 q86 170 212 414 q-144 -72 -212 -414 Z" fill="url(#hatch)" stroke="none"/>
+
+    <!-- Schneefeld -->
+    <path d="M-20 742 Q250 694 540 752 Q790 800 1044 740 L1044 1044 L-20 1044 Z" fill="#fffdf6" stroke-width="15"/>
+    <path d="M120 876 q130 -22 268 8" stroke-width="9" opacity=".45"/>
+    <path d="M620 930 q120 -20 250 6" stroke-width="9" opacity=".4"/>
+
+    <!-- Gekreuzte Ski -->
+    <g transform="translate(600 520) rotate(-15)">
+      <path d="M-34 0 q34 -62 68 0 l0 318 q0 40 -34 40 q-34 0 -34 -40 Z" fill="#c05a44" stroke-width="14"/>
+      <path d="M-30 96 q32 10 64 0" stroke-width="10" opacity=".7"/>
+    </g>
+    <g transform="translate(726 520) rotate(15)">
+      <path d="M-34 0 q34 -62 68 0 l0 318 q0 40 -34 40 q-34 0 -34 -40 Z" fill="#d99a3e" stroke-width="14"/>
+      <path d="M-30 96 q32 10 64 0" stroke-width="10" opacity=".7"/>
+    </g>
+
+    <!-- Tanne -->
+    <g>
+      <path d="M212 846 q12 -40 28 0 l0 76 l-28 0 Z" fill="#8a5a3b" stroke-width="11"/>
+      <path d="M226 520
+               Q262 578 286 634 L254 626
+               Q294 692 320 748 L282 742
+               Q324 806 356 858 Q226 886 96 858
+               Q128 806 170 742 L132 748
+               Q158 692 198 626 L166 634
+               Q190 578 226 520 Z" fill="#4e7a4f" stroke-width="14"/>
+      <path d="M170 640 q58 20 118 -4 q-56 30 -118 4 Z" fill="#fffdf6" stroke-width="8"/>
+      <path d="M130 758 q96 26 188 -6 q-92 38 -188 6 Z" fill="#fffdf6" stroke-width="8"/>
+    </g>
+  </g>
+
+  <rect width="1024" height="1024" filter="url(#grain)" opacity=".16" style="mix-blend-mode:multiply"/>
+</svg>

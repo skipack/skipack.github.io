@@ -1,0 +1,51 @@
+# Pistenpack
+
+Packliste für unsere Skiausflüge — vier Personen, gemeinsame Ausrüstung, dazu Wetter,
+Schneehöhe und Nullgradgrenze im gewählten Skigebiet.
+
+Eine einzelne HTML-Datei, keine Abhängigkeiten, kein Build. Die Haken werden im
+`localStorage` des jeweiligen Geräts gespeichert.
+
+## Dateien
+
+| Datei | Zweck |
+|---|---|
+| `index.html` | Die ganze App |
+| `manifest.json` | Name und Icons für „Zum Home-Bildschirm" |
+| `logo/` | Logo als SVG, App-Icons in 180/192/512/1024 px |
+| `build_artifact.py` | Erzeugt `artifact.html` für die Claude-Artifact-Fassung |
+| `artifact.html` | Abgeleitet — nie von Hand bearbeiten |
+
+## Lokal ansehen
+
+```bash
+python3 -m http.server 8765
+```
+
+Dann `http://localhost:8765` öffnen.
+
+## Personen
+
+Beliebig viele. Im Quelltext stehen keine Namen — beim ersten Öffnen fragt die App „Wer fährt
+mit?" und legt an, was eingetippt wird. Über „+ Person" kommen weitere dazu, der Stift neben der
+Überschrift benennt um oder entfernt. Jede Person bekommt dieselbe Teileliste als eigene Spalte.
+
+Die Namen liegen im `localStorage` des jeweiligen Geräts und sind beim nächsten Öffnen wieder da.
+Sie verlassen das Gerät nicht: zwei Leute, die dieselbe Adresse öffnen, sehen einander nicht.
+
+## Datenquellen
+
+* Wetter, Vorhersage, Schneehöhe und Nullgradgrenze: [Open-Meteo](https://open-meteo.com) — frei,
+  ohne Schlüssel, Abruf direkt aus dem Browser.
+* Lifte und Pisten in Betrieb: dafür gibt es keine freie Schnittstelle. Die App verlinkt
+  stattdessen direkt auf den Pistenbericht des jeweiligen Gebiets.
+
+* Entfernung und Fahrzeit: [OSRM](https://project-osrm.org) (öffentlicher Demo-Server, ohne Schlüssel).
+  Die Luftlinie rechnet die App selbst.
+* Fahrbahnverhältnisse: dafür gibt es ebenfalls keine freie Schnittstelle. Die App fragt stattdessen
+  Temperatur und Schneefall an fünf Punkten entlang der tatsächlich gefahrenen Route ab und leitet
+  daraus einen Hinweis ab — ausdrücklich kein amtlicher Straßenbericht. Darunter stehen die Links
+  zu ASFINAG und ÖAMTC.
+
+Die Schneehöhe gilt für die Modellhöhe des Gitterpunkts, die im Panel mit angezeigt wird —
+nicht für die Bergstation.
