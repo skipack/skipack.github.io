@@ -74,6 +74,23 @@ Noch nicht eingerichtet. Sobald die Domain registriert ist:
    (dauert nach der DNS-Umstellung bis zu einer Stunde).
 4. Danach in `index.html` die `og:url` und `og:image` auf die neue Domain umstellen.
 
+## Spenden
+
+In `index.html` steht ganz oben `var SUPPORT_URL = ""`. Solange die Zeile leer ist,
+erscheint im Fuß nichts. Trägt man dort eine Adresse ein (etwa ein Ko-fi-Profil), zeigt die
+App eine stille Zeile im Fuß — in allen zehn Sprachen, verlinkt, ohne eingebettetes Widget,
+damit keine fremden Cookies auf die Seite kommen.
+
+Hinweis zur Lizenz: Open-Meteo erlaubt die kostenlose Nutzung für Anwendungen *ohne Abos und
+ohne Werbung*. Eine Spendenbitte fällt nach meiner Lesart nicht darunter, ein Werbebanner oder
+eine Bezahlversion schon — dann wäre das kostenpflichtige Abo nötig.
+
+## Werbematerial
+
+`logo/qr-karte.svg` und `logo/qr-karte.png` (840 × 840) sind druckfertig für Kärtchen und
+Aushänge; `logo/qr-plain.svg` ist derselbe Code ohne Gestaltung. Fehlerkorrektur H, das Logo
+in der Mitte verdeckt 4,7 % der dunklen Module — weit unter den 30 %, die der Code verträgt.
+
 ## Datenquellen
 
 * Wetter, Vorhersage, Schneehöhe und Nullgradgrenze: [Open-Meteo](https://open-meteo.com) — frei,

@@ -1,20 +1,5 @@
-# Diese Seite ist für Familie und Bekannte, nicht für Suchmaschinen.
-# Die Vorschaubilder sozialer Netze bleiben erreichbar, sonst zeigen
-# geteilte Links keine Karte.
+# SkiPack ist öffentlich und darf gefunden werden.
 User-agent: *
-Disallow: /
-
-User-agent: facebookexternalhit
 Allow: /
 
-User-agent: Twitterbot
-Allow: /
-
-User-agent: WhatsApp
-Allow: /
-
-User-agent: TelegramBot
-Allow: /
-
-User-agent: LinkedInBot
-Allow: /
+Sitemap: https://dieterminarik-star.github.io/SkiPack/sitemap.xml
