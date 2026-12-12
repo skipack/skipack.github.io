@@ -1,0 +1,102 @@
+# Pistenpack bewerben
+
+Alles hier ist belegbar: 425 Gebiete, zehn Sprachen, kostenlos, kein Konto, keine Statistik.
+Nichts behaupten, was die App nicht kann — Lifte und Pisten in Betrieb holt sie **nicht**
+selbst, sie verlinkt den Bericht des Gebiets.
+
+**Link:** https://dieterminarik-star.github.io/Pistenpack/
+
+---
+
+## Einzeiler
+
+> Pistenpack — die Packliste für den Skitag. Jede Person hakt ihre eigene Liste ab,
+> dazu Wetter, Schnee und Anfahrt für 425 Skigebiete der Alpen.
+
+## Kurz, für WhatsApp und Weiterleiten
+
+> Ich hab eine kleine App gebaut: **Pistenpack**. Packliste für den Skitag — jede Person
+> bekommt ihre eigene Liste zum Abhaken, dazu Wetter, Schneehöhe und Anfahrt für 425
+> Skigebiete der Alpen. Kostenlos, ohne Konto, läuft im Browser und lässt sich auf den
+> Startbildschirm legen.
+> https://dieterminarik-star.github.io/Pistenpack/
+
+## Instagram und Facebook
+
+> **Nie wieder die Skischuhe vergessen. 🎿**
+>
+> Pistenpack ist eine Packliste für den Skitag — und zwar eine, die mitdenkt:
+>
+> • Jede Person hat ihre eigene Liste. Vier Leute, vier Spalten, alles einzeln abhakbar.
+> • 425 Skigebiete der Alpen: Land auswählen, Region, Gebiet — und die App springt direkt
+>   aufs Wetter.
+> • Schneehöhe, Nullgradgrenze, Neuschnee der nächsten Tage.
+> • Entfernung und Fahrzeit vom eigenen Standort, dazu Temperatur und Schneefall an fünf
+>   Punkten entlang der Strecke. Schneefahrbahn oder nicht — man sieht es vor der Abfahrt.
+> • Zehn Sprachen, vom Deutschen bis zum Rumänischen.
+> • Funktioniert ohne Empfang. Im Funkloch bleibt die Liste bedienbar.
+>
+> Kostenlos, ohne Konto, ohne Werbung, ohne Statistik. Alles bleibt auf deinem Gerät.
+>
+> Link im Profil 👆
+>
+> #Skiurlaub #Packliste #Alpen #Skifahren #Wintersport #Skitag #Österreich #Südtirol
+> #Skigebiet #Familienurlaub #Winterurlaub #Schnee
+
+## X, Threads, Mastodon
+
+> Packliste für den Skitag, die mitdenkt: eigene Liste pro Person, 425 Alpen-Skigebiete
+> mit Wetter und Schneehöhe, Anfahrt mit Fahrzeit und Schneefall entlang der Strecke.
+> Zehn Sprachen, kostenlos, kein Konto, läuft offline.
+> https://dieterminarik-star.github.io/Pistenpack/
+
+## LinkedIn, etwas sachlicher
+
+> Ein Wochenendprojekt, das sich als nützlich erwiesen hat: **Pistenpack**, eine Packliste
+> für den Skitag.
+>
+> Jede mitfahrende Person bekommt ihre eigene Liste. Dazu ein Verzeichnis von 425
+> Skigebieten der Alpen — nach Land und Region geordnet — mit aktuellem Wetter,
+> Schneehöhe und Nullgradgrenze aus den Open-Meteo-Daten, Entfernung und Fahrzeit über
+> OSRM sowie Temperatur und Schneefall an fünf Punkten entlang der tatsächlich gefahrenen
+> Route.
+>
+> Technisch bewusst schlicht: eine einzige HTML-Datei, keine Abhängigkeiten, kein
+> Backend, kein Konto, keine Statistik. Alles bleibt im Gerätespeicher. Dank Service
+> Worker auf iOS und Android installierbar und ohne Empfang bedienbar. Zehn Sprachen.
+>
+> https://dieterminarik-star.github.io/Pistenpack/
+
+## English
+
+> **Never forget the ski boots again.**
+>
+> Pistenpack is a packing list for a day on the slopes. Everyone travelling gets their own
+> list. Pick from 425 Alpine ski resorts by country and region and the app jumps straight
+> to the weather: snow depth, freezing level, fresh snow for the days ahead. It also works
+> out the distance and driving time from where you are, and checks temperature and
+> snowfall at five points along the actual route — so you know about snow on the road
+> before you set off.
+>
+> Ten languages, free, no account, no tracking, works without reception.
+>
+> https://dieterminarik-star.github.io/Pistenpack/
+
+---
+
+## Was man nicht schreiben sollte
+
+* **„Zeigt offene Lifte und Pisten"** — tut sie nicht. Sie verlinkt den Bericht des Gebiets,
+  weil kein freier Dienst diese Daten herausgibt.
+* **„Amtlicher Straßenzustand"** — der Hinweis zur Fahrbahn ist aus Wetterdaten abgeleitet,
+  nicht von ASFINAG oder ÖAMTC.
+* **„Schneehöhe an der Bergstation"** — der Wert gilt für die Modellhöhe des Gitterpunkts,
+  die in der App dabeisteht.
+* **„Deine Daten werden synchronisiert"** — werden sie nicht. Jedes Gerät steht für sich.
+
+## Vorschaubild
+
+`logo/share-card.png` (1200 × 630) ist im Quelltext als `og:image` hinterlegt. Geteilte
+Links zeigen damit in WhatsApp, Facebook, LinkedIn und Co. die Winterlandschaft mit Titel.
+Nach Änderungen am Bild hilft bei Facebook der Sharing Debugger, den Zwischenspeicher zu
+erneuern.

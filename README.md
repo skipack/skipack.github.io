@@ -44,6 +44,19 @@ vollständig bedienbar; Wetter, Schnee und Route werden bewusst nie zwischengesp
 keine veralteten Schneehöhen angezeigt werden. Nach einer neuen Fassung genügt einmal Öffnen
 mit Empfang — Seitenaufrufe gehen zuerst ans Netz.
 
+## Sprachen
+
+Deutsch, English, Français, Italiano, Nederlands, Slovenščina, Čeština, Polski, Magyar,
+Română. Beim ersten Start wählt die App die Sprache des Geräts, sonst Englisch; der Knopf
+rechts oben in der Kopfzeile stellt sie um. Die Teile-Listen haben feste Schlüssel, die
+Beschriftung kommt aus der Sprachtabelle — gesetzte Haken überleben einen Sprachwechsel.
+
+## Skigebiete
+
+425 Gebiete in sieben Ländern und 27 Regionen, Auswahl über Land → Region → Gebiet oder
+per Volltextsuche. Quellliste und Prüfskript liegen in `data/`; die Koordinaten stammen aus
+der Open-Meteo-Ortssuche und sind gegen Land und Alpenraum geprüft.
+
 ## Datenquellen
 
 * Wetter, Vorhersage, Schneehöhe und Nullgradgrenze: [Open-Meteo](https://open-meteo.com) — frei,
