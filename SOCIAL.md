@@ -13,13 +13,38 @@ selbst, sie verlinkt den Bericht des Gebiets.
 > SkiPack — die Packliste für den Skitag in den Alpen. Jede Person hakt ihre eigene Liste ab,
 > dazu Wetter, Schnee und Anfahrt für 425 Skigebiete der Alpen.
 
-## Kurz, für WhatsApp und Weiterleiten
+## WhatsApp
 
-> Ich hab eine kleine App gebaut: **SkiPack**. Packliste für den Skitag in den Alpen — jede Person
-> bekommt ihre eigene Liste zum Abhaken, dazu Wetter, Schneehöhe und Anfahrt für 425
-> Skigebiete der Alpen. Kostenlos, ohne Konto, läuft im Browser und lässt sich auf den
-> Startbildschirm legen.
-> https://skipack.github.io/
+WhatsApp formatiert mit **einfachen** Sternchen: `*fett*`. Doppelte Sternchen erscheinen als
+Zeichen im Text. Den Link ans Ende auf eine eigene Zeile — die Vorschaukarte baut sich darunter
+auf. Nur einmal einfügen, sonst zwei Karten.
+
+**An Freunde und den Skiclub**
+
+> Ich hab die letzten Tage was gebastelt: *SkiPack* — eine Packliste für den Skitag.
+>
+> Jeder, der mitfährt, hakt seine eigene Liste ab, damit nicht wieder einer ohne Handschuhe
+> am Lift steht. Dazu Wetter, Schneehöhe und Nullgradgrenze für 425 Skigebiete in den Alpen,
+> und für die Anfahrt Fahrzeit und Schneefall entlang der Strecke.
+>
+> Kostenlos, ohne Anmeldung, lässt sich aufs Handy legen wie eine richtige App.
+>
+> https://skipack.github.io
+
+**Ganz kurz**
+
+> *SkiPack* — Packliste für den Skitag, mit Wetter und Schnee für 425 Skigebiete in den Alpen.
+> Kostenlos, ohne Anmeldung.
+>
+> https://skipack.github.io
+
+**Zum Weiterleiten** (unpersönlich formuliert, damit Empfänger es weiterschicken können)
+
+> Falls jemand Skifahren geht: *SkiPack* ist eine kostenlose Packliste für den Skitag. Jede
+> Person hakt ihre eigene Liste ab, dazu Wetter, Schneehöhe und Anfahrt für 425 Skigebiete in
+> den Alpen. Keine Anmeldung, keine Werbung, funktioniert auch ohne Empfang am Berg.
+>
+> https://skipack.github.io
 
 ## Instagram und Facebook
 
