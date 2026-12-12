@@ -4,25 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Pistenpack">
+<meta name="apple-mobile-web-app-title" content="Skipack">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="theme-color" content="#eef6fd">
 <meta name="description" content="Packliste für den Skitag: beliebig viele Personen, 425 Alpen-Skigebiete, Wetter, Schneehöhe und Anfahrt. Zehn Sprachen, kostenlos, ohne Konto.">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Pistenpack">
-<meta property="og:title" content="Pistenpack — Packliste für den Skitag">
+<meta property="og:site_name" content="Skipack">
+<meta property="og:title" content="Skipack — Packliste für den Skitag">
 <meta property="og:description" content="Jede Person hakt ihre eigene Liste ab. Dazu Wetter, Schneehöhe, Nullgradgrenze und Anfahrt für 425 Skigebiete der Alpen. Zehn Sprachen, kostenlos, ohne Konto.">
-<meta property="og:url" content="https://dieterminarik-star.github.io/Pistenpack/">
-<meta property="og:image" content="https://dieterminarik-star.github.io/Pistenpack/logo/share-card.png">
+<meta property="og:url" content="https://dieterminarik-star.github.io/Skipack/">
+<meta property="og:image" content="https://dieterminarik-star.github.io/Skipack/logo/share-card.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Gezeichnete Winterlandschaft mit Sessellift, Hütte und zwei Schneemännern">
 <meta property="og:locale" content="de_AT">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Pistenpack — Packliste für den Skitag">
+<meta name="twitter:title" content="Skipack — Packliste für den Skitag">
 <meta name="twitter:description" content="Packliste, Wetter, Schnee und Anfahrt für 425 Alpen-Skigebiete. Zehn Sprachen, kostenlos, ohne Konto.">
-<meta name="twitter:image" content="https://dieterminarik-star.github.io/Pistenpack/logo/share-card.png">
-<title>Pistenpack</title>
+<meta name="twitter:image" content="https://dieterminarik-star.github.io/Skipack/logo/share-card.png">
+<title>Skipack</title>
 <link rel="apple-touch-icon" href="logo/apple-touch-icon-180.png">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23a9daf5'/%3E%3Ccircle cx='48' cy='17' r='7' fill='%23ffd166'/%3E%3Cpath d='M4 46 26 16 48 46Z' fill='%23fff'/%3E%3Cpath d='M0 46h64v18H0z' fill='%23fff'/%3E%3Cg%3E%3Cpath d='M36 30h7v24h-7z' fill='%23d2483f' transform='rotate(-15 39 42)'/%3E%3Cpath d='M46 30h7v24h-7z' fill='%23e9a832' transform='rotate(15 49 42)'/%3E%3C/g%3E%3C/svg%3E">
@@ -264,7 +264,7 @@ footer .confirm{color:var(--berry); font-weight:700; text-decoration:none}
   <div class="head-row">
     <div class="mark" id="mark" aria-hidden="true"></div>
     <div class="head-txt">
-      <h1>Pistenpack</h1>
+      <h1>Skipack</h1>
       <p id="subline">Packliste für den nächsten Skitag</p>
     </div>
     <div class="ring" id="ring"></div>
@@ -453,6 +453,9 @@ function icon(kind, size){
 var CHECK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#ffffff" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 
 /* ======================= Zustand ======================= */
+/* Der Schluessel bleibt auf dem alten Namen: localStorage haengt an der
+   Herkunft, nicht am Pfad - so behalten alle ihre Haken und Namen,
+   obwohl die App jetzt Skipack heisst. */
 var KEY = "pistenpack.v1";
 var st = {checked:{}, custom:{}, extras:false, tab:"__g", resort:null, people:null, start:null, nav:null, lang:null};
 try {

@@ -1,4 +1,4 @@
-/* Service Worker für Pistenpack.
+/* Service Worker für Skipack.
    Zweck: Android installiert die Seite erst dann als echte App, wenn sie einen
    Service Worker mitbringt - und im Funkloch am Berg bleibt die Liste bedienbar.
 
@@ -9,11 +9,11 @@
    - Wetter und Route nie aus dem Speicher: veraltete Schneehöhen wären
      schlimmer als gar keine.                                                 */
 
-var VERSION = "pistenpack-2026-12-12";
+var VERSION = "skipack-2026-12-12";
 var SHELL = [
   "./", "./index.html", "./manifest.json",
   "./logo/apple-touch-icon-180.png", "./logo/icon-192.png",
-  "./logo/icon-512.png", "./logo/icon-maskable-512.png", "./logo/pistenpack-icon.svg"
+  "./logo/icon-512.png", "./logo/icon-maskable-512.png", "./logo/skipack-icon.svg"
 ];
 
 self.addEventListener("install", function(ev){

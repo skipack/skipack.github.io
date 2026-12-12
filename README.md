@@ -1,4 +1,4 @@
-# Pistenpack
+# Skipack
 
 Packliste für unsere Skiausflüge — vier Personen, gemeinsame Ausrüstung, dazu Wetter,
 Schneehöhe und Nullgradgrenze im gewählten Skigebiet.
@@ -56,6 +56,20 @@ Beschriftung kommt aus der Sprachtabelle — gesetzte Haken überleben einen Spr
 425 Gebiete in sieben Ländern und 27 Regionen, Auswahl über Land → Region → Gebiet oder
 per Volltextsuche. Quellliste und Prüfskript liegen in `data/`; die Koordinaten stammen aus
 der Open-Meteo-Ortssuche und sind gegen Land und Alpenraum geprüft.
+
+## Eigene Domain (skipack.app)
+
+Noch nicht eingerichtet. Sobald die Domain registriert ist:
+
+1. Beim Registrar diese vier A-Records auf den Scheitelpunkt (`skipack.app`) setzen:
+   `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
+   — und optional `www` als CNAME auf `dieterminarik-star.github.io`.
+2. Erst **danach** eine Datei `CNAME` mit dem Inhalt `skipack.app` ins Repository legen
+   (oder in Settings → Pages → Custom domain eintragen). Vorher angelegt, wäre die Seite
+   unerreichbar, weil GitHub dann schon auf die Domain umleitet.
+3. In Settings → Pages *Enforce HTTPS* anhaken, sobald das Zertifikat ausgestellt ist
+   (dauert nach der DNS-Umstellung bis zu einer Stunde).
+4. Danach in `index.html` die `og:url` und `og:image` auf die neue Domain umstellen.
 
 ## Datenquellen
 

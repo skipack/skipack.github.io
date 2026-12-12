@@ -1,4 +1,4 @@
-<title>Pistenpack</title>
+<title>Skipack</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Figtree:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
 :root{
@@ -236,7 +236,7 @@ footer .confirm{color:var(--berry); font-weight:700; text-decoration:none}
   <div class="head-row">
     <div class="mark" id="mark" aria-hidden="true"></div>
     <div class="head-txt">
-      <h1>Pistenpack</h1>
+      <h1>Skipack</h1>
       <p id="subline">Packliste für den nächsten Skitag</p>
     </div>
     <div class="ring" id="ring"></div>
@@ -425,6 +425,9 @@ function icon(kind, size){
 var CHECK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6.5" stroke="#ffffff" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 
 /* ======================= Zustand ======================= */
+/* Der Schluessel bleibt auf dem alten Namen: localStorage haengt an der
+   Herkunft, nicht am Pfad - so behalten alle ihre Haken und Namen,
+   obwohl die App jetzt Skipack heisst. */
 var KEY = "pistenpack.v1";
 var st = {checked:{}, custom:{}, extras:false, tab:"__g", resort:null, people:null, start:null, nav:null, lang:null};
 try {
