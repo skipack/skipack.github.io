@@ -95,8 +95,16 @@ Scratchpad, nicht im Repository — bei Bedarf neu erzeugen lassen.
 
 ## Video
 
-`video/skipack-hochkant.mp4` — 1080 × 1920, 20 s, 30 Bilder je Sekunde, ohne Ton (Musik fügt
-man in TikTok oder Instagram hinzu). Für Reels, TikTok und Stories.
+Drei Formate, je 20 s, 30 Bilder je Sekunde, ohne Ton (Musik fügt man in der jeweiligen App
+hinzu):
+
+| Datei | Maße | Wofür |
+|---|---|---|
+| `video/skipack-hochkant.mp4` | 1080 × 1920 | TikTok, Reels, Stories |
+| `video/skipack-feed.mp4` | 1080 × 1350 | Instagram- und Facebook-Feed |
+| `video/skipack-quadrat.mp4` | 1080 × 1080 | quadratische Platzierungen |
+
+Im Quadrat steht der Text neben dem Telefon statt darüber — senkrecht ist dort zu wenig Platz.
 
 Nicht abgefilmt, sondern gebaut: Acht Zustände der App werden über Chromes DevTools-Protokoll
 in Telefongröße fotografiert, in Python mit Bewegung und Überblendungen zu Einzelbildern
