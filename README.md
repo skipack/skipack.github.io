@@ -93,6 +93,17 @@ mit vorbereiteten Zuständen lokal geladen und über das DevTools-Protokoll von 
 Telefongröße (390 × 844, doppelte Auflösung) fotografiert. Das Skript dafür liegt im
 Scratchpad, nicht im Repository — bei Bedarf neu erzeugen lassen.
 
+## Video
+
+`video/skipack-hochkant.mp4` — 1080 × 1920, 20 s, 30 Bilder je Sekunde, ohne Ton (Musik fügt
+man in TikTok oder Instagram hinzu). Für Reels, TikTok und Stories.
+
+Nicht abgefilmt, sondern gebaut: Acht Zustände der App werden über Chromes DevTools-Protokoll
+in Telefongröße fotografiert, in Python mit Bewegung und Überblendungen zu Einzelbildern
+komponiert und mit ffmpeg kodiert. Eine echte Bildschirmaufnahme schaffte hier nur 4,4 Bilder
+je Sekunde — die SVG-Filter der Zeichnung kosten zu viel Rechenzeit. Das gebaute Video läuft
+dafür gleichmäßig.
+
 ## Werbematerial
 
 `logo/qr-karte.svg` und `logo/qr-karte.png` (840 × 840) sind druckfertig für Kärtchen und
