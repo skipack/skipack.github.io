@@ -101,6 +101,48 @@ auf. Nur einmal einfügen, sonst zwei Karten.
 >
 > https://skipack.github.io
 
+## TikTok
+
+Kurz halten — auf TikTok wird die Beschreibung nach zwei Zeilen abgeschnitten, alles Weitere
+steht hinter „mehr". Das Wichtigste gehört in den ersten Satz.
+
+**Deutsch** — zum Hochkantvideo `video/skipack-vertical.mp4`
+
+> Wieder was vergessen? Jeder hakt seine eigene Liste ab — und du siehst, ob Schnee auf der
+> Straße liegt, bevor du losfährst. 425 Skigebiete der Alpen. Kostenlos, ohne Konto.
+>
+> #skiurlaub #packliste #skitag #alpen #skifahrenmitkindern #wintersport
+
+**English** — zum Hochkantvideo `video/skipack-vertical-en.mp4`
+
+> Forgot something? Everyone ticks off their own list — and you see whether there is snow on
+> the road before you set off. 425 ski resorts across the Alps. Free, no account.
+>
+> #skitrip #packinglist #skiing #alps #familyskiing #wintersport
+
+### Zu den Hashtags
+
+Sechs reichen. Mehr verwässern nur, und TikTok liest den Inhalt des Videos ohnehin mit.
+Die Mischung ist wichtiger als die Menge — je zwei aus drei Größenordnungen:
+
+| Rolle | deutsch | englisch |
+|---|---|---|
+| breit, bringt Reichweite | `#wintersport` `#alpen` | `#skiing` `#alps` |
+| mittel, bringt das Thema | `#skiurlaub` `#skitag` | `#skitrip` `#wintersport` |
+| eng, bringt die richtigen Leute | `#packliste` `#skifahrenmitkindern` | `#packinglist` `#familyskiing` |
+
+Die Aufrufzahlen ändern sich laufend — schlag jedes Tag vor dem Posten in der TikTok-Suche
+nach. Brauchbar sind grob: ein bis zwei Tags über zehn Millionen Aufrufen, zwei bis drei
+zwischen hunderttausend und zwei Millionen, und ein bis zwei darunter. Alles nur Riesen-Tags
+heißt untergehen; alles nur Nischen-Tags heißt, niemand sucht danach.
+
+Klein geschrieben und ohne Umlautprobleme: `#skifahrenmitkindern` funktioniert, Leerzeichen
+und Bindestriche brechen ein Tag auf.
+
+**Vor dem ersten Beitrag prüfen:** ob dein Konto überhaupt ein anklickbares Feld für die
+Webseite im Profil hat. Falls nicht, schreib `skipack.github.io` als reinen Text in die Bio —
+siebzehn Zeichen, die tippt man notfalls ab.
+
 ## Instagram und Facebook
 
 > **Nie wieder die Skischuhe vergessen. 🎿**
@@ -111,7 +153,7 @@ auf. Nur einmal einfügen, sonst zwei Karten.
 > • 425 Skigebiete der Alpen: Land auswählen, Region, Gebiet — und die App springt direkt
 >   aufs Wetter.
 > • Schneehöhe, Nullgradgrenze, Neuschnee der nächsten Tage.
-> • Entfernung und Fahrzeit vom eigenen Standort, dazu Temperatur und Schneefall an fünf
+> • Entfernung und Fahrzeit vom eigenen Standort, dazu Temperatur und Schneefall an drei
 >   Punkten entlang der Strecke. Schneefahrbahn oder nicht — man sieht es vor der Abfahrt.
 > • Zehn Sprachen, vom Deutschen bis zum Rumänischen.
 > • Funktioniert ohne Empfang. Im Funkloch bleibt die Liste bedienbar.
