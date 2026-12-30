@@ -98,11 +98,18 @@ Scratchpad, nicht im Repository — bei Bedarf neu erzeugen lassen.
 Drei Formate, je 20 s, 30 Bilder je Sekunde, ohne Ton (Musik fügt man in der jeweiligen App
 hinzu):
 
-| Datei | Maße | Wofür |
-|---|---|---|
-| `video/skipack-hochkant.mp4` | 1080 × 1920 | TikTok, Reels, Stories |
-| `video/skipack-feed.mp4` | 1080 × 1350 | Instagram- und Facebook-Feed |
-| `video/skipack-quadrat.mp4` | 1080 × 1080 | quadratische Platzierungen |
+| Datei | Maße | Sprache | Wofür |
+|---|---|---|---|
+| `video/skipack-hochkant.mp4` | 1080 × 1920 | deutsch | TikTok, Reels, Stories |
+| `video/skipack-feed.mp4` | 1080 × 1350 | deutsch | Instagram- und Facebook-Feed |
+| `video/skipack-quadrat.mp4` | 1080 × 1080 | deutsch | quadratische Platzierungen |
+| `video/skipack-vertical-en.mp4` | 1080 × 1920 | englisch | TikTok, Reels, Stories |
+| `video/skipack-feed-en.mp4` | 1080 × 1350 | englisch | Feed |
+| `video/skipack-square-en.mp4` | 1080 × 1080 | englisch | quadratisch |
+
+Die englische Fassung zeigt die App auf Englisch — eigene Bildschirmfotos, nicht dieselben
+Bilder mit anderem Text. Erzeugt mit `clip.py <scratchpad> <de|en> <hochkant|feed|quadrat>`
+aus dem Scratchpad.
 
 Im Quadrat steht der Text neben dem Telefon statt darüber — senkrecht ist dort zu wenig Platz.
 
