@@ -10,6 +10,59 @@ selbst, sie verlinkt den Bericht des Gebiets.
 
 ---
 
+## Profiltexte (Bio)
+
+Zeichengrenzen geprüft. Zeilenumbrüche im Instagram-Text sind Absicht — dort darf man sie setzen.
+
+**TikTok** (max. 80)
+
+> Packliste für den Skitag in den Alpen. 425 Gebiete, Wetter, Schnee. Gratis.
+
+> Packing list for a ski day in the Alps. 425 resorts, weather, snow. Free.
+
+**Instagram** (max. 150)
+
+> Die Packliste für den Skitag in den Alpen.
+> Jeder hakt seine eigene Liste ab.
+> 425 Gebiete · Wetter · Schnee · Anfahrt
+> Kostenlos, ohne Konto
+
+> The packing list for a ski day in the Alps.
+> Everyone ticks their own list.
+> 425 resorts · weather · snow · drive
+> Free, no account
+
+**X und Threads** (max. 160)
+
+> Packliste für den Skitag in den Alpen. 425 Skigebiete mit Wetter, Schnee und Anfahrt.
+> Zehn Sprachen, kostenlos, ohne Konto, ohne Werbung.
+
+**Facebook-Seite**, Kurzbeschreibung (max. 255)
+
+> SkiPack ist eine kostenlose Packliste für den Skitag in den Alpen: Jede mitfahrende Person hakt
+> ihre eigene Liste ab, dazu Wetter, Schneehöhe und Anfahrt für 425 Skigebiete. Zehn Sprachen,
+> keine Anmeldung, keine Werbung, nichts verlässt das Gerät.
+
+**GitHub-Organisation**
+
+> Packliste für den Skitag in den Alpen. 425 Skigebiete, Wetter, Schnee, Anfahrt. Eine
+> HTML-Datei, kein Server, kein Konto.
+
+**Ko-fi**, längere Beschreibung
+
+> SkiPack ist eine Packliste für den Skitag in den Alpen — entstanden, weil bei uns vor jeder
+> Abfahrt irgendetwas fehlte.
+>
+> Jede mitfahrende Person hakt ihre eigene Liste ab. Dazu kommen Wetter, Schneehöhe und
+> Nullgradgrenze für 425 Skigebiete in sieben Ländern, und für die Anfahrt Fahrzeit sowie
+> Temperatur und Schneefall an fünf Punkten entlang der Strecke.
+>
+> Zehn Sprachen, kostenlos, keine Anmeldung, keine Werbung, keine Statistik. Alles bleibt auf
+> dem Gerät. Eine einzige HTML-Datei ohne Server dahinter, die auch ohne Empfang funktioniert.
+>
+> Die App bleibt kostenlos. Wetter- und Routendaten kosten ab einer gewissen Nutzung Geld — wer
+> mag, hilft mit.
+
 ## Einzeiler
 
 > SkiPack — die Packliste für den Skitag in den Alpen. Jede Person hakt ihre eigene Liste ab,
