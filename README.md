@@ -126,6 +126,30 @@ dafür gleichmäßig.
 Aushänge; `logo/qr-plain.svg` ist derselbe Code ohne Gestaltung. Fehlerkorrektur H, das Logo
 in der Mitte verdeckt 4,7 % der dunklen Module — weit unter den 30 %, die der Code verträgt.
 
+Fertig zum Drucken liegen in `druck/` drei A4-Bögen, je als HTML-Quelle und als PDF:
+
+| Datei | Was |
+|---|---|
+| `druck/qr-kaertchen-a4.pdf` | zehn Kärtchen 85 × 54 mm zum Ausschneiden, deutsch |
+| `druck/qr-aushang-a4.pdf` | ein Aushang für Pinnwände, Code 90 mm, deutsch |
+| `druck/qr-poster-a4-en.pdf` | derselbe Aushang auf Englisch |
+
+Neu erzeugen nach einer Änderung am HTML (Chrome druckt die Seite wie der Browserdialog):
+
+```bash
+python3 -m http.server 8766 &
+for n in qr-kaertchen-a4 qr-aushang-a4 qr-poster-a4-en; do
+  "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new \
+    --no-pdf-header-footer --virtual-time-budget=8000 \
+    --print-to-pdf="druck/$n.pdf" "http://localhost:8766/druck/$n.html"
+done
+```
+
+Faustregel für die Größe: ein Code trägt etwa bis zum Zehnfachen seiner Kantenlänge. 38 mm
+auf dem Kärtchen reichen für knapp 40 cm, 90 mm auf dem Aushang für rund 90 cm — weit genug,
+um im Vorbeigehen stehen zu bleiben. Alle drei Vorlagen wurden nach dem Rendern wieder
+eingelesen und ergeben `https://skipack.github.io/`; das Kärtchen noch bei 300 px Bildbreite.
+
 ## Verbrauch bei den Datendiensten
 
 Open-Meteo erlaubt kostenlos 600 Aufrufe je Minute, 5.000 je Stunde, 10.000 je Tag und

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8">
+<title>SkiPack — qr-aushang-a4.html</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Figtree:wght@400;600;700&display=swap">
+<style>
+/* Ein A4-Aushang für Pinnwände. Der Code misst 90 mm: Faustregel ist ein
+   Zehntel des Leseabstands, das trägt also bis rund 90 cm - weit genug,
+   um im Vorbeigehen stehen zu bleiben. */
+@page{ size:A4; margin:0 }
+*{box-sizing:border-box; margin:0; padding:0}
+html,body{width:210mm; height:297mm}
+body{
+  font-family:"Figtree","Helvetica Neue",Arial,sans-serif; color:#1d3246;
+  background:#e7eff8; padding:14mm 14mm 11mm;
+  display:flex; flex-direction:column; align-items:center; text-align:center;
+}
+.marke{display:flex; align-items:center; gap:4mm}
+.marke img{width:17mm; height:17mm}
+.wort{text-align:left}
+.wort h1{font-family:"Fraunces",Georgia,serif; font-size:30pt; line-height:1; letter-spacing:-.015em}
+.wort .alps{font-size:8pt; font-weight:700; letter-spacing:.38em; color:#9c6c18; display:block; margin-top:1.6mm}
+h2{font-family:"Fraunces",Georgia,serif; font-size:34pt; line-height:1.08; margin-top:10mm; letter-spacing:-.015em}
+.unter{font-size:13pt; color:#32485e; margin-top:5mm}
+.feld{
+  background:#fff; border:0.4mm solid #cbdded; border-radius:6mm;
+  padding:8mm 8mm 6mm; margin-top:8mm; width:116mm;
+}
+.code{position:relative; width:90mm; height:90mm; margin:0 auto}
+.code img.qr{width:90mm; height:90mm; display:block}
+.code img.mark{
+  position:absolute; left:50%; top:50%; transform:translate(-50%,-50%);
+  width:19mm; height:19mm; border-radius:3.6mm; background:#fff; box-shadow:0 0 0 2mm #fff;
+}
+.auf{font-size:10pt; color:#6b8098; margin-top:5mm}
+.netz{font-family:"Fraunces",Georgia,serif; font-size:17pt; font-weight:700; color:#9c6c18; margin-top:2mm}
+ul{list-style:none; margin-top:9mm; width:150mm; text-align:left}
+li{display:flex; gap:4mm; align-items:baseline; margin-top:4.5mm}
+li .punkt{width:2.6mm; height:2.6mm; border-radius:50%; background:#efb43d; flex:none; transform:translateY(-.6mm)}
+li b{font-size:11.5pt; font-weight:700}
+li span{display:block; font-size:9.5pt; color:#6b8098; margin-top:.8mm}
+.fuss{margin-top:auto; padding-top:8mm; font-size:9pt; color:#6b8098}
+</style></head><body>
+  <div class="marke">
+    <img src="../logo/skipack-icon.svg" alt="">
+    <div class="wort"><h1>SkiPack</h1><span class="alps">A L P S</span></div>
+  </div>
+  <h2>Wieder was<br>vergessen?</h2>
+  <p class="unter">Die Packliste für den Skitag in den Alpen</p>
+  <div class="feld">
+    <div class="code">
+      <img class="qr" src="../logo/qr-plain.svg" alt="">
+      <img class="mark" src="../logo/skipack-icon.svg" alt="">
+    </div>
+    <p class="auf">Mit der Kamera auf den Code halten</p>
+    <p class="netz">skipack.github.io</p>
+  </div>
+  <ul><li><span class="punkt"></span><div><b>425 Skigebiete in den Alpen</b><span>Land, Region, Gebiet — von Sölden bis Chamonix</span></div></li><li><span class="punkt"></span><div><b>Wetter, Schnee, Nullgradgrenze</b><span>Schneehöhe und Neuschnee für die nächsten Tage</span></div></li><li><span class="punkt"></span><div><b>Anfahrt mit Schnee auf der Straße</b><span>Fahrzeit und das Wetter an drei Punkten der Route</span></div></li></ul>
+  <p class="fuss">kostenlos · ohne Konto · ohne Werbung · 10 Sprachen · funktioniert auch ohne Empfang</p>
+</body></html>
