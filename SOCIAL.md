@@ -165,6 +165,64 @@ siebzehn Zeichen, die tippt man notfalls ab.
 > #Skiurlaub #Packliste #Alpen #Skifahren #Wintersport #Skitag #Österreich #Südtirol
 > #Skigebiet #Familienurlaub #Winterurlaub #Schnee
 
+## Facebook-Gruppen (fremde Gruppen, mit Erlaubnis)
+
+Nicht derselbe Text wie auf der eigenen Seite. In einer fremden Gruppe ist man Gast: Gruppen
+riechen Werbung sofort, und ein Beitrag, der wie eine Broschüre klingt, wird gemeldet — auch
+wenn die Admins zugestimmt haben. Deshalb: erste Person, Anlass nennen, Erlaubnis erwähnen,
+und offen sagen, was die App *nicht* kann. Letzteres nimmt den Wind aus den Segeln, bevor es
+jemand in den Kommentaren schreibt.
+
+Video dazu: `video/skipack-feed.mp4` (1080 × 1350). Das Hochformat ist für TikTok und
+Stories; im Gruppenfeed wird es beschnitten.
+
+> Servus miteinander! Danke an die Admins fürs Okay zu diesem Beitrag.
+>
+> Ich habe mir für unsere eigenen Skiausflüge eine Packliste gebaut, weil bei uns zu viert
+> regelmäßig irgendwas im Vorzimmer stehen geblieben ist. Einmal waren es die Skischuhe von
+> der Jüngsten — das merkt man dann am Parkplatz. Inzwischen ist etwas daraus geworden, das
+> vielleicht auch für andere hier brauchbar ist.
+>
+> **SkiPack** — eine Webseite, nichts zum Installieren:
+>
+> • Jede Person hat ihre eigene Liste. Vier Leute, vier Spalten, alles einzeln abhakbar.
+> • 425 Skigebiete der Alpen nach Land und Region. Gebiet auswählen, und es stehen Wetter,
+>   Schneehöhe, Nullgradgrenze und der Neuschnee der nächsten Tage da.
+> • Anfahrt: Fahrzeit vom eigenen Standort, dazu Temperatur und Schneefall an drei Punkten
+>   entlang der Strecke — man sieht vorher, ob Schnee auf der Straße liegen dürfte.
+> • Zehn Sprachen. Funktioniert auch ohne Empfang.
+>
+> Was sie **nicht** kann: sagen, welche Lifte offen sind. Das weiß kein Wetterdienst, das
+> meldet nur das Gebiet selbst — dafür verlinkt sie den Bericht des jeweiligen Gebiets.
+>
+> Kostenlos, ohne Konto, ohne Werbung, ohne Statistik. Namen und Haken bleiben auf dem
+> eigenen Gerät. Ich verdiene damit nichts, das ist ein Feierabendprojekt.
+>
+> skipack.github.io
+>
+> Am Telefon kann man sie über „Zum Home-Bildschirm" ablegen, dann startet sie wie eine App.
+>
+> Wenn euch etwas fehlt oder etwas nicht stimmt: schreibt es in die Kommentare, ich lese mit.
+
+**Kurzfassung** für Gruppen, die lange Beiträge nicht mögen:
+
+> Danke an die Admins fürs Okay. Ich habe für unsere Skiausflüge eine Packliste gebaut —
+> eine Liste pro Person, dazu Wetter und Schneehöhe für 425 Alpengebiete und die Fahrzeit
+> mit Schneefall entlang der Strecke. Kostenlos, ohne Konto, ohne Werbung, ein
+> Feierabendprojekt. skipack.github.io
+
+### Regeln, an die man sich halten sollte
+
+* **Einmal posten, nicht nachlegen.** Die Erlaubnis gilt für einen Beitrag.
+* **Nicht denselben Text in viele Gruppen kopieren.** Wortgleiche Beiträge in kurzer Folge
+  sehen für Facebook aus wie Spam. Je Gruppe umschreiben, mindestens den ersten Absatz.
+* **Die ersten Stunden dabeibleiben** und Kommentare beantworten. Ein Beitrag, unter dem der
+  Autor nicht antwortet, wirkt abgeladen.
+* **Bei Kritik nicht rechtfertigen**, sondern notieren. „Guter Punkt, schreibe ich mir auf"
+  ist die bessere Antwort als eine Erklärung.
+* **Die Gruppenregeln vorher lesen.** Manche verlangen ein Kürzel wie [Eigenwerbung] im
+  ersten Wort oder erlauben Beiträge nur an bestimmten Tagen.
+
 ## X, Threads, Mastodon
 
 > Packliste für den Skitag in den Alpen, die mitdenkt: eigene Liste pro Person, 425 Alpen-Skigebiete
