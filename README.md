@@ -108,8 +108,9 @@ hinzu):
 | `video/skipack-square-en.mp4` | 1080 × 1080 | englisch | quadratisch |
 
 Die englische Fassung zeigt die App auf Englisch — eigene Bildschirmfotos, nicht dieselben
-Bilder mit anderem Text. Erzeugt mit `clip.py <scratchpad> <de|en> <hochkant|feed|quadrat>`
-aus dem Scratchpad.
+Bilder mit anderem Text. Die Werkzeugkette liegt in `werkzeug/`, der Ablauf steht in
+`werkzeug/LIESMICH.md`: `seeds.py` baut die vorbereiteten Zustände, `szenen.py` fotografiert
+sie, `clip.py` setzt daraus ein Video je Sprache und Format zusammen.
 
 Im Quadrat steht der Text neben dem Telefon statt darüber — senkrecht ist dort zu wenig Platz.
 
