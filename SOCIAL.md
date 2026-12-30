@@ -149,7 +149,8 @@ siebzehn Zeichen, die tippt man notfalls ab.
 >
 > SkiPack ist eine Packliste für den Skitag in den Alpen — und zwar eine, die mitdenkt:
 >
-> • Jede Person hat ihre eigene Liste. Vier Leute, vier Spalten, alles einzeln abhakbar.
+> • Jede Person hat ihre eigene Liste und ergänzt sie selbst. Vier Leute, vier Spalten,
+>   jede persönlich zusammengestellt.
 > • 425 Skigebiete der Alpen: Land auswählen, Region, Gebiet — und die App springt direkt
 >   aufs Wetter.
 > • Schneehöhe, Nullgradgrenze, Neuschnee der nächsten Tage.
@@ -189,7 +190,9 @@ Stories; im Gruppenfeed wird es beschnitten.
 >
 > **SkiPack** — eine Webseite, nichts zum Installieren:
 >
-> • Jede Person hat ihre eigene Liste. Vier Leute, vier Spalten, alles einzeln abhakbar.
+> • Jede Person legt sich ihre eigene Liste an und kann sie frei ergänzen. Was nur bei
+>   einem mitmuss — Rückenprotektor, Medikamente, Kuscheltier —, steht bei den anderen
+>   nicht herum. Dazu eine gemeinsame Liste für alles, was nur einmal mit muss.
 > • 425 Skigebiete der Alpen nach Land und Region. Gebiet auswählen, und es stehen Wetter,
 >   Schneehöhe, Nullgradgrenze und der Neuschnee der nächsten Tage da.
 > • Anfahrt: Fahrzeit vom eigenen Standort, dazu Temperatur und Schneefall an drei Punkten
@@ -213,7 +216,8 @@ Stories; im Gruppenfeed wird es beschnitten.
 **Kurzfassung** für Gruppen, die lange Beiträge nicht mögen:
 
 > Danke an die Admins fürs Okay. Falls ihr zu denen gehört, bei denen nicht immer alles zum
-> Skitag mitkommt: eine Liste pro Person, dazu Wetter und Schneehöhe für 425 Alpengebiete
+> Skitag mitkommt: eine eigene Liste pro Person, die jeder selbst ergänzen kann, dazu
+> Wetter und Schneehöhe für 425 Alpengebiete
 > und die Fahrzeit mit Schneefall entlang der Strecke. Kostenlos, ohne Konto, ohne Werbung,
 > ein Feierabendprojekt — und noch eine Beta, Vorschläge sind willkommen.
 > skipack.github.io
@@ -312,7 +316,7 @@ den ersten Kommentar und schreibt im Text „Link im ersten Kommentar".
 > **Never forget the ski boots again.**
 >
 > SkiPack is a packing list for a day on the slopes in the Alps. Everyone travelling gets their own
-> list. Pick from 425 Alpine ski resorts by country and region and the app jumps straight
+> list and can add their own items to it. Pick from 425 Alpine ski resorts by country and region and the app jumps straight
 > to the weather: snow depth, freezing level, fresh snow for the days ahead. It also works
 > out the distance and driving time from where you are, and checks temperature and
 > snowfall at three points along the actual route — so you know about snow on the road
