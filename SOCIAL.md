@@ -182,6 +182,11 @@ Ankündigung: wer eingeladen wird, etwas zu verbessern, kommentiert eher.
 Video dazu: `video/skipack-feed.mp4` (1080 × 1350). Das Hochformat ist für TikTok und
 Stories; im Gruppenfeed wird es beschnitten.
 
+**Zum Kopieren nicht die Fassung unten nehmen, sondern `texte/facebook-gruppe.txt`**
+(Kurzfassung: `texte/facebook-gruppe-kurz.txt`). Facebook kennt kein Markdown — aus
+`**SkiPack**` würde dort wörtlich „\*\*SkiPack\*\*". Die Dateien sind reiner Text, Zeilen
+nicht umbrochen, Aufzählungszeichen als echte Punkte.
+
 > Servus miteinander! Danke an die Admins fürs Okay zu diesem Beitrag.
 >
 > Falls ihr zu denen gehört, bei denen nicht immer alles zum Skitag mitkommt: Ich habe mir
@@ -216,9 +221,9 @@ Stories; im Gruppenfeed wird es beschnitten.
 **Kurzfassung** für Gruppen, die lange Beiträge nicht mögen:
 
 > Danke an die Admins fürs Okay. Falls ihr zu denen gehört, bei denen nicht immer alles zum
-> Skitag mitkommt: eine eigene Liste pro Person, die jeder selbst ergänzen kann, dazu
-> Wetter und Schneehöhe für 425 Alpengebiete
-> und die Fahrzeit mit Schneefall entlang der Strecke. Kostenlos, ohne Konto, ohne Werbung,
+> Skitag mitkommt: eine eigene Liste pro Person, die jeder selbst ergänzen kann, dazu Wetter
+> und Schneehöhe für 425 Alpengebiete und die Fahrzeit mit Schneefall entlang der Strecke.
+> Kostenlos, ohne Konto, ohne Werbung,
 > ein Freizeitprojekt — und noch eine Beta, Vorschläge sind willkommen.
 > skipack.github.io
 

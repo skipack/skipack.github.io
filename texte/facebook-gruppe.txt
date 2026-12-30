@@ -1,0 +1,23 @@
+Servus miteinander! Danke an die Admins fürs Okay zu diesem Beitrag.
+
+Falls ihr zu denen gehört, bei denen nicht immer alles zum Skitag mitkommt: Ich habe mir für unsere Skiausflüge eine Packliste gebaut, und daraus ist inzwischen etwas geworden, das vielleicht auch für andere hier brauchbar ist.
+
+SkiPack — eine Webseite, nichts zum Installieren:
+
+• Jede Person legt sich ihre eigene Liste an und kann sie frei ergänzen. Was nur bei einem mitmuss — Rückenprotektor, Medikamente, Kuscheltier —, steht bei den anderen nicht herum. Dazu eine gemeinsame Liste für alles, was nur einmal mit muss.
+
+• 425 Skigebiete der Alpen nach Land und Region. Gebiet auswählen, und es stehen Wetter, Schneehöhe, Nullgradgrenze und der Neuschnee der nächsten Tage da.
+
+• Anfahrt: Fahrzeit vom eigenen Standort, dazu Temperatur und Schneefall an drei Punkten entlang der Strecke — man sieht vorher, ob Schnee auf der Straße liegen dürfte.
+
+• Zehn Sprachen. Funktioniert auch ohne Empfang.
+
+Was sie nicht kann: sagen, welche Lifte offen sind. Das weiß kein Wetterdienst, das meldet nur das Gebiet selbst — dafür verlinkt sie den Bericht des jeweiligen Gebiets.
+
+Kostenlos, ohne Konto, ohne Werbung, ohne Statistik. Namen und Haken bleiben auf dem eigenen Gerät. Ich verdiene damit nichts, das ist ein Freizeitprojekt.
+
+skipack.github.io
+
+Am Telefon kann man sie über „Zum Home-Bildschirm" ablegen, dann startet sie wie eine App.
+
+Das Ganze ist eine Beta — Änderungswünsche und Vorschläge sind also ausdrücklich willkommen. Wenn euch etwas fehlt oder etwas nicht stimmt, schreibt es in die Kommentare. Ich lese mit und baue es ein.
