@@ -166,6 +166,30 @@ siebzehn Zeichen, die tippt man notfalls ab.
 > #Skiurlaub #Packliste #Alpen #Skifahren #Wintersport #Skitag #Österreich #Südtirol
 > #Skigebiet #Familienurlaub #Winterurlaub #Schnee
 
+## Vorher fragen
+
+Erst die Anfrage, dann der Beitrag. Drei Fassungen liegen in
+`texte/anfrage-admins.txt`: für eine Gruppe, für eine Seite, und auf Englisch.
+
+Kurz halten — Admins bekommen viele solcher Nachrichten. Was eine Anfrage
+beantwortet bekommt:
+
+* **„Ich habe die Regeln gelesen."** Der häufigste Grund für ein Nein ist, dass jemand
+  offensichtlich keine gelesen hat.
+* **In einem Satz, worum es geht**, nicht die ganze Merkmalsliste.
+* **„Kein Geld dahinter."** Das ist die Frage, die der Admin im Kopf hat.
+* **Das Angebot, den Text vorher zu schicken**, und die Zusage, sich an Auflagen zu halten.
+  Damit kann ein Admin zustimmen, ohne etwas zu riskieren.
+* **Ein vorweggenommenes Nein.** „Falls es nicht passt, ist das in Ordnung" nimmt den Druck
+  raus und erhöht seltsamerweise die Zustimmungsrate.
+
+Nicht hineinschreiben: Lob für die Gruppe, das keines ist, Zahlen über Nutzer, oder eine
+zweite Nachricht, wenn nach ein paar Tagen keine Antwort kommt. Keine Antwort ist ein Nein.
+
+**Seite statt Gruppe:** Auf einer Facebook-Seite können Besucher in der Regel gar nicht
+posten. Dort bittest du also nicht um Erlaubnis, sondern darum, dass die Betreiber es selbst
+zeigen — eine andere Frage, deshalb die eigene Fassung.
+
 ## Facebook-Gruppen (fremde Gruppen, mit Erlaubnis)
 
 Nicht derselbe Text wie auf der eigenen Seite. In einer fremden Gruppe ist man Gast: Gruppen
