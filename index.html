@@ -1099,11 +1099,11 @@ function pickAufgeklappt(){
   return !st.resort;
 }
 
-/* Eingeklappt gibt es keine eigene Zielkarte - sonst stünde der Name
-   zweimal untereinander. Der "ändern"-Knopf sitzt im Wetterfeld. */
+/* Eingeklappt gibt es weder eigene Zielkarte noch Überschrift: der Reiter
+   unten heißt schon "Ziel" und das Wetterfeld sagt es gleich noch einmal.
+   Dreimal dasselbe Wort untereinander wäre zuviel. */
 function zielKarte(){
-  return '<div class="sechead"><span class="eyebrow">'+esc(t("targetEyebrow"))+'</span>'+
-    '<span class="rule"></span></div><div id="wx"></div>';
+  return '<div id="wx"></div>';
 }
 
 /* Kopfzeile des Wetterfelds: Name, Zusatz, rechts Wetterzeichen und "ändern" */

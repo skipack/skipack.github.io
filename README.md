@@ -100,9 +100,9 @@ hinzu):
 
 | Datei | Maße | Sprache | Wofür |
 |---|---|---|---|
-| `video/skipack-hochkant.mp4` | 1080 × 1920 | deutsch | TikTok, Reels, Stories |
+| `video/skipack-vertical.mp4` | 1080 × 1920 | deutsch | TikTok, Reels, Stories |
 | `video/skipack-feed.mp4` | 1080 × 1350 | deutsch | Instagram- und Facebook-Feed |
-| `video/skipack-quadrat.mp4` | 1080 × 1080 | deutsch | quadratische Platzierungen |
+| `video/skipack-square.mp4` | 1080 × 1080 | deutsch | quadratische Platzierungen |
 | `video/skipack-vertical-en.mp4` | 1080 × 1920 | englisch | TikTok, Reels, Stories |
 | `video/skipack-feed-en.mp4` | 1080 × 1350 | englisch | Feed |
 | `video/skipack-square-en.mp4` | 1080 × 1080 | englisch | quadratisch |

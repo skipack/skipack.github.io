@@ -9,7 +9,7 @@
    - Wetter und Route nie aus dem Speicher: veraltete Schneehöhen wären
      schlimmer als gar keine.                                                 */
 
-var VERSION = "skipack-2026-12-30";
+var VERSION = "skipack-2026-12-30b";
 var SHELL = [
   "./", "./index.html", "./manifest.json",
   "./logo/apple-touch-icon-180.png", "./logo/icon-192.png",
