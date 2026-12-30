@@ -203,7 +203,7 @@ Stories; im Gruppenfeed wird es beschnitten.
 > meldet nur das Gebiet selbst — dafür verlinkt sie den Bericht des jeweiligen Gebiets.
 >
 > Kostenlos, ohne Konto, ohne Werbung, ohne Statistik. Namen und Haken bleiben auf dem
-> eigenen Gerät. Ich verdiene damit nichts, das ist ein Feierabendprojekt.
+> eigenen Gerät. Ich verdiene damit nichts, das ist ein Freizeitprojekt.
 >
 > skipack.github.io
 >
@@ -219,7 +219,7 @@ Stories; im Gruppenfeed wird es beschnitten.
 > Skitag mitkommt: eine eigene Liste pro Person, die jeder selbst ergänzen kann, dazu
 > Wetter und Schneehöhe für 425 Alpengebiete
 > und die Fahrzeit mit Schneefall entlang der Strecke. Kostenlos, ohne Konto, ohne Werbung,
-> ein Feierabendprojekt — und noch eine Beta, Vorschläge sind willkommen.
+> ein Freizeitprojekt — und noch eine Beta, Vorschläge sind willkommen.
 > skipack.github.io
 
 ### Regeln, an die man sich halten sollte
