@@ -173,15 +173,19 @@ wenn die Admins zugestimmt haben. Deshalb: erste Person, Anlass nennen, Erlaubni
 und offen sagen, was die App *nicht* kann. Letzteres nimmt den Wind aus den Segeln, bevor es
 jemand in den Kommentaren schreibt.
 
+Der Einstieg spricht die Leser an, statt von der eigenen Familie zu erzählen — „falls ihr zu
+denen gehört, bei denen nicht immer alles mitkommt" lädt ein, eine Anekdote über das eigene
+Vorzimmer nicht. Und der Hinweis auf die Beta macht aus dem Beitrag eine Bitte statt einer
+Ankündigung: wer eingeladen wird, etwas zu verbessern, kommentiert eher.
+
 Video dazu: `video/skipack-feed.mp4` (1080 × 1350). Das Hochformat ist für TikTok und
 Stories; im Gruppenfeed wird es beschnitten.
 
 > Servus miteinander! Danke an die Admins fürs Okay zu diesem Beitrag.
 >
-> Ich habe mir für unsere eigenen Skiausflüge eine Packliste gebaut, weil bei uns zu viert
-> regelmäßig irgendwas im Vorzimmer stehen geblieben ist. Einmal waren es die Skischuhe von
-> der Jüngsten — das merkt man dann am Parkplatz. Inzwischen ist etwas daraus geworden, das
-> vielleicht auch für andere hier brauchbar ist.
+> Falls ihr zu denen gehört, bei denen nicht immer alles zum Skitag mitkommt: Ich habe mir
+> für unsere Skiausflüge eine Packliste gebaut, und daraus ist inzwischen etwas geworden,
+> das vielleicht auch für andere hier brauchbar ist.
 >
 > **SkiPack** — eine Webseite, nichts zum Installieren:
 >
@@ -202,14 +206,17 @@ Stories; im Gruppenfeed wird es beschnitten.
 >
 > Am Telefon kann man sie über „Zum Home-Bildschirm" ablegen, dann startet sie wie eine App.
 >
-> Wenn euch etwas fehlt oder etwas nicht stimmt: schreibt es in die Kommentare, ich lese mit.
+> Das Ganze ist eine Beta — Änderungswünsche und Vorschläge sind also ausdrücklich
+> willkommen. Wenn euch etwas fehlt oder etwas nicht stimmt, schreibt es in die Kommentare.
+> Ich lese mit und baue es ein.
 
 **Kurzfassung** für Gruppen, die lange Beiträge nicht mögen:
 
-> Danke an die Admins fürs Okay. Ich habe für unsere Skiausflüge eine Packliste gebaut —
-> eine Liste pro Person, dazu Wetter und Schneehöhe für 425 Alpengebiete und die Fahrzeit
-> mit Schneefall entlang der Strecke. Kostenlos, ohne Konto, ohne Werbung, ein
-> Feierabendprojekt. skipack.github.io
+> Danke an die Admins fürs Okay. Falls ihr zu denen gehört, bei denen nicht immer alles zum
+> Skitag mitkommt: eine Liste pro Person, dazu Wetter und Schneehöhe für 425 Alpengebiete
+> und die Fahrzeit mit Schneefall entlang der Strecke. Kostenlos, ohne Konto, ohne Werbung,
+> ein Feierabendprojekt — und noch eine Beta, Vorschläge sind willkommen.
+> skipack.github.io
 
 ### Regeln, an die man sich halten sollte
 
