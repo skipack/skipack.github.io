@@ -125,6 +125,25 @@ dafür gleichmäßig.
 Aushänge; `logo/qr-plain.svg` ist derselbe Code ohne Gestaltung. Fehlerkorrektur H, das Logo
 in der Mitte verdeckt 4,7 % der dunklen Module — weit unter den 30 %, die der Code verträgt.
 
+## Verbrauch bei den Datendiensten
+
+Open-Meteo erlaubt kostenlos 600 Aufrufe je Minute, 5.000 je Stunde, 10.000 je Tag und
+300.000 je Monat; Aufrufe werden nach Variablenzahl und Zeitraum gewichtet. Grob pro Besuch:
+
+| Vorgang | Gewicht |
+|---|---|
+| Gebiet wählen → Wetter (11 Variablen, 7 Tage) | ca. 1,1 Aufrufe |
+| Freitextsuche nach einem Ort | 1 Aufruf |
+| Anfahrt (3 Variablen × 3 Streckenpunkte) | ca. 3 Aufrufe |
+
+Bei einer Mischung, in der jeder Vierte die Anfahrt nutzt, sind das rund 1,6 Aufrufe je Besuch —
+also etwa 6.000 Besuche am Tag und 180.000 im Monat, bevor eine Grenze greift. Die Stundengrenze
+ist bei einem plötzlichen Zulauf die engste.
+
+Antwortet ein Dienst mit 429 oder 503, zeigt die App eine eigene Meldung statt leerer Felder;
+die Packliste selbst bleibt davon unberührt. OSRM nennt keine Zahlen, nur „excessive use is not
+allowed" — ohne Verfügbarkeitszusage.
+
 ## Datenquellen
 
 * Wetter, Vorhersage, Schneehöhe und Nullgradgrenze: [Open-Meteo](https://open-meteo.com) — frei,
@@ -135,7 +154,7 @@ in der Mitte verdeckt 4,7 % der dunklen Module — weit unter den 30 %, die der 
 * Entfernung und Fahrzeit: [OSRM](https://project-osrm.org) (öffentlicher Demo-Server, ohne Schlüssel).
   Die Luftlinie rechnet die App selbst.
 * Fahrbahnverhältnisse: dafür gibt es ebenfalls keine freie Schnittstelle. Die App fragt stattdessen
-  Temperatur und Schneefall an fünf Punkten entlang der tatsächlich gefahrenen Route ab und leitet
+  Temperatur und Schneefall an drei Punkten entlang der tatsächlich gefahrenen Route ab und leitet
   daraus einen Hinweis ab — ausdrücklich kein amtlicher Straßenbericht. Darunter stehen die Links
   zu ASFINAG und ÖAMTC.
 

@@ -55,7 +55,7 @@ Zeichengrenzen geprüft. Zeilenumbrüche im Instagram-Text sind Absicht — dort
 >
 > Jede mitfahrende Person hakt ihre eigene Liste ab. Dazu kommen Wetter, Schneehöhe und
 > Nullgradgrenze für 425 Skigebiete in sieben Ländern, und für die Anfahrt Fahrzeit sowie
-> Temperatur und Schneefall an fünf Punkten entlang der Strecke.
+> Temperatur und Schneefall an drei Punkten entlang der Strecke.
 >
 > Zehn Sprachen, kostenlos, keine Anmeldung, keine Werbung, keine Statistik. Alles bleibt auf
 > dem Gerät. Eine einzige HTML-Datei ohne Server dahinter, die auch ohne Empfang funktioniert.
@@ -145,7 +145,7 @@ den ersten Kommentar und schreibt im Text „Link im ersten Kommentar".
 >
 > Eine Packliste für den Skitag, in der jede Person ihre eigene Spalte abhakt. Dazu Wetter,
 > Schneehöhe und Nullgradgrenze für 425 Skigebiete in den Alpen. Und für die Anfahrt: Fahrzeit
-> plus Temperatur und Schneefall an fünf Punkten entlang der tatsächlich gefahrenen Route — man
+> plus Temperatur und Schneefall an drei Punkten entlang der tatsächlich gefahrenen Route — man
 > sieht vor dem Losfahren, ob Schneefahrbahn zu erwarten ist.
 >
 > Zehn Sprachen, kostenlos, keine Anmeldung, keine Werbung, kein Tracking. Alles bleibt auf dem
@@ -181,7 +181,7 @@ den ersten Kommentar und schreibt im Text „Link im ersten Kommentar".
 >
 > A packing list for a ski day where everyone ticks off their own column. Plus weather, snow
 > depth and the freezing level for 425 ski resorts in the Alps. And for the drive: travel time,
-> plus temperature and snowfall at five points along the route you will actually take — so you
+> plus temperature and snowfall at three points along the route you will actually take — so you
 > know before leaving whether to expect snow on the road.
 >
 > Ten languages, free, no sign-up, no ads, no tracking. Everything stays on the device.
@@ -208,7 +208,7 @@ den ersten Kommentar und schreibt im Text „Link im ersten Kommentar".
 > list. Pick from 425 Alpine ski resorts by country and region and the app jumps straight
 > to the weather: snow depth, freezing level, fresh snow for the days ahead. It also works
 > out the distance and driving time from where you are, and checks temperature and
-> snowfall at five points along the actual route — so you know about snow on the road
+> snowfall at three points along the actual route — so you know about snow on the road
 > before you set off.
 >
 > Ten languages, free, no account, no tracking, works without reception.
