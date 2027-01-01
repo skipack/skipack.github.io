@@ -21,27 +21,30 @@ FORMATE = {
 }
 C = FORMATE[FORMAT]; B,H,FPS = C["B"],C["H"],30
 
+# Kein Vorspann mehr. Das Video beginnt in der App: erst die leere Liste mit
+# der Frage, dann - noch vor der zweiten Sekunde - dieselbe Liste abgehakt.
+# Wer hinsieht, sieht etwas geschehen, statt auf ein Standbild mit Logo zu
+# schauen. Die Marke steht am Schluss, wo sie niemanden vertreibt.
+# Je Eintrag: (Szene, Augenbraue, Zeilen, Dauer in Sekunden)
 TEXTE = {
- "de": dict(titel=["Wieder was","vergessen?"], unter=["Die Packliste für den Skitag","in den Alpen"],
-            ende=["kostenlos · ohne Konto · 10 Sprachen","funktioniert auch ohne Empfang"],
-            szenen=[(1,"SkiPack",["Packliste für","den Skitag"]),
-                    (2,"Jeder für sich",["Jeder hakt seine","eigene Liste ab"]),
-                    (3,"Jeder für sich",["Jeder hakt seine","eigene Liste ab"]),
-                    (4,"425 Gebiete",["Land, Region, Gebiet —","in den ganzen Alpen"]),
-                    (5,"425 Gebiete",["Land, Region, Gebiet —","in den ganzen Alpen"]),
-                    (6,"Wetter",["Schneehöhe, Nullgrad-","grenze, Vorhersage"]),
-                    (7,"Anfahrt",["Fahrzeit — und Schnee","auf der Straße"]),
-                    (8,"Zehn Sprachen",["Kostenlos. Ohne Konto.","Ohne Werbung."])]),
- "en": dict(titel=["Forgot","something?"], unter=["The packing list for a ski day","in the Alps"],
-            ende=["free · no account · 10 languages","works without reception"],
-            szenen=[(1,"SkiPack",["Packing list for","a ski day"]),
-                    (2,"One list each",["Everyone ticks off","their own list"]),
-                    (3,"One list each",["Everyone ticks off","their own list"]),
-                    (4,"425 resorts",["Country, region, resort —","across the Alps"]),
-                    (5,"425 resorts",["Country, region, resort —","across the Alps"]),
-                    (6,"Weather",["Snow depth, freezing","level, forecast"]),
-                    (7,"Getting there",["Driving time — and","snow on the road"]),
-                    (8,"Ten languages",["Free. No account.","No ads."])]),
+ "de": dict(ende=["kostenlos · ohne Konto · 10 Sprachen","funktioniert auch ohne Empfang"],
+            endeDauer=2.4,
+            szenen=[(2,None,            ["Wieder was","vergessen?"],                        1.2),
+                    (3,"Jeder für sich",["Jeder stellt sich seine","eigene Liste zusammen"], 2.0),
+                    (4,"425 Gebiete",   ["Land, Region, Gebiet —","in den ganzen Alpen"],    1.5),
+                    (5,"425 Gebiete",   ["Land, Region, Gebiet —","in den ganzen Alpen"],    1.5),
+                    (6,"Wetter",        ["Schneehöhe, Nullgrad-","grenze, Vorhersage"],      2.5),
+                    (7,"Anfahrt",       ["Fahrzeit — und Schnee","auf der Straße"],          2.7),
+                    (8,"Zehn Sprachen", ["Kostenlos. Ohne Konto.","Ohne Werbung."],          1.9)]),
+ "en": dict(ende=["free · no account · 10 languages","works without reception"],
+            endeDauer=2.4,
+            szenen=[(2,None,            ["Forgot","something?"],                        1.2),
+                    (3,"One list each", ["Everyone builds their","own list"],            2.0),
+                    (4,"425 resorts",   ["Country, region, resort —","across the Alps"], 1.5),
+                    (5,"425 resorts",   ["Country, region, resort —","across the Alps"], 1.5),
+                    (6,"Weather",       ["Snow depth, freezing","level, forecast"],      2.5),
+                    (7,"Getting there", ["Driving time — and","snow on the road"],       2.7),
+                    (8,"Ten languages", ["Free. No account.","No ads."],                 1.9)]),
 }
 T = TEXTE[SPRACHE]
 SEITE_BREIT = 440   # 1080 - txt_x(600) - Rand(40)
@@ -107,14 +110,6 @@ def umbrich(zeilen, f, breite, zeichner):
 
 def mi(d,y,t,f,c,br=None,x0=0):
     bb=d.textbbox((0,0),t,font=f); d.text((x0+((br or B)-(bb[2]-bb[0]))//2-bb[0],y),t,font=f,fill=c)
-def titel(t,dau):
-    b=HG.copy(); d=ImageDraw.Draw(b); g=C["sym_t"]+int(10*math.sin(math.pi*min(t/dau,1)))
-    sy=re_(Image.open(SC/"logo"/"skipack-icon-1024.png").convert("RGB").resize((g,g),Image.LANCZOS),int(g*0.23))
-    y0=int(H*0.17); b.paste(sy,((B-g)//2,y0),sy); y=y0+g+int(H*0.055)
-    for z in T["titel"]: mi(d,y,z,F_T,INK); y+=int(F_T.size*1.16)
-    y+=int(H*0.02)
-    for z in T["unter"]: mi(d,y,z,F_K,DIM); y+=int(F_K.size*1.3)
-    return b
 def ende(t,dau):
     b=HG.copy(); d=ImageDraw.Draw(b); g=C["sym_e"]
     sy=re_(Image.open(SC/"logo"/"skipack-icon-1024.png").convert("RGB").resize((g,g),Image.LANCZOS),int(g*0.23))
@@ -139,11 +134,14 @@ def szene(nr,eye,zeilen,t,dau):
         if eye: mi(d,ty,eye.upper(),F_E,GOLD); ty+=C["f_eye"]+26
         for z in zeilen: mi(d,ty,z,F_Z,INK); ty+=C["za"]
     return b
-PLAN=[("t",None,2.2)]+[("s",s,d) for s,d in zip(T["szenen"],[2.0,1.7,1.7,1.7,1.7,2.4,2.6,1.9])]+[("e",None,2.6)]
-BL=0.38
+PLAN=[("s",(nr,eye,z),dau) for nr,eye,z,dau in T["szenen"]]+[("e",None,T["endeDauer"])]
+# Der erste Schnitt sitzt dort, wo bisher abgesprungen wurde. Dort wird hart
+# geschnitten: die Liste ist auf beiden Seiten dieselbe, also liest sich der
+# Sprung als "jemand hat gerade abgehakt". Eine Blende würde ihn verschmieren
+# und obendrein beide Bildunterschriften übereinanderlegen.
+def blende(i): return 0.0 if i==1 else 0.32
 def rend(i,t):
     a,dat,dau=PLAN[i]
-    if a=="t": return titel(t,dau)
     if a=="e": return ende(t,dau)
     nr,eye,z=dat; return szene(nr,eye,z,t,dau)
 gr=[]; s=0.0
@@ -152,7 +150,8 @@ ges=s; n=0
 for k in range(int(ges*FPS)):
     z=k/FPS; i=max(j for j,(a,b_) in enumerate(gr) if z>=a-1e-6); a,b_=gr[i]; lo=z-a
     bild=rend(i,lo)
-    if i>0 and lo<BL: bild=Image.blend(rend(i-1,PLAN[i-1][2]),bild,lo/BL)
+    bl=blende(i)
+    if i>0 and lo<bl: bild=Image.blend(rend(i-1,PLAN[i-1][2]),bild,lo/bl)
     bild.save(AUS/f"k{n:05d}.jpg",quality=93); n+=1
 exe=imageio_ffmpeg.get_ffmpeg_exe()
 name = f"skipack-{C['suffix']}-en.mp4" if SPRACHE=="en" else f"skipack-{C['suffix']}.mp4"

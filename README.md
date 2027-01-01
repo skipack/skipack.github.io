@@ -95,8 +95,8 @@ Scratchpad, nicht im Repository — bei Bedarf neu erzeugen lassen.
 
 ## Video
 
-Drei Formate, je 20 s, 30 Bilder je Sekunde, ohne Ton (Musik fügt man in der jeweiligen App
-hinzu):
+Drei Formate, je 15,7 s, 30 Bilder je Sekunde, ohne Ton (Musik fügt man in der jeweiligen
+App hinzu):
 
 | Datei | Maße | Sprache | Wofür |
 |---|---|---|---|
@@ -113,6 +113,14 @@ Bilder mit anderem Text. Die Werkzeugkette liegt in `werkzeug/`, der Ablauf steh
 sie, `clip.py` setzt daraus ein Video je Sprache und Format zusammen.
 
 Im Quadrat steht der Text neben dem Telefon statt darüber — senkrecht ist dort zu wenig Platz.
+
+**Kein Vorspann.** Die erste Fassung begann mit 2,2 Sekunden Titelkarte: Logo und Frage auf
+leerem Grund, ein echtes Standbild ohne jede Bewegung. Auf TikTok wurde sie im Mittel nach
+1,6 Sekunden weggewischt — also mitten in dieser Karte, bevor überhaupt die App zu sehen war.
+Jetzt beginnt das Video in der App, und bei 1,2 s springt die leere Liste in einem einzigen
+Bild auf sechs grüne Haken. Dort wird hart geschnitten, nicht geblendet: die Liste ist auf
+beiden Seiten dieselbe, der Sprung liest sich also als "jemand hat gerade abgehakt". Die
+Marke steht am Schluss, wo sie niemanden vertreibt.
 
 Nicht abgefilmt, sondern gebaut: Acht Zustände der App werden über Chromes DevTools-Protokoll
 in Telefongröße fotografiert, in Python mit Bewegung und Überblendungen zu Einzelbildern
