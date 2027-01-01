@@ -117,6 +117,7 @@ Im Quadrat steht der Text neben dem Telefon statt darüber — senkrecht ist dor
 **Kein Vorspann.** Die erste Fassung begann mit 2,2 Sekunden Titelkarte: Logo und Frage auf
 leerem Grund, ein echtes Standbild ohne jede Bewegung. Auf TikTok wurde sie im Mittel nach
 1,6 Sekunden weggewischt — also mitten in dieser Karte, bevor überhaupt die App zu sehen war.
+Ein Klang war dabei ausgewählt, daran lag es also nicht.
 Jetzt beginnt das Video in der App, und bei 1,2 s springt die leere Liste in einem einzigen
 Bild auf sechs grüne Haken. Dort wird hart geschnitten, nicht geblendet: die Liste ist auf
 beiden Seiten dieselbe, der Sprung liest sich also als "jemand hat gerade abgehakt". Die
