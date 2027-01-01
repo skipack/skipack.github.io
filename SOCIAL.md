@@ -129,6 +129,30 @@ ausgespielt, und die Musikauswahl gehört ohnehin in die App, nicht in die Datei
 >
 > #skitrip #packinglist #skiing #alps #familyskiing #wintersport
 
+### Takt und was tun, wenn ein Video nicht läuft
+
+**Nicht löschen, sondern privat stellen.** Ein Video, das nicht läuft, kann man auf privat
+setzen: es verschwindet aus dem Profil, die Auswertung bleibt aber erhalten. Gelöscht ist
+die Zuschauerbindung weg — und damit der einzige Messwert, an dem sich die nächste Fassung
+beurteilen lässt. Erst die Zahlen notieren, dann entscheiden.
+
+**Vor dem Umstellen notieren:** Aufrufe, durchschnittliche Wiedergabedauer, Anteil der
+Zuschauer, die bis zum Ende bleiben, und die Stelle in der Kurve, an der es abfällt. Die
+Abbruchstelle ist die Diagnose — 1,6 Sekunden bei einer 2,2 Sekunden langen Titelkarte hat
+den Vorspann überführt.
+
+**Takt.** Häufiger posten hilft einem neuen Konto, aber nur mit *unterschiedlichen* Videos.
+Dasselbe Video in drei Zuschnitten an drei Tagen ist keine Abwechslung, sondern Wiederholung.
+Ein Video je Tag ist eine brauchbare Obergrenze, kein Soll.
+
+**Eine Sprache je Konto.** Deutsche und englische Fassung nicht auf dasselbe Konto. Die
+Zuschauerschaft wird sonst gemischt, und beide Seiten bekommen das jeweils falsche Video
+vorgeschlagen. Entweder ein zweites Konto, oder bei einer Sprache bleiben.
+
+**Mehr Videos aus derselben App:** jede Szene trägt ihren eigenen Aufhänger. Schnee auf der
+Straße vor der Abfahrt, Schneehöhe und Nullgradgrenze, zehn Sprachen, die Liste je Person.
+Das sind vier Videos mit vier verschiedenen ersten Sekunden — nicht viermal dasselbe.
+
 ### Zu den Hashtags
 
 Sechs reichen. Mehr verwässern nur, und TikTok liest den Inhalt des Videos ohnehin mit.
