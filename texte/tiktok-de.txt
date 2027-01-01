@@ -1,0 +1,33 @@
+=== BESCHREIBUNG (kopieren und in TikTok einfügen) ===========================
+
+Wieder was vergessen? Jeder stellt sich seine eigene Liste zusammen — und du siehst, ob Schnee auf der Straße liegt, bevor du losfährst. 425 Skigebiete der Alpen, kostenlos und ohne Konto. Noch Beta, Wünsche gern in die Kommentare.
+
+skipack.github.io
+
+#skiurlaub #packliste #skitag #alpen #skifahrenmitkindern #wintersport
+
+
+=== ERSTER KOMMENTAR (direkt nach dem Posten selbst schreiben) ===============
+
+Die Adresse zum Mitschreiben: skipack.github.io — kostenlos, ohne Konto, ohne Werbung. Am Telefon über „Zum Home-Bildschirm" ablegen, dann startet sie wie eine App.
+
+
+=== ANTWORTEN AUF DIE ÜBLICHEN KOMMENTARE ====================================
+
+„Zeigt die auch, welche Lifte offen sind?"
+Nein, das weiß kein Wetterdienst — das meldet nur das Gebiet selbst. Die App
+verlinkt dir aber direkt den Bericht des jeweiligen Gebiets.
+
+„Was kostet das?"
+Nichts. Kein Konto, keine Werbung, keine Statistik. Freizeitprojekt.
+
+„Woher kommen die Wetterdaten?"
+Von Open-Meteo. Die Schneehöhe gilt für die Modellhöhe, die in der App über den
+Werten steht — nicht für die Bergstation.
+
+„Gibt es die auch für Android / im App Store?"
+Es ist eine Webseite, die läuft auf beidem. Über „Zum Home-Bildschirm" (iPhone)
+oder „App installieren" (Android) liegt sie wie eine App auf dem Telefon.
+
+„Bleiben meine Daten bei euch?"
+Nein. Namen und Haken liegen im Speicher deines Telefons und gehen nirgendwohin.

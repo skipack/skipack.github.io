@@ -106,12 +106,21 @@ auf. Nur einmal einfügen, sonst zwei Karten.
 Kurz halten — auf TikTok wird die Beschreibung nach zwei Zeilen abgeschnitten, alles Weitere
 steht hinter „mehr". Das Wichtigste gehört in den ersten Satz.
 
-**Deutsch** — zum Hochkantvideo `video/skipack-vertical.mp4`
+**Deutsch** — zum Hochkantvideo `video/skipack-vertical.mp4`.
+Zum Kopieren: `texte/tiktok-de.txt`, dort stehen auch ein erster Kommentar und
+vorbereitete Antworten auf die Fragen, die erfahrungsgemäß kommen.
 
-> Wieder was vergessen? Jeder hakt seine eigene Liste ab — und du siehst, ob Schnee auf der
-> Straße liegt, bevor du losfährst. 425 Skigebiete der Alpen. Kostenlos, ohne Konto.
+> Wieder was vergessen? Jeder stellt sich seine eigene Liste zusammen — und du siehst, ob
+> Schnee auf der Straße liegt, bevor du losfährst. 425 Skigebiete der Alpen, kostenlos und
+> ohne Konto. Noch Beta, Wünsche gern in die Kommentare.
+>
+> skipack.github.io
 >
 > #skiurlaub #packliste #skitag #alpen #skifahrenmitkindern #wintersport
+
+**Die Videos haben absichtlich keinen Ton** (gemessen: −91 dB, also Stille). Vor dem
+Veröffentlichen in TikTok einen Klang auswählen — ein stummes Video wird schlechter
+ausgespielt, und die Musikauswahl gehört ohnehin in die App, nicht in die Datei.
 
 **English** — zum Hochkantvideo `video/skipack-vertical-en.mp4`
 
